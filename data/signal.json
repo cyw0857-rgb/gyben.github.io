@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 11:37",
+  "generated_at": "2026-11-29 10:43",
   "mode": "morning",
   "signal_date": "2026-11-27",
   "trade_date": "2026-11-30",
@@ -413,11 +413,11 @@
     }
   ],
   "gold": {
-    "price_usd": 3668.5,
-    "chg_pct": 3.7530388975433135,
+    "price_usd": 3639.60009765625,
+    "chg_pct": 2.9356877480254457,
     "signal": -2,
     "level": "danger",
-    "warning": "黃金大漲 +3.8%，市場恐慌情緒強烈 → 明日偏空 ⚠️⚠️",
+    "warning": "黃金大漲 +2.9%，市場恐慌情緒強烈 → 明日偏空 ⚠️⚠️",
     "oil_usd": 83.08000183105469,
     "oil_chg": -0.717015382329035
   },
@@ -448,8 +448,8 @@
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9186.7060546875,
-      "chg_pct": 4.69347301979187,
+      "price": 9186.7099609375,
+      "chg_pct": 4.693517536169836,
       "signal": 1,
       "note": "+4.69%",
       "desc": "對台股影響最大"
@@ -504,18 +504,18 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 104.01399993896484,
-      "chg_pct": 0.33182384112608015,
+      "price": 104.01000213623047,
+      "chg_pct": 0.32796756370253854,
       "signal": -1,
       "note": "+0.33%(偏空)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3668.5,
-      "chg_pct": 3.7530388975433135,
+      "price": 3639.60009765625,
+      "chg_pct": 2.9356877480254457,
       "signal": -1,
-      "note": "+3.75%(避險↑)",
+      "note": "+2.94%(避險↑)",
       "desc": "避險情緒指標"
     },
     "原油": {
@@ -536,31 +536,43 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 59911.1484375,
-      "chg_pct": -0.9646504478761897,
+      "price": 59258.16015625,
+      "chg_pct": -1.015947561858308,
       "signal": -1,
-      "note": "-0.96%",
+      "note": "-1.02%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Storm blows down Kennedy Center tarp, showing name for first time in months - NB",
+      "title": "Lawsuit Alleges Sprawling Federal Grand Jury Investigation into Anonymous ICE Cr",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leade",
+      "title": "Republicans have tried not to break with Trump on trade. It's getting harder. - ",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says SEC’s Atkins will make the use of the term ‘SI’ mandatory - The Hill",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump’s tariffs have become America’s new normal - Al Jazeera",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "川普動態",
-      "title": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan? - Al",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term - Bloomberg.com",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "川普動態",
@@ -569,20 +581,14 @@
       "sent_val": -1
     },
     {
-      "label": "川普動態",
-      "title": "China and Brazil Lead Pushback Against Trump’s ‘Unacceptable’ Tariff Threats - T",
+      "label": "關稅/貿易",
+      "title": "World reacts to Trump’s new tariffs as US stocks tumble - Al Jazeera",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
-      "label": "川普動態",
-      "title": "Trump claims revised economic data shows pre-midterms figures were ‘fake’ | Firs",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
       "label": "關稅/貿易",
-      "title": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan? - Al",
+      "title": "New trade war could be brewing following tariff proposal - WBFF",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -594,31 +600,13 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "New trade war could be brewing following tariff proposal - KABB",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
-      "title": "US announces new tariffs on host of countries including China - BBC",
+      "title": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan? - Al",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "台股/半導體",
-      "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI? - Al",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "What Is Going on With Taiwan Semiconductor Stock on Friday? - Benzinga",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "World’s leading semiconductor manufacturer eyes Brazos County for 3,200+ acre fa",
+      "title": "Taiwan Semiconductor Manufacturing Co. | History, Leadership, Technologies, & Fa",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -629,28 +617,40 @@
       "sent_val": 0
     },
     {
+      "label": "台股/半導體",
+      "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Taiwan Semiconductor Manufacturing (NYSE:TSM) Stock May Be Reasonable After New ",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
       "label": "聯準會",
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow ",
+      "title": "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: ",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Stocks’ Swoon and Higher Interest Rates Are a Bad Combo for the Economy - Barron",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "The Federal Reserve sends a troubling signal to S&P 500 investors - TheStreet",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Scott Bessent sends the Fed a stern warning it cannot ignore - Yahoo Finance",
       "sentiment": "⚠️偏空",
       "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "Gold Steadies as Fed Rate Path and AI Stocks Frame Volatile Week - Yahoo Finance",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Hawkish Fed poised to raise rates despite stock market turmoil - Financial Times",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Wall St Week Ahead Volatile stock market confronts jobs data, rate view as next ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
     }
   ]
 }
