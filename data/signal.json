@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-30 05:29",
+  "generated_at": "2026-12-01 01:26",
   "mode": "morning",
   "signal_date": "2026-11-27",
-  "trade_date": "2026-12-01",
+  "trade_date": "2026-12-02",
   "direction": 0,
-  "total_score": -2,
+  "total_score": 1,
   "tw_score": -8,
-  "intl_score": 9,
+  "intl_score": 10,
   "news_score": -2,
   "psy_score": 0,
   "inst_score": 1,
-  "foreign_fut_net": -79,
+  "foreign_fut_net": 0,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-8) vs 國際(+9) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-8) vs 國際(+10) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率60% → 正常門檻 ±6",
   "tw_last_close": 39308.078125,
@@ -20,8 +20,8 @@
   "tw_ma5": 38717.91171875,
   "tw_ma10": 38937.68359375,
   "tw_rsi": 43.90886164809012,
-  "tw_macd": -1886.9376707815318,
-  "tw_macds": -1857.5309645518098,
+  "tw_macd": -1886.927514909592,
+  "tw_macds": -1857.5160294953598,
   "tw_prev_close_up": true,
   "tw_ma5_p2": 38062.95390625,
   "tw_ma10_p2": 39374.387890625,
@@ -413,53 +413,53 @@
     }
   ],
   "gold": {
-    "price_usd": 3668.5,
-    "chg_pct": 3.7530388975433135,
-    "signal": -2,
-    "level": "danger",
-    "warning": "黃金大漲 +3.8%，市場恐慌情緒強烈 → 明日偏空 ⚠️⚠️",
-    "oil_usd": 83.08000183105469,
-    "oil_chg": -0.717015382329035
+    "price_usd": 3663.199951171875,
+    "chg_pct": 0.6484188614793783,
+    "signal": 0,
+    "level": "neutral",
+    "warning": "黃金小幅變動 +0.6%，影響中性",
+    "oil_usd": 83.68000030517578,
+    "oil_chg": 0.722193621686728
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7297.490234375,
-      "chg_pct": 1.5970202713969834,
+      "price": 7345.759765625,
+      "chg_pct": 0.6614538656403435,
       "signal": 1,
-      "note": "+1.60%",
+      "note": "+0.66%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 50774.94140625,
-      "chg_pct": 1.179667988263257,
-      "signal": 1,
-      "note": "+1.18%",
+      "price": 50857.3984375,
+      "chg_pct": 0.1623970977933028,
+      "signal": 0,
+      "note": "+0.16%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 24129.5,
-      "chg_pct": 2.3051971980625923,
+      "price": 24455.005859375,
+      "chg_pct": 1.3489954593961748,
       "signal": 1,
-      "note": "+2.31%",
+      "note": "+1.35%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9186.7099609375,
-      "chg_pct": 4.693517536169836,
+      "price": 9543.0830078125,
+      "chg_pct": 3.8792238830911376,
       "signal": 1,
-      "note": "+4.69%",
+      "note": "+3.88%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 23.809999465942383,
-      "chg_pct": -11.156715881481908,
+      "price": 22.399999618530273,
+      "chg_pct": -5.9218810543400515,
       "signal": 0,
-      "note": "VIX=23.8(中性)",
+      "note": "VIX=22.4(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -488,10 +488,10 @@
     },
     "上證指數": {
       "category": "A股",
-      "price": 3606.487060546875,
-      "chg_pct": 3.7276208247430063,
-      "signal": 1,
-      "note": "+3.73%",
+      "price": NaN,
+      "chg_pct": NaN,
+      "signal": 0,
+      "note": "+nan%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
@@ -504,81 +504,81 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 104.01000213623047,
-      "chg_pct": 0.32796756370253854,
+      "price": 104.5270004272461,
+      "chg_pct": 0.4970659363495347,
       "signal": -1,
-      "note": "+0.33%(偏空)",
+      "note": "+0.50%(偏空)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3668.5,
-      "chg_pct": 3.7530388975433135,
-      "signal": -1,
-      "note": "+3.75%(避險↑)",
+      "price": 3663.199951171875,
+      "chg_pct": 0.6484188614793783,
+      "signal": 0,
+      "note": "+0.65%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 83.08000183105469,
-      "chg_pct": -0.717015382329035,
-      "signal": -1,
-      "note": "-0.72%",
+      "price": 83.68000030517578,
+      "chg_pct": 0.722193621686728,
+      "signal": 1,
+      "note": "+0.72%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 4.935999870300293,
-      "chg_pct": 1.8151778013420488,
+      "price": 4.965000152587891,
+      "chg_pct": 0.5875259937118548,
       "signal": 0,
-      "note": "4.94%(+1.82%)",
+      "note": "4.97%(+0.59%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 59622.8984375,
-      "chg_pct": 0.5082085913841727,
-      "signal": 1,
-      "note": "+0.51%",
+      "price": 58896.71875,
+      "chg_pct": -1.7724729224708247,
+      "signal": -1,
+      "note": "-1.77%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists - The ",
+      "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed - A",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "The Trump Tariffs, Round IV - Paul Krugman | Substack",
+      "title": "Trump says he is working on legislation to bring film, TV production back to US ",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump Posts That He’s “Working On Legislation To Bring Back Film & TV To United ",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Judge won't issue long-term ban on taxpayer-funded, pro-Trump ads critics called",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "川普動態",
-      "title": "Disregarding Trump criticism, Fox host refers to ‘AI’ instead of ‘super intellig",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "'I don't think it was': House Republican says Trump intervention in Jensen Huang",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Republicans have tried not to break with Trump on trade. It's getting harder. - ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump’s tariffs have become America’s new normal - Al Jazeera",
+      "title": "Opinion | Should Democrats end Trump’s tariffs? It’s an easy decision. - The Was",
       "sentiment": "⚠️偏空",
       "sent_val": -1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says Israel should form government before new strikes on Iran: Axios - The",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "關稅/貿易",
@@ -600,55 +600,31 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan? - Al",
+      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
       "sentiment": "⚠️偏空",
       "sent_val": -1
+    },
+    {
+      "label": "台股/半導體",
+      "title": "What Taiwan Can Teach America About Building a Chip Industry - The New York Time",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Market stabilisation measures will eventually end, Taiwan regulator says - Reute",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Why TSMC Stock Is Climbing Today Ahead of Trump’s Arizona Plant Visit? - Benzing",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "台股/半導體",
       "title": "Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Mainland Chinese chip packager banks on US curbs, AI boom to close Taiwan gap - ",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Volatile stock market confronts jobs data, rate view as next tests - Yahoo Finan",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow ",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path - Bloomberg",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Stocks’ Swoon and Higher Interest Rates Are a Bad Combo for the Economy - Barron",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
