@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-01 12:18",
+  "generated_at": "2026-12-01 18:16",
   "mode": "morning",
   "signal_date": "2026-12-01",
   "trade_date": "2026-12-02",
   "direction": 0,
-  "total_score": 9,
+  "total_score": 10,
   "tw_score": 3,
-  "intl_score": 8,
+  "intl_score": 9,
   "news_score": -2,
   "psy_score": 0,
   "inst_score": 0,
-  "foreign_fut_net": -2454,
+  "foreign_fut_net": -568,
   "foreign_cash_b": 0,
-  "veto_msg": "RSI=44 過熱(需45~72)或過冷 → 觀望",
+  "veto_msg": "RSI=43 過熱(需45~72)或過冷 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 41813.7890625,
-  "tw_chg_pct": 1.688341112827918,
-  "tw_ma5": 39917.73125,
-  "tw_ma10": 39117.798828125,
-  "tw_rsi": 43.647112163053194,
-  "tw_macd": -1364.1198167591792,
-  "tw_macds": -1723.3103667346822,
+  "tw_last_close": 41540.0390625,
+  "tw_chg_pct": 1.0225994040813813,
+  "tw_ma5": 39862.98125,
+  "tw_ma10": 39090.423828125,
+  "tw_rsi": 42.8333248847385,
+  "tw_macd": -1385.9574235967812,
+  "tw_macds": -1727.6778881022028,
   "tw_prev_close_up": true,
   "tw_ma5_p2": 39579.44375,
   "tw_ma10_p2": 38945.630859375,
   "tw_ma20_p2": 40671.3478515625,
-  "tw_ma20": 40596.6603515625,
+  "tw_ma20": 40582.9728515625,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3662.300048828125,
-    "chg_pct": 0.6236935532146187,
+    "price_usd": 3678.60009765625,
+    "chg_pct": 0.3491747683351385,
     "signal": 0,
     "level": "neutral",
-    "warning": "黃金小幅變動 +0.6%，影響中性",
-    "oil_usd": 83.73999786376953,
-    "oil_chg": 0.7944102288983605
+    "warning": "黃金小幅變動 +0.3%，影響中性",
+    "oil_usd": 83.45999908447266,
+    "oil_chg": 1.286404780297052
   },
   "intl_data": {
     "S&P500": {
@@ -440,90 +440,90 @@
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 24479.20703125,
-      "chg_pct": 1.4492924894838268,
+      "price": 24479.2109375,
+      "chg_pct": 1.4493086781740194,
       "signal": 1,
       "note": "+1.45%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9438.708984375,
-      "chg_pct": 2.743082393033159,
+      "price": 9438.7099609375,
+      "chg_pct": 2.7430930231989548,
       "signal": 1,
       "note": "+2.74%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 21.959999084472656,
-      "chg_pct": -7.769846379526178,
+      "price": 21.309999465942383,
+      "chg_pct": -2.959925526544631,
       "signal": 0,
-      "note": "VIX=22.0(中性)",
+      "note": "VIX=21.3(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 60409.48828125,
-      "chg_pct": 0.563898871330889,
+      "price": 60355.8515625,
+      "chg_pct": 0.47460962698151765,
       "signal": 1,
-      "note": "+0.56%",
+      "note": "+0.47%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5343.43994140625,
-      "chg_pct": 2.3418126849114502,
+      "price": 5284.580078125,
+      "chg_pct": 1.214481757897442,
       "signal": 1,
-      "note": "+2.34%",
+      "note": "+1.21%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22725.830078125,
-      "chg_pct": -0.7710955203647539,
+      "price": 22800.890625,
+      "chg_pct": -0.44335497973570626,
       "signal": -1,
-      "note": "-0.77%",
+      "note": "-0.44%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3651.21435546875,
-      "chg_pct": -0.6334913302148556,
+      "price": 3653.222412109375,
+      "chg_pct": -0.5788427782088018,
       "signal": -1,
-      "note": "-0.63%",
+      "note": "-0.58%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 41813.7890625,
-      "chg_pct": 1.6883411128279249,
+      "price": 41540.0390625,
+      "chg_pct": 1.0225994040813728,
       "signal": 1,
-      "note": "+1.69%",
+      "note": "+1.02%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 104.3479995727539,
-      "chg_pct": 0.3249662816858079,
-      "signal": -1,
-      "note": "+0.32%(偏空)",
+      "price": 104.13099670410156,
+      "chg_pct": -0.24811063038722303,
+      "signal": 0,
+      "note": "-0.25%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3662.300048828125,
-      "chg_pct": 0.6236935532146187,
+      "price": 3678.60009765625,
+      "chg_pct": 0.3491747683351385,
       "signal": 0,
-      "note": "+0.62%()",
+      "note": "+0.35%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 83.73999786376953,
-      "chg_pct": 0.7944102288983605,
+      "price": 83.45999908447266,
+      "chg_pct": 1.286404780297052,
       "signal": 1,
-      "note": "+0.79%",
+      "note": "+1.29%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,29 +536,17 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 60415.25,
-      "chg_pct": 0.7601226557412336,
+      "price": 61035.9296875,
+      "chg_pct": 2.519951113857773,
       "signal": 1,
-      "note": "+0.76%",
+      "note": "+2.52%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism - The New York Times",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new prop",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump to end restrictions on cooperation with Azerbaijan, US official says - Reu",
+      "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed - A",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -570,13 +558,25 @@
     },
     {
       "label": "川普動態",
-      "title": "Opinion | Should Democrats end Trump’s tariffs? It’s an easy decision. - The Was",
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new prop",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Democrats Weigh Trump Tariff Clawback But Signal Some Will Stay - Bloomberg.com",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "川普動態",
-      "title": "Trump officials warn US companies of China risks amid Nvidia scandal - The Guard",
+      "title": "Trump to end restrictions on cooperation with Azerbaijan, US official says - Reu",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Opinion | Should Democrats end Trump’s tariffs? It’s an easy decision. - The Was",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -612,7 +612,7 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027? - The Motley ",
+      "title": "Congressman Hamadeh Welcomes President Trump to Arizona for TSMC’s Historic Grou",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -624,31 +624,31 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Qualcomm grants CEO, CFO collective $65M in incentive awards - CFO Dive",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Taiwan shares end up but off high as TSMC's gains eroded - Focus Taiwan",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "聯準會",
-      "title": "Bill Ackman sees a ‘bull run’ to end 2026 - CNBC",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "聯準會",
-      "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery - Bloomberg.com",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "聯準會",
+      "title": "Stock Market Forecast for December 2026: Wall Street Weighs Fed Rate Hikes Again",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "聯準會",
       "title": "What a wobbling stock market means for Fed rate hikes - Axios",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Stock market outlook: The correction is over, and the ‘next leg of the bull mark",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
