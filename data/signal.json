@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-03 01:06",
+  "generated_at": "2026-12-03 04:09",
   "mode": "morning",
   "signal_date": "2026-12-01",
   "trade_date": "2026-12-04",
   "direction": 0,
-  "total_score": -2,
+  "total_score": 2,
   "tw_score": 3,
-  "intl_score": -4,
+  "intl_score": 0,
   "news_score": -2,
   "psy_score": 0,
   "inst_score": 2,
   "foreign_fut_net": 2503,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(+3) vs 國際(-4) 方向相反 → 觀望",
+  "veto_msg": "RSI=43 過熱(需45~72)或過冷 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
   "tw_last_close": 41540.0390625,
@@ -413,53 +413,53 @@
     }
   ],
   "gold": {
-    "price_usd": 3671.699951171875,
-    "chg_pct": 1.212889726058696,
+    "price_usd": 3689.0,
+    "chg_pct": 1.6897772597847547,
     "signal": -1,
     "level": "warn",
-    "warning": "黃金上漲 +1.2%，避險需求增加 → 明日偏空 ⚠️",
-    "oil_usd": 86.62000274658203,
-    "oil_chg": 0.2430263575659822
+    "warning": "黃金上漲 +1.7%，避險需求增加 → 明日偏空 ⚠️",
+    "oil_usd": 87.02999877929688,
+    "oil_chg": 0.7175038663484824
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7407.169921875,
-      "chg_pct": 0.04010867459229552,
+      "price": 7420.4501953125,
+      "chg_pct": 0.2194700247339025,
       "signal": 0,
-      "note": "+0.04%",
+      "note": "+0.22%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 51330.1484375,
-      "chg_pct": 0.7751404124286281,
+      "price": 51359.140625,
+      "chg_pct": 0.8320600172829454,
       "signal": 1,
-      "note": "+0.78%",
+      "note": "+0.83%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 24660.24609375,
-      "chg_pct": -0.5637274243232554,
-      "signal": -1,
-      "note": "-0.56%",
+      "price": 24777.638671875,
+      "chg_pct": -0.09037122372323772,
+      "signal": 0,
+      "note": "-0.09%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9655.6201171875,
-      "chg_pct": -2.302599693074978,
+      "price": 9743.6455078125,
+      "chg_pct": -1.4119420532040918,
       "signal": -1,
-      "note": "-2.30%",
+      "note": "-1.41%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 18.690000534057617,
-      "chg_pct": -2.9594999379567026,
+      "price": 18.5,
+      "chg_pct": -3.946003218328927,
       "signal": 1,
-      "note": "VIX=18.7(低恐慌)",
+      "note": "VIX=18.5(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -472,10 +472,10 @@
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": NaN,
-      "chg_pct": NaN,
-      "signal": 0,
-      "note": "+nan%",
+      "price": 5284.580078125,
+      "chg_pct": 1.214481757897442,
+      "signal": 1,
+      "note": "+1.21%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
@@ -504,49 +504,55 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 104.89800262451172,
-      "chg_pct": 0.16997842029570462,
+      "price": 104.83399963378906,
+      "chg_pct": 0.10886020985206027,
       "signal": 0,
-      "note": "+0.17%(中性)",
+      "note": "+0.11%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3671.699951171875,
-      "chg_pct": 1.212889726058696,
+      "price": 3689.0,
+      "chg_pct": 1.6897772597847547,
       "signal": -1,
-      "note": "+1.21%(避險↑)",
+      "note": "+1.69%(避險↑)",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 86.62000274658203,
-      "chg_pct": 0.2430263575659822,
-      "signal": 0,
-      "note": "+0.24%",
+      "price": 87.02999877929688,
+      "chg_pct": 0.7175038663484824,
+      "signal": 1,
+      "note": "+0.72%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.072000026702881,
-      "chg_pct": 0.35615603953804725,
+      "price": 5.078000068664551,
+      "chg_pct": 0.47487471938406306,
       "signal": 0,
-      "note": "5.07%(+0.36%)",
+      "note": "5.08%(+0.47%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 59665.48046875,
-      "chg_pct": 0.07362843454403996,
+      "price": 59667.921875,
+      "chg_pct": 0.07772327095532534,
       "signal": 0,
-      "note": "+0.07%",
+      "note": "+0.08%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Trump proposes a new wave of tariffs on China, E.U. and other trade partners - N",
+      "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump proposes new tariffs on China, Europe and other trade partners - The Washi",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -561,12 +567,6 @@
       "title": "Are Trump’s tariffs aimed at securing US-friendly trade deals? - Al Jazeera",
       "sentiment": "⚪中性",
       "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump proposes new tariffs on China, Europe and other trade partners - The Washi",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
     },
     {
       "label": "川普動態",
@@ -612,6 +612,12 @@
     },
     {
       "label": "台股/半導體",
+      "title": "Taiwan Semiconductor Is Up 24% This Year but It's Lagging Behind Intel and AMD. ",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
       "title": "Taiwanese Semiconductor Company Files Tax Abatement Application for Brazos Count",
       "sentiment": "⚪中性",
       "sent_val": 0
@@ -623,22 +629,10 @@
       "sent_val": 0
     },
     {
-      "label": "台股/半導體",
-      "title": "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027? - The ",
+      "label": "聯準會",
+      "title": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Goin",
       "sentiment": "⚪中性",
       "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Why market pros are growing worried that the Fed is about to make a big mistake ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Fed to raise interest rates this month and again early next year - Reuters",
-      "sentiment": "✅偏多",
-      "sent_val": 1
     },
     {
       "label": "聯準會",
@@ -649,6 +643,12 @@
     {
       "label": "聯準會",
       "title": "How will the stock market end 2026? Analysts weigh in - ABC News - Breaking News",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Why market pros are growing worried that the Fed is about to make a big mistake ",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
