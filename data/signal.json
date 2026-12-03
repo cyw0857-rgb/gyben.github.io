@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-03 13:36",
+  "generated_at": "2026-12-03 14:56",
   "mode": "morning",
   "signal_date": "2026-12-03",
   "trade_date": "2026-12-04",
   "direction": 0,
   "total_score": -2,
   "tw_score": 3,
-  "intl_score": -4,
+  "intl_score": -3,
   "news_score": -2,
   "psy_score": 0,
   "inst_score": 1,
   "foreign_fut_net": 0,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(+3) vs 國際(-4) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(+3) vs 國際(-3) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 42115.8984375,
-  "tw_chg_pct": 2.094168702946786,
-  "tw_ma5": 41067.115625,
-  "tw_ma10": 39565.034765625,
-  "tw_rsi": 45.7537373846977,
-  "tw_macd": -967.7907606409135,
-  "tw_macds": -1490.9174478702678,
+  "tw_last_close": 42043.08984375,
+  "tw_chg_pct": 1.9176716287037099,
+  "tw_ma5": 41052.55390625,
+  "tw_ma10": 39557.75390625,
+  "tw_rsi": 45.537760712044374,
+  "tw_macd": -973.5988535896322,
+  "tw_macds": -1492.0790664600115,
   "tw_prev_close_up": false,
   "tw_ma5_p2": 40474.29765625,
   "tw_ma10_p2": 39196.133984375,
   "tw_ma20_p2": 40498.1279296875,
-  "tw_ma20": 40525.1869140625,
+  "tw_ma20": 40521.546484375,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3675.800048828125,
-    "chg_pct": -0.10055581388435927,
-    "signal": 0,
-    "level": "neutral",
-    "warning": "黃金小幅變動 -0.1%，影響中性",
-    "oil_usd": 86.6500015258789,
-    "oil_chg": -0.39084532272672934
+    "price_usd": 3713.60009765625,
+    "chg_pct": 0.9267590068283734,
+    "signal": -1,
+    "level": "warn",
+    "warning": "黃金上漲 +0.9%，避險需求增加 → 明日偏空 ⚠️",
+    "oil_usd": 86.80999755859375,
+    "oil_chg": -0.20692069156924256
   },
   "intl_data": {
     "S&P500": {
@@ -464,82 +464,82 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 61651.6484375,
-      "chg_pct": 1.6804751507523623,
+      "price": 61609.8984375,
+      "chg_pct": 1.611617951551152,
       "signal": 1,
-      "note": "+1.68%",
+      "note": "+1.61%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5533.43994140625,
-      "chg_pct": 3.4508303235256124,
+      "price": 5518.27001953125,
+      "chg_pct": 3.167219941822809,
       "signal": 1,
-      "note": "+3.45%",
+      "note": "+3.17%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22445.689453125,
-      "chg_pct": -0.9604059417587678,
+      "price": 22543.2890625,
+      "chg_pct": -0.5297564082289731,
       "signal": -1,
-      "note": "-0.96%",
+      "note": "-0.53%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3655.015869140625,
-      "chg_pct": -0.34732456445144166,
-      "signal": -1,
-      "note": "-0.35%",
+      "price": 3657.69140625,
+      "chg_pct": -0.2743770203853739,
+      "signal": 0,
+      "note": "-0.27%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 42118.69140625,
-      "chg_pct": 2.1009392060898544,
+      "price": 42043.08984375,
+      "chg_pct": 1.9176716287037137,
       "signal": 1,
-      "note": "+2.10%",
+      "note": "+1.92%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 105.05400085449219,
-      "chg_pct": 0.20412487989015532,
+      "price": 105.01799774169922,
+      "chg_pct": 0.16978387068510567,
       "signal": 0,
-      "note": "+0.20%(中性)",
+      "note": "+0.17%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3675.800048828125,
-      "chg_pct": -0.10055581388435927,
+      "price": 3713.60009765625,
+      "chg_pct": 0.9267590068283734,
       "signal": 0,
-      "note": "-0.10%()",
+      "note": "+0.93%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 86.6500015258789,
-      "chg_pct": -0.39084532272672934,
-      "signal": -1,
-      "note": "-0.39%",
+      "price": 86.80999755859375,
+      "chg_pct": -0.20692069156924256,
+      "signal": 0,
+      "note": "-0.21%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.075999736785889,
-      "chg_pct": 0.4352955362040553,
+      "price": 5.076000213623047,
+      "chg_pct": 0.4353049710510589,
       "signal": 0,
       "note": "5.08%(+0.44%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 57502.5703125,
-      "chg_pct": -3.554101797633184,
+      "price": 57001.6015625,
+      "chg_pct": -4.394349125752426,
       "signal": -1,
-      "note": "-3.55%",
+      "note": "-4.39%",
       "desc": "風險偏好指標"
     }
   },
@@ -552,15 +552,21 @@
     },
     {
       "label": "川普動態",
+      "title": "Canada may one day thank Trump, envoy says - Politico",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
       "title": "Trump blasts decision to remove John Wayne's name from Orange County airport - A",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Canada may one day thank Trump, envoy says - Politico",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant - The Ne",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "川普動態",
@@ -570,13 +576,7 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump Calls Schumer, Hinting at Possible Deals in New Congress - The New York Ti",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump calls Schumer to congratulate him on election as Senate majority leader - ",
+      "title": "Trump administration proposes new school lunch rules and a definition of ultrapr",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -618,15 +618,21 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwanese Semiconductor Company Files Tax Abatement Application for Brazos Count",
+      "title": "What Taiwan Can Teach America About Building a Chip Industry - The New York Time",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "What Taiwan Can Teach America About Building a Chip Industry - The New York Time",
+      "title": "Taiwanese Semiconductor Company Files Tax Abatement Application for Brazos Count",
       "sentiment": "⚪中性",
       "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Dollar rallies on U.S. growth, interest rate bets - CNBC",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "聯準會",
@@ -636,19 +642,13 @@
     },
     {
       "label": "聯準會",
-      "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates - CN",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Why market pros are growing worried that the Fed is about to make a big mistake ",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a ",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "How will Fed rate hikes impact markets? - UBS",
+      "title": "How will the stock market end 2026? Analysts weigh in - ABC News - Breaking News",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
