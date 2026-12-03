@@ -262,13 +262,13 @@ tr:hover td{background:rgba(255,255,255,.014)}
   </div>
   <div style="text-align:right">
     <div style="font-size:.6rem;color:var(--muted);margin-bottom:5px">
-      資料：2026-12-03 14:56 &nbsp;·&nbsp; 現在：<span id="live-clock" style="color:#60a5fa">──:──:──</span>
+      資料：2026-12-04 00:07 &nbsp;·&nbsp; 現在：<span id="live-clock" style="color:#60a5fa">──:──:──</span>
     </div>
     <div style="display:flex;gap:5px;justify-content:flex-end;flex-wrap:wrap">
-      <span class="chip chip-b">台指 42,043</span>
-      <span class="chip chip-g">RSI 46</span>
+      <span class="chip chip-b">台指 41,252</span>
+      <span class="chip chip-g">RSI 45</span>
       <span class="chip chip-chip-b">
-        中 -2
+        中 +2
       </span>
     </div>
   </div>
@@ -286,24 +286,24 @@ tr:hover td{background:rgba(255,255,255,.014)}
 <!-- ══════════════ FULL-WIDTH ALERTS ════════════════ -->
 
 
-        <div style="background:linear-gradient(135deg,#78350f,#f59e0b);color:#fff;border-radius:14px;
+        <div style="background:linear-gradient(135deg,#7f1d1d,#ef4444);color:#fff;border-radius:14px;
                     padding:14px 18px;margin-bottom:14px">
           <div style="font-size:.7rem;opacity:.8;letter-spacing:.1em">🥇 黃金貴金屬即時警示
             <span id="gold-live" style="font-size:.6rem;opacity:.85;margin-left:6px">伺服器資料</span></div>
           <div style="display:flex;align-items:flex-start;gap:16px;margin:8px 0">
             <div style="flex:1">
               <div style="font-size:.62rem;opacity:.75;letter-spacing:.05em">🥇 黃金</div>
-              <div style="font-size:1.25rem;font-weight:800;margin-top:4px"><span id="gold-price">3,714</span><span style="font-size:.72rem;opacity:.8"> / oz</span></div>
-              <div id="gold-chg" style="font-size:.78rem;opacity:.9">▲ +0.93%</div>
+              <div style="font-size:1.25rem;font-weight:800;margin-top:4px"><span id="gold-price">3,779</span><span style="font-size:.72rem;opacity:.8"> / oz</span></div>
+              <div id="gold-chg" style="font-size:.78rem;opacity:.9">▲ +2.70%</div>
             </div>
             
             <div style="flex:1;border-left:1px solid rgba(255,255,255,.2);padding-left:16px">
               <div style="font-size:.62rem;opacity:.75;letter-spacing:.05em">🛢 WTI 原油</div>
-              <div style="font-size:1.25rem;font-weight:800;margin-top:4px"><span id="oil-price">86.8</span></div>
-              <div id="oil-chg" style="font-size:.78rem;opacity:.9">▼ -0.21%</div>
+              <div style="font-size:1.25rem;font-weight:800;margin-top:4px"><span id="oil-price">85.0</span></div>
+              <div id="oil-chg" style="font-size:.78rem;opacity:.9">▼ -2.25%</div>
             </div>
           </div>
-          <div style="font-size:.88rem;opacity:.9">黃金上漲 +0.9%，避險需求增加 → 明日偏空 ⚠️</div>
+          <div style="font-size:.88rem;opacity:.9">黃金大漲 +2.7%，市場恐慌情緒強烈 → 明日偏空 ⚠️⚠️</div>
         </div>
 
 
@@ -314,14 +314,14 @@ tr:hover td{background:rgba(255,255,255,.014)}
   <div id="hero-sig-label" style="font-size:1.95rem;font-weight:900;line-height:1.1;letter-spacing:-.5px">
     ⚪ 明天觀望（不交易）
   </div>
-  <div style="font-size:.85rem;opacity:.85;margin-top:6px">2026-12-04</div>
+  <div style="font-size:.85rem;opacity:.85;margin-top:6px">2026-12-07</div>
   <div id="hero-sig-action" style="background:rgba(0,0,0,.28);border-radius:10px;
               padding:9px 14px;margin-top:11px;font-size:.8rem;line-height:1.5;opacity:.92">
-    台灣技術(+3) vs 國際(-3) 方向相反 → 觀望
+    RSI=45 過熱(需45~72)或過冷 → 觀望
   </div>
-  <div id="hero-score-detail" style="font-size:.67rem;opacity:.55;margin-top:8px;line-height:1.4">台灣技術 +3 ＋ 國際市場 -3 ＋ 新聞 -2＋ 黃金 -1 ＝ 總分 -2（門檻 ±6）</div>
+  <div id="hero-score-detail" style="font-size:.67rem;opacity:.55;margin-top:8px;line-height:1.4">台灣技術 +2 ＋ 國際市場 +3 ＋ 新聞 -2＋ 黃金 -2 ＝ 總分 +2（門檻 ±6）</div>
   <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center">
-    <span style="font-size:.58rem;opacity:.45" id="hero-live-ts">2026-12-03 14:56 更新</span>
+    <span style="font-size:.58rem;opacity:.45" id="hero-live-ts">2026-12-04 00:07 更新</span>
     <button onclick="window.location.reload()" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.75);border-radius:5px;padding:2px 8px;font-size:.58rem;cursor:pointer;line-height:1.6">🔄 刷新</button>
   </div>
 </div>
@@ -424,15 +424,15 @@ tr:hover td{background:rgba(255,255,255,.014)}
 
 <script>
 (function(){
-  var TW_S    = 3;
+  var TW_S    = 2;
   var INST_S  = 1;
   var THRESH  = 6;
   var MAX_TOT = 16;
   /* ── 凍結的台灣技術濾網輸入（隔夜不變，與後端 signal_engine 的 veto 完全同步）── */
-  var V_RSI=45.537760712044374, V_MA5=41052.55390625, V_MA10=39557.75390625, V_MA20=40521.546484375;
-  var V_MA5P=40474.29765625, V_MA10P=39196.133984375, V_MA20P=40498.1279296875;
-  var V_MACD=-973.5988535896322, V_MACDS=-1492.0790664600115, V_FUT=0;
-  var TRADE_DATE_H='2026-12-04';
+  var V_RSI=44.91169763770817, V_MA5=40474.29765625, V_MA10=39196.133984375, V_MA20=40498.1279296875;
+  var V_MA5P=39862.98125, V_MA10P=39090.423828125, V_MA20P=40582.9728515625;
+  var V_MACD=-1197.7840459792205, V_MACDS=-1621.6991196776064, V_FUT=493;
+  var TRADE_DATE_H='2026-12-07';
   function sgn(v){return (v>=0?'+':'')+v;}
   function pad2(n){return n<10?'0'+n:''+n;}
   function todayStr_(){var d=new Date();return d.getFullYear()+'-'+pad2(d.getMonth()+1)+'-'+pad2(d.getDate());}
@@ -611,7 +611,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
 <div class="card" style="padding:12px">
 
   <div style="display:flex;justify-content:flex-end;align-items:center;gap:6px;margin-bottom:8px">
-    <span style="font-size:.6rem;color:#64748b">2026-12-03 14:56</span>
+    <span style="font-size:.6rem;color:#64748b">2026-12-04 00:07</span>
     <button onclick="window.location.reload()" style="background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);color:#60a5fa;border-radius:5px;padding:2px 8px;font-size:.6rem;cursor:pointer;line-height:1.6">🔄 刷新</button>
   </div>
 
@@ -776,7 +776,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
         </div>
       </div>
       <div style="font-size:.65rem;color:#4b5563;margin-top:10px;text-align:center">
-        ⚠️ 以上為回測信號，不保證獲利｜交易時間 08:45 進場 · 13:25 出場｜<span id="sig-lc">昨收 42,043</span>
+        ⚠️ 以上為回測信號，不保證獲利｜交易時間 08:45 進場 · 13:25 出場｜<span id="sig-lc">昨收 41,252</span>
       </div>
     </div>
     
@@ -1736,14 +1736,14 @@ tr:hover td{background:rgba(255,255,255,.014)}
   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px">
     <h2 style="margin:0">💰 定期定額追蹤</h2>
     <span style="font-size:.62rem;color:#94a3b8;background:#0b1628;border:1px solid #1e3050;
-                 border-radius:999px;padding:2px 9px">📅 資料時間 2026-12-03 15:02</span>
+                 border-radius:999px;padding:2px 9px">📅 資料時間 2026-12-04 00:09</span>
   </div>
   <div style="font-size:.7rem;color:#94a3b8;margin-top:2px">
     每月 25 號投入 NT$45,000（009816 + 00992A 各 NT$22,500）
   </div>
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:#0b1628;border:1px solid #1e3050;border-radius:12px;padding:12px 10px;margin:10px 0 14px"><div style="text-align:center"><div style="font-size:.62rem;color:#64748b">總投入</div><div style="font-size:1.02rem;font-weight:800;color:#e2e8f0">$270,000</div></div><div style="text-align:center"><div style="font-size:.62rem;color:#64748b">總市值</div><div style="font-size:1.02rem;font-weight:800;color:#e2e8f0">$249,547</div></div><div style="text-align:center"><div style="font-size:.62rem;color:#64748b">損益</div><div style="font-size:1.02rem;font-weight:800;color:#ef4444">▼$20,453</div></div><div style="text-align:center"><div style="font-size:.62rem;color:#64748b">報酬率</div><div style="font-size:1.02rem;font-weight:800;color:#ef4444">-7.58%</div></div></div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:#0b1628;border:1px solid #1e3050;border-radius:12px;padding:12px 10px;margin:10px 0 14px"><div style="text-align:center"><div style="font-size:.62rem;color:#64748b">總投入</div><div style="font-size:1.02rem;font-weight:800;color:#e2e8f0">$270,000</div></div><div style="text-align:center"><div style="font-size:.62rem;color:#64748b">總市值</div><div style="font-size:1.02rem;font-weight:800;color:#e2e8f0">$239,802</div></div><div style="text-align:center"><div style="font-size:.62rem;color:#64748b">損益</div><div style="font-size:1.02rem;font-weight:800;color:#ef4444">▼$30,198</div></div><div style="text-align:center"><div style="font-size:.62rem;color:#64748b">報酬率</div><div style="font-size:1.02rem;font-weight:800;color:#ef4444">-11.18%</div></div></div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
-    <div style="background:#0b1628;border:1px solid #1e3050;border-radius:12px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:baseline"><div><div style="font-weight:800;color:#e2e8f0;font-size:.92rem">凱基台灣TOP50</div><div style="font-size:.62rem;color:#64748b">009816.TW</div></div><div style="text-align:right"><div id="dca-last-009816.TW" style="font-size:1.1rem;font-weight:800;color:#e2e8f0">14.52</div><div id="dca-chg-009816.TW" style="font-size:.7rem;font-weight:700;color:#10b981">▲0.83%</div></div></div><div style="margin-top:8px"><svg width="120" height="34" viewBox="0 0 120 34" style="display:block"><polyline points="0.0,2.8 4.1,4.0 8.3,4.0 12.4,4.3 16.6,2.0 20.7,3.3 24.8,6.2 29.0,7.1 33.1,11.5 37.2,12.6 41.4,15.8 45.5,21.2 49.7,15.7 53.8,13.2 57.9,8.9 62.1,11.6 66.2,10.0 70.3,17.0 74.5,19.6 78.6,19.9 82.8,24.4 86.9,32.0 91.0,29.6 95.2,18.9 99.3,25.9 103.4,22.7 107.6,23.0 111.7,18.5 115.9,16.9 120.0,15.9" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div><div style="font-size:.56rem;color:#475569;text-align:right">近30日</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;margin-top:8px;font-size:.72rem"><div style="color:#64748b">持有股數</div><div style="text-align:right;color:#e2e8f0;font-weight:700">8,940.32</div><div style="color:#64748b">平均成本</div><div style="text-align:right;color:#e2e8f0">$15.10</div><div style="color:#64748b">投入金額</div><div style="text-align:right;color:#e2e8f0">$135,000</div><div style="color:#64748b">目前市值</div><div style="text-align:right;color:#e2e8f0">$129,813</div><div style="color:#64748b">損益</div><div style="text-align:right;color:#ef4444;font-weight:800">$-5,187（-3.84%）</div></div><div style="font-size:.6rem;color:#475569;margin-top:5px">已扣款 6 次</div></div><div style="background:#0b1628;border:1px solid #1e3050;border-radius:12px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:baseline"><div><div style="font-weight:800;color:#e2e8f0;font-size:.92rem">群益台灣科技創新主動式</div><div style="font-size:.62rem;color:#64748b">00992A.TW</div></div><div style="text-align:right"><div id="dca-last-00992A.TW" style="font-size:1.1rem;font-weight:800;color:#e2e8f0">14.19</div><div id="dca-chg-00992A.TW" style="font-size:.7rem;font-weight:700;color:#10b981">▲3.28%</div></div></div><div style="margin-top:8px"><svg width="120" height="34" viewBox="0 0 120 34" style="display:block"><polyline points="0.0,2.0 4.1,4.4 8.3,4.4 12.4,6.5 16.6,3.1 20.7,5.7 24.8,9.3 29.0,9.1 33.1,13.9 37.2,13.9 41.4,19.0 45.5,23.1 49.7,18.9 53.8,15.3 57.9,12.2 62.1,15.5 66.2,14.2 70.3,20.0 74.5,23.3 78.6,22.1 82.8,27.3 86.9,32.0 91.0,28.8 95.2,24.0 99.3,27.2 103.4,22.6 107.6,24.1 111.7,20.0 115.9,18.2 120.0,16.3" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div><div style="font-size:.56rem;color:#475569;text-align:right">近30日</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;margin-top:8px;font-size:.72rem"><div style="color:#64748b">持有股數</div><div style="text-align:right;color:#e2e8f0;font-weight:700">8,437.90</div><div style="color:#64748b">平均成本</div><div style="text-align:right;color:#e2e8f0">$16.00</div><div style="color:#64748b">投入金額</div><div style="text-align:right;color:#e2e8f0">$135,000</div><div style="color:#64748b">目前市值</div><div style="text-align:right;color:#e2e8f0">$119,734</div><div style="color:#64748b">損益</div><div style="text-align:right;color:#ef4444;font-weight:800">$-15,266（-11.31%）</div></div><div style="font-size:.6rem;color:#475569;margin-top:5px">已扣款 6 次</div></div>
+    <div style="background:#0b1628;border:1px solid #1e3050;border-radius:12px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:baseline"><div><div style="font-weight:800;color:#e2e8f0;font-size:.92rem">凱基台灣TOP50</div><div style="font-size:.62rem;color:#64748b">009816.TW</div></div><div style="text-align:right"><div id="dca-last-009816.TW" style="font-size:1.1rem;font-weight:800;color:#e2e8f0">14.27</div><div id="dca-chg-009816.TW" style="font-size:.7rem;font-weight:700;color:#ef4444">▼0.90%</div></div></div><div style="margin-top:8px"><svg width="120" height="34" viewBox="0 0 120 34" style="display:block"><polyline points="0.0,2.8 4.1,4.0 8.3,4.0 12.4,4.3 16.6,2.0 20.7,3.3 24.8,6.2 29.0,7.1 33.1,11.5 37.2,12.6 41.4,15.8 45.5,21.2 49.7,15.7 53.8,13.2 57.9,8.9 62.1,11.6 66.2,10.0 70.3,17.0 74.5,19.6 78.6,19.9 82.8,24.4 86.9,32.0 91.0,29.6 95.2,18.9 99.3,25.9 103.4,22.7 107.6,23.0 111.7,18.5 115.9,16.9 120.0,18.0" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div><div style="font-size:.56rem;color:#475569;text-align:right">近30日</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;margin-top:8px;font-size:.72rem"><div style="color:#64748b">持有股數</div><div style="text-align:right;color:#e2e8f0;font-weight:700">8,940.32</div><div style="color:#64748b">平均成本</div><div style="text-align:right;color:#e2e8f0">$15.10</div><div style="color:#64748b">投入金額</div><div style="text-align:right;color:#e2e8f0">$135,000</div><div style="color:#64748b">目前市值</div><div style="text-align:right;color:#e2e8f0">$127,578</div><div style="color:#64748b">損益</div><div style="text-align:right;color:#ef4444;font-weight:800">$-7,422（-5.50%）</div></div><div style="font-size:.6rem;color:#475569;margin-top:5px">已扣款 6 次</div></div><div style="background:#0b1628;border:1px solid #1e3050;border-radius:12px;padding:12px"><div style="display:flex;justify-content:space-between;align-items:baseline"><div><div style="font-weight:800;color:#e2e8f0;font-size:.92rem">群益台灣科技創新主動式</div><div style="font-size:.62rem;color:#64748b">00992A.TW</div></div><div style="text-align:right"><div id="dca-last-00992A.TW" style="font-size:1.1rem;font-weight:800;color:#e2e8f0">13.30</div><div id="dca-chg-00992A.TW" style="font-size:.7rem;font-weight:700;color:#ef4444">▼3.20%</div></div></div><div style="margin-top:8px"><svg width="120" height="34" viewBox="0 0 120 34" style="display:block"><polyline points="0.0,2.0 4.1,4.4 8.3,4.4 12.4,6.5 16.6,3.1 20.7,5.7 24.8,9.3 29.0,9.1 33.1,13.9 37.2,13.9 41.4,19.0 45.5,23.1 49.7,18.9 53.8,15.3 57.9,12.2 62.1,15.5 66.2,14.2 70.3,20.0 74.5,23.3 78.6,22.1 82.8,27.3 86.9,32.0 91.0,28.8 95.2,24.0 99.3,27.2 103.4,22.6 107.6,24.1 111.7,20.0 115.9,18.2 120.0,20.1" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></div><div style="font-size:.56rem;color:#475569;text-align:right">近30日</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;margin-top:8px;font-size:.72rem"><div style="color:#64748b">持有股數</div><div style="text-align:right;color:#e2e8f0;font-weight:700">8,437.90</div><div style="color:#64748b">平均成本</div><div style="text-align:right;color:#e2e8f0">$16.00</div><div style="color:#64748b">投入金額</div><div style="text-align:right;color:#e2e8f0">$135,000</div><div style="color:#64748b">目前市值</div><div style="text-align:right;color:#e2e8f0">$112,224</div><div style="color:#64748b">損益</div><div style="text-align:right;color:#ef4444;font-weight:800">$-22,776（-16.87%）</div></div><div style="font-size:.6rem;color:#475569;margin-top:5px">已扣款 6 次</div></div>
   </div>
   <div style="margin-top:14px"><div style="font-size:.74rem;font-weight:700;color:#94a3b8;margin-bottom:5px">扣款記錄</div><table style="width:100%;border-collapse:collapse;font-size:.7rem"><tr style="color:#64748b;border-bottom:1px solid #1e3050"><td style="padding:4px 3px">日期</td><td style="padding:4px 3px">標的</td><td style="text-align:right;padding:4px 3px">投入</td><td style="text-align:right;padding:4px 3px">成交價</td><td style="text-align:right;padding:4px 3px">股數</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2026-11-25</td><td style="padding:4px 3px;color:#cbd5e1">群益台灣科技創新主動式</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">$22,500</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">11.78</td><td style="text-align:right;padding:4px 3px;color:#e2e8f0;font-weight:700">1,910.02</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2026-11-25</td><td style="padding:4px 3px;color:#cbd5e1">凱基台灣TOP50</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">$22,500</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">13.39</td><td style="text-align:right;padding:4px 3px;color:#e2e8f0;font-weight:700">1,680.36</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2026-10-27</td><td style="padding:4px 3px;color:#cbd5e1">群益台灣科技創新主動式</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">$22,500</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">16.44</td><td style="text-align:right;padding:4px 3px;color:#e2e8f0;font-weight:700">1,368.61</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2026-10-27</td><td style="padding:4px 3px;color:#cbd5e1">凱基台灣TOP50</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">$22,500</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">15.89</td><td style="text-align:right;padding:4px 3px;color:#e2e8f0;font-weight:700">1,415.98</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2026-09-29</td><td style="padding:4px 3px;color:#cbd5e1">群益台灣科技創新主動式</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">$22,500</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">18.66</td><td style="text-align:right;padding:4px 3px;color:#e2e8f0;font-weight:700">1,205.79</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2026-09-29</td><td style="padding:4px 3px;color:#cbd5e1">凱基台灣TOP50</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">$22,500</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">16.51</td><td style="text-align:right;padding:4px 3px;color:#e2e8f0;font-weight:700">1,362.81</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2026-08-25</td><td style="padding:4px 3px;color:#cbd5e1">群益台灣科技創新主動式</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">$22,500</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">17.09</td><td style="text-align:right;padding:4px 3px;color:#e2e8f0;font-weight:700">1,316.56</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2026-08-25</td><td style="padding:4px 3px;color:#cbd5e1">凱基台灣TOP50</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">$22,500</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">15.00</td><td style="text-align:right;padding:4px 3px;color:#e2e8f0;font-weight:700">1,500.00</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2026-07-27</td><td style="padding:4px 3px;color:#cbd5e1">群益台灣科技創新主動式</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">$22,500</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">15.61</td><td style="text-align:right;padding:4px 3px;color:#e2e8f0;font-weight:700">1,441.38</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2026-07-27</td><td style="padding:4px 3px;color:#cbd5e1">凱基台灣TOP50</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">$22,500</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">14.63</td><td style="text-align:right;padding:4px 3px;color:#e2e8f0;font-weight:700">1,537.94</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2026-06-25</td><td style="padding:4px 3px;color:#cbd5e1">群益台灣科技創新主動式</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">$22,500</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">18.82</td><td style="text-align:right;padding:4px 3px;color:#e2e8f0;font-weight:700">1,195.54</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2026-06-25</td><td style="padding:4px 3px;color:#cbd5e1">凱基台灣TOP50</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">$22,500</td><td style="text-align:right;padding:4px 3px;color:#cbd5e1">15.59</td><td style="text-align:right;padding:4px 3px;color:#e2e8f0;font-weight:700">1,443.23</td></tr></table></div>
   <div style="font-size:.58rem;color:#374155;margin-top:10px">
@@ -1760,14 +1760,14 @@ tr:hover td{background:rgba(255,255,255,.014)}
               padding:12px 16px;display:flex;justify-content:space-between;align-items:center">
     <div style="font-size:.78rem;font-weight:700;color:#f1f5f9">✈️ 長榮航太 (2645.TW)</div>
     <div style="display:flex;align-items:center;gap:6px">
-      <span id="ev-updated" style="font-size:.6rem;color:#64748b">2026-12-03 14:56 更新</span>
+      <span id="ev-updated" style="font-size:.6rem;color:#64748b">2026-12-04 00:07 更新</span>
       <button onclick="window.location.reload()" style="background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);color:#60a5fa;border-radius:5px;padding:2px 8px;font-size:.6rem;cursor:pointer;line-height:1.6">🔄</button>
     </div>
   </div>
 
   <div style="padding:14px 14px 0">
 
-  <div style="background:linear-gradient(135deg,#10243a,#0b1628);border:1px solid #ef444466;border-radius:10px;padding:11px 12px;margin-bottom:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><span style="font-size:.7rem;font-weight:800;color:#e2e8f0">💼 我的持股</span><span style="font-size:.62rem;color:#94a3b8">3,435 股 · 成本 167.3</span></div><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center"><div><div style="font-size:.56rem;color:#64748b">投入成本</div><div style="font-size:.8rem;font-weight:800;color:#cbd5e1">$574,676</div></div><div><div style="font-size:.56rem;color:#64748b">目前市值</div><div id="ev-hval" style="font-size:.8rem;font-weight:800;color:#cbd5e1">$563,340</div></div><div><div style="font-size:.56rem;color:#64748b">淨損益</div><div id="ev-hpnl" style="font-size:.8rem;font-weight:800;color:#ef4444">▼$13,480</div></div><div><div style="font-size:.56rem;color:#64748b">報酬率</div><div id="ev-hret" style="font-size:.8rem;font-weight:800;color:#ef4444">-2.35%</div></div></div><div style="font-size:.54rem;color:#475569;margin-top:6px;text-align:right">淨損益＝現價市值已扣手續費(2.8折)+證交稅，貼近國泰實際參考損益</div></div><script>window.__EV={sym:"2645.TW",shares:3435,invest:574675.50,fee:0.001425,disc:0.28,tax:0.003};</script>
+  <div style="background:linear-gradient(135deg,#10243a,#0b1628);border:1px solid #ef444466;border-radius:10px;padding:11px 12px;margin-bottom:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><span style="font-size:.7rem;font-weight:800;color:#e2e8f0">💼 我的持股</span><span style="font-size:.62rem;color:#94a3b8">3,435 股 · 成本 167.3</span></div><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center"><div><div style="font-size:.56rem;color:#64748b">投入成本</div><div style="font-size:.8rem;font-weight:800;color:#cbd5e1">$574,676</div></div><div><div style="font-size:.56rem;color:#64748b">目前市值</div><div id="ev-hval" style="font-size:.8rem;font-weight:800;color:#cbd5e1">$547,882</div></div><div><div style="font-size:.56rem;color:#64748b">淨損益</div><div id="ev-hpnl" style="font-size:.8rem;font-weight:800;color:#ef4444">▼$28,885</div></div><div><div style="font-size:.56rem;color:#64748b">報酬率</div><div id="ev-hret" style="font-size:.8rem;font-weight:800;color:#ef4444">-5.03%</div></div></div><div style="font-size:.54rem;color:#475569;margin-top:6px;text-align:right">淨損益＝現價市值已扣手續費(2.8折)+證交稅，貼近國泰實際參考損益</div></div><script>window.__EV={sym:"2645.TW",shares:3435,invest:574675.50,fee:0.001425,disc:0.28,tax:0.003};</script>
 
   <!-- 三大法人估算成本均價（JS 由 data/stock_cost_est.json 即時渲染 + 即時股價算價差）-->
   <div id="inst-cost-box" style="display:none;background:#080f1e;border:1px solid #1e3050;border-radius:10px;padding:11px 12px;margin-bottom:12px">
@@ -1788,9 +1788,9 @@ tr:hover td{background:rgba(255,255,255,.014)}
     <!-- 左：價格 + 信號 + 指標 -->
     <div>
       <div style="background:#080f1e;border-radius:10px;padding:12px;margin-bottom:8px;text-align:center">
-        <div id="ev-price" style="font-size:1.7rem;font-weight:900;letter-spacing:-.5px">NT$164.0</div>
-        <div id="ev-chg" style="font-size:.9rem;font-weight:700;color:#10b981;margin-top:2px">▲ +2.82%</div>
-        <div style="font-size:.6rem;color:#475569;margin-top:4px">MA5 161.4 · MA20 158.4 · MA60 166.2</div>
+        <div id="ev-price" style="font-size:1.7rem;font-weight:900;letter-spacing:-.5px">NT$159.5</div>
+        <div id="ev-chg" style="font-size:.9rem;font-weight:700;color:#ef4444;margin-top:2px">▼ -2.15%</div>
+        <div style="font-size:.6rem;color:#475569;margin-top:4px">MA5 160.4 · MA20 157.9 · MA60 166.4</div>
       </div>
       <div style="background:#9ca3af1a;border:1.5px solid #9ca3af;
                   border-radius:10px;padding:10px;margin-bottom:8px;text-align:center">
@@ -1808,11 +1808,11 @@ tr:hover td{background:rgba(255,255,255,.014)}
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5px">
         <div style="background:#080f1e;border-radius:8px;padding:7px;text-align:center">
           <div style="font-size:.58rem;color:#6b7280">RSI</div>
-          <div style="font-size:.88rem;font-weight:800;color:#10b981">48</div>
+          <div style="font-size:.88rem;font-weight:800;color:#10b981">47</div>
         </div>
         <div style="background:#080f1e;border-radius:8px;padding:7px;text-align:center">
           <div style="font-size:.58rem;color:#6b7280">K/D</div>
-          <div style="font-size:.72rem;font-weight:700;color:#f59e0b">81/71</div>
+          <div style="font-size:.72rem;font-weight:700;color:#f59e0b">74/66</div>
         </div>
         <div style="background:#080f1e;border-radius:8px;padding:7px;text-align:center">
           <div style="font-size:.58rem;color:#6b7280">MACD</div>
@@ -1835,14 +1835,14 @@ tr:hover td{background:rgba(255,255,255,.014)}
             <th style="color:#f59e0b;padding:2px 2px;text-align:right">自營</th>
             <th style="color:#94a3b8;padding:2px 2px;text-align:right">合計</th>
           </tr>
-          <tr><td style="color:#94a3b8;padding:4px 3px">11/30</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+94k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-9k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+86k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/27</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-193k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+28k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-164k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/26</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-163k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+36k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-127k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/25</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-108k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-12k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+70k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-50k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/24</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+85k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-4k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+82k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/23</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-144k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+36k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-108k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/20</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+425k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+36k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+461k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/19</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+79k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-1k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+69k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+148k</span></td></tr>
+          <tr><td style="color:#94a3b8;padding:4px 3px">12/03</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+98k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-1k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+6k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+103k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/02</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-146k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+9k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-136k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/01</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-45k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+11k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-33k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/30</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+94k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-9k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+86k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/27</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-193k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+28k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-164k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/26</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-163k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+36k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-127k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/25</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-108k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-12k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+70k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-50k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/24</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+85k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-4k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+82k</span></td></tr>
         </table>
         <div style="margin-top:8px;padding-top:7px;border-top:1px solid #1e3050">
           <div style="font-size:.58rem;color:#6b7280;margin-bottom:4px">5日累計</div>
           <div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:6px">
-            <span style="font-size:.62rem">外資 <span style="color:#ef4444">-283k</span></span>
-            <span style="font-size:.62rem">投信 <span style="color:#ef4444">-12k</span></span>
-            <span style="font-size:.62rem">自營 <span style="color:#10b981">+123k</span></span>
+            <span style="font-size:.62rem">外資 <span style="color:#ef4444">-190k</span></span>
+            <span style="font-size:.62rem">投信 <span style="color:#ef4444">-1k</span></span>
+            <span style="font-size:.62rem">自營 <span style="color:#10b981">+48k</span></span>
           </div>
           <div style="display:flex;gap:5px;flex-wrap:wrap">
             <div style="background:#ef444422;border:1px solid #ef4444;
@@ -1851,7 +1851,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
             <div style="background:#9ca3af22;border:1px solid #9ca3af;
                         border-radius:5px;padding:2px 7px;font-size:.65rem;
                         font-weight:700;color:#9ca3af">散戶 冷清（量縮）</div>
-            <div style="background:#9ca3af22;border:1px solid #9ca3af;border-radius:5px;padding:2px 7px;font-size:.65rem;font-weight:700;color:#9ca3af">投信今日無動作</div>
+            <div style="background:#ef444422;border:1px solid #ef4444;border-radius:5px;padding:2px 7px;font-size:.65rem;font-weight:700;color:#ef4444">📉 投信連賣 1 日</div>
           </div>
           
         </div>
@@ -1859,7 +1859,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
     </div>
   </div>
 
-  <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px"><div style="font-size:.6rem;color:#6b7280;margin-bottom:6px">💳 融資融券（散戶槓桿）</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:7px"><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融資餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">2,332</div><div style="font-size:.6rem">5日 <span style="color:#10b981">-40</span></div></div><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融券餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">10</div><div style="font-size:.6rem">5日 <span style="color:#10b981">+4</span></div></div></div><div style="font-size:.66rem;color:#10b981;font-weight:600">融資5日減少（散戶退場，籌碼沉澱）</div></div>
+  <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px"><div style="font-size:.6rem;color:#6b7280;margin-bottom:6px">💳 融資融券（散戶槓桿）</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:7px"><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融資餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">2,386</div><div style="font-size:.6rem">5日 <span style="color:#10b981">-68</span></div></div><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融券餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">12</div><div style="font-size:.6rem">5日 <span style="color:#10b981">+2</span></div></div></div><div style="font-size:.66rem;color:#10b981;font-weight:600">融資5日減少（散戶退場，籌碼沉澱）</div></div>
 
   <!-- 散戶情緒 -->
   <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px">
@@ -1869,18 +1869,18 @@ tr:hover td{background:rgba(255,255,255,.014)}
       <div style="flex:1">
         <div style="font-size:.58rem;color:#475569;margin-bottom:2px">成交量 / 20日均量</div>
         <div style="background:#162032;border-radius:4px;height:7px;overflow:hidden">
-          <div style="background:#6b7280;height:100%;width:10%;border-radius:4px"></div>
+          <div style="background:#6b7280;height:100%;width:19%;border-radius:4px"></div>
         </div>
       </div>
-      <div style="font-size:.75rem;font-weight:700;color:#6b7280">0.3x</div>
+      <div style="font-size:.75rem;font-weight:700;color:#6b7280">0.6x</div>
     </div>
-    <div style="font-size:.72rem;color:#94a3b8;padding:2px 0">💤 量縮 0.3倍，觀望氣氛濃</div>
+    <div style="font-size:.72rem;color:#94a3b8;padding:2px 0">💤 量縮 0.6倍，觀望氣氛濃</div>
   </div>
 
   <!-- 技術面評分依據 -->
   <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px">
     <div style="font-size:.6rem;color:#6b7280;margin-bottom:6px">📊 技術面評分依據</div>
-    <div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📈</span><span style="color:#cbd5e1">MA5&gt;MA10 短線偏多</span><span style="float:right;color:#10b981;font-weight:700">+1</span></div><div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📉</span><span style="color:#cbd5e1">RSI=48 中性偏空</span><span style="float:right;color:#ef4444;font-weight:700">-1</span></div><div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📈</span><span style="color:#cbd5e1">MACD金叉（零軸下）</span><span style="float:right;color:#10b981;font-weight:700">+1</span></div><div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📈</span><span style="color:#cbd5e1">站上MA20支撐</span><span style="float:right;color:#10b981;font-weight:700">+1</span></div>
+    <div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📈</span><span style="color:#cbd5e1">MA5&gt;MA10 短線偏多</span><span style="float:right;color:#10b981;font-weight:700">+1</span></div><div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📉</span><span style="color:#cbd5e1">RSI=47 中性偏空</span><span style="float:right;color:#ef4444;font-weight:700">-1</span></div><div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📈</span><span style="color:#cbd5e1">MACD金叉（零軸下）</span><span style="float:right;color:#10b981;font-weight:700">+1</span></div><div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📈</span><span style="color:#cbd5e1">站上MA20支撐</span><span style="float:right;color:#10b981;font-weight:700">+1</span></div>
   </div>
 
   <!-- 下週走勢預估 -->
@@ -1890,18 +1890,18 @@ tr:hover td{background:rgba(255,255,255,.014)}
       <div style="background:#162032;border-radius:8px;padding:8px">
         <div style="font-size:.58rem;color:#6b7280;margin-bottom:3px">預估區間</div>
         <div style="font-size:.85rem;font-weight:800">
-          <span style="color:#10b981">154.03</span>
+          <span style="color:#10b981">149.87</span>
           <span style="color:#475569"> ~ </span>
-          <span style="color:#ef4444">173.97</span>
+          <span style="color:#ef4444">169.13</span>
         </div>
-        <div style="font-size:.62rem;color:#475569;margin-top:2px">中心 164.0</div>
+        <div style="font-size:.62rem;color:#475569;margin-top:2px">中心 159.5</div>
       </div>
       <div style="background:#162032;border-radius:8px;padding:8px">
         <div style="font-size:.58rem;color:#6b7280;margin-bottom:3px">支撐 / 壓力</div>
         <div style="font-size:.75rem;font-weight:700">
           <span style="color:#10b981">159.15</span>
           <span style="color:#475569"> / </span>
-          <span style="color:#ef4444">173.35</span>
+          <span style="color:#ef4444">173.5</span>
         </div>
         <div style="font-size:.62rem;color:#10b981;margin-top:2px;font-weight:600">偏多</div>
       </div>
@@ -1919,7 +1919,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
       <div style="font-size:.6rem;color:#10b981">準確率 71% / 21筆</div>
     </div>
     <div style="font-size:.6rem;color:#475569;margin-bottom:6px">
-      月線 MA5&gt;MA10 偏多 📈 · 上市(2022-02-18)累計 <span style="color:#10b981;font-weight:700">+95.6%</span>
+      月線 MA5&gt;MA10 偏多 📈 · 上市(2022-02-18)累計 <span style="color:#10b981;font-weight:700">+90.2%</span>
     </div>
     <table style="width:100%;border-collapse:collapse;font-size:.75rem">
       <tr style="border-bottom:1px solid #1e3050">
@@ -1927,7 +1927,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
         <th style="color:#475569;font-size:.6rem;padding:3px 3px;text-align:left">預測方向</th>
         <th style="color:#475569;font-size:.6rem;padding:3px 3px;text-align:right">±σ波動區間</th>
       </tr>
-      <tr><td style="color:#94a3b8;padding:4px 3px">2027-01</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">133.32~194.63</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-02</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">120.6~207.3</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-03</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">110.84~217.01</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-04</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">102.61~225.19</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-05</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">95.36~232.39</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-06</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">88.81~238.89</td></tr>
+      <tr><td style="color:#94a3b8;padding:4px 3px">2027-01</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">129.79~188.91</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-02</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">117.43~200.97</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-03</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">107.94~210.16</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-04</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">99.94~217.86</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-05</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">92.9~224.61</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-06</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">86.53~230.68</td></tr>
     </table>
     <div style="font-size:.6rem;color:#374155;margin-top:6px">
       ⚠️ 方向預測（非精確價格）· 每月月底重新判斷 · 71%準確率基於21筆回測
@@ -1946,14 +1946,14 @@ tr:hover td{background:rgba(255,255,255,.014)}
               padding:12px 16px;display:flex;justify-content:space-between;align-items:center">
     <div style="font-size:.78rem;font-weight:700;color:#f1f5f9">💾 南亞科 (2408.TW)</div>
     <div style="display:flex;align-items:center;gap:6px">
-      <span id="n2_ev-updated" style="font-size:.6rem;color:#64748b">2026-12-03 15:01 更新</span>
+      <span id="n2_ev-updated" style="font-size:.6rem;color:#64748b">2026-12-04 00:08 更新</span>
       <button onclick="window.location.reload()" style="background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);color:#60a5fa;border-radius:5px;padding:2px 8px;font-size:.6rem;cursor:pointer;line-height:1.6">🔄</button>
     </div>
   </div>
 
   <div style="padding:14px 14px 0">
 
-  <div style="background:linear-gradient(135deg,#10243a,#0b1628);border:1px solid #ef444466;border-radius:10px;padding:11px 12px;margin-bottom:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><span style="font-size:.7rem;font-weight:800;color:#e2e8f0">💼 我的持股</span><span style="font-size:.62rem;color:#94a3b8">2,000 股 · 成本 380.8</span></div><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center"><div><div style="font-size:.56rem;color:#64748b">投入成本</div><div style="font-size:.8rem;font-weight:800;color:#cbd5e1">$761,580</div></div><div><div style="font-size:.56rem;color:#64748b">目前市值</div><div id="n2_ev-hval" style="font-size:.8rem;font-weight:800;color:#cbd5e1">$738,000</div></div><div><div style="font-size:.56rem;color:#64748b">淨損益</div><div id="n2_ev-hpnl" style="font-size:.8rem;font-weight:800;color:#ef4444">▼$26,392</div></div><div><div style="font-size:.56rem;color:#64748b">報酬率</div><div id="n2_ev-hret" style="font-size:.8rem;font-weight:800;color:#ef4444">-3.47%</div></div></div><div style="font-size:.54rem;color:#475569;margin-top:6px;text-align:right">淨損益＝現價市值已扣手續費(2.8折)+證交稅，貼近國泰實際參考損益</div></div><script>window.__EV2={sym:"2408.TW",shares:2000,invest:761580.00,fee:0.001425,disc:0.28,tax:0.003};</script>
+  <div style="background:linear-gradient(135deg,#10243a,#0b1628);border:1px solid #ef444466;border-radius:10px;padding:11px 12px;margin-bottom:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><span style="font-size:.7rem;font-weight:800;color:#e2e8f0">💼 我的持股</span><span style="font-size:.62rem;color:#94a3b8">2,000 股 · 成本 380.8</span></div><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center"><div><div style="font-size:.56rem;color:#64748b">投入成本</div><div style="font-size:.8rem;font-weight:800;color:#cbd5e1">$761,580</div></div><div><div style="font-size:.56rem;color:#64748b">目前市值</div><div id="n2_ev-hval" style="font-size:.8rem;font-weight:800;color:#cbd5e1">$715,000</div></div><div><div style="font-size:.56rem;color:#64748b">淨損益</div><div id="n2_ev-hpnl" style="font-size:.8rem;font-weight:800;color:#ef4444">▼$49,314</div></div><div><div style="font-size:.56rem;color:#64748b">報酬率</div><div id="n2_ev-hret" style="font-size:.8rem;font-weight:800;color:#ef4444">-6.48%</div></div></div><div style="font-size:.54rem;color:#475569;margin-top:6px;text-align:right">淨損益＝現價市值已扣手續費(2.8折)+證交稅，貼近國泰實際參考損益</div></div><script>window.__EV2={sym:"2408.TW",shares:2000,invest:761580.00,fee:0.001425,disc:0.28,tax:0.003};</script>
 
   <!-- 三大法人估算成本均價（JS 由 data/stock_cost_est.json 即時渲染 + 即時股價算價差）-->
   <div id="n2_inst-cost-box" style="display:none;background:#080f1e;border:1px solid #1e3050;border-radius:10px;padding:11px 12px;margin-bottom:12px">
@@ -1974,9 +1974,9 @@ tr:hover td{background:rgba(255,255,255,.014)}
     <!-- 左：價格 + 信號 + 指標 -->
     <div>
       <div style="background:#080f1e;border-radius:10px;padding:12px;margin-bottom:8px;text-align:center">
-        <div id="n2_ev-price" style="font-size:1.7rem;font-weight:900;letter-spacing:-.5px">NT$369.0</div>
-        <div id="n2_ev-chg" style="font-size:.9rem;font-weight:700;color:#10b981;margin-top:2px">▲ +3.22%</div>
-        <div style="font-size:.6rem;color:#475569;margin-top:4px">MA5 348.4 · MA20 335.8 · MA60 432.0</div>
+        <div id="n2_ev-price" style="font-size:1.7rem;font-weight:900;letter-spacing:-.5px">NT$357.5</div>
+        <div id="n2_ev-chg" style="font-size:.9rem;font-weight:700;color:#ef4444;margin-top:2px">▼ -3.12%</div>
+        <div style="font-size:.6rem;color:#475569;margin-top:4px">MA5 335.8 · MA20 335.3 · MA60 434.1</div>
       </div>
       <div style="background:#9ca3af1a;border:1.5px solid #9ca3af;
                   border-radius:10px;padding:10px;margin-bottom:8px;text-align:center">
@@ -1994,11 +1994,11 @@ tr:hover td{background:rgba(255,255,255,.014)}
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5px">
         <div style="background:#080f1e;border-radius:8px;padding:7px;text-align:center">
           <div style="font-size:.58rem;color:#6b7280">RSI</div>
-          <div style="font-size:.88rem;font-weight:800;color:#10b981">49</div>
+          <div style="font-size:.88rem;font-weight:800;color:#10b981">46</div>
         </div>
         <div style="background:#080f1e;border-radius:8px;padding:7px;text-align:center">
           <div style="font-size:.58rem;color:#6b7280">K/D</div>
-          <div style="font-size:.72rem;font-weight:700;color:#f59e0b">76/62</div>
+          <div style="font-size:.72rem;font-weight:700;color:#f59e0b">72/55</div>
         </div>
         <div style="background:#080f1e;border-radius:8px;padding:7px;text-align:center">
           <div style="font-size:.58rem;color:#6b7280">MACD</div>
@@ -2021,14 +2021,14 @@ tr:hover td{background:rgba(255,255,255,.014)}
             <th style="color:#f59e0b;padding:2px 2px;text-align:right">自營</th>
             <th style="color:#94a3b8;padding:2px 2px;text-align:right">合計</th>
           </tr>
-          <tr><td style="color:#94a3b8;padding:4px 3px">12/02</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+2030k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-2107k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-631k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-707k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/01</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+13390k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+822k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-771k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+13441k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/30</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+8205k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-1466k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+95k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+6835k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/27</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+4582k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+1253k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-189k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+5648k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/26</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+7051k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+439k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+1080k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+8571k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/25</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-1878k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+49k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-331k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-2159k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/24</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-1011k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-151k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+116k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-1044k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/23</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-660k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-105k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+251k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-513k</span></td></tr>
+          <tr><td style="color:#94a3b8;padding:4px 3px">12/03</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-1506k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-574k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+64k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-2015k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/02</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+2030k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-2107k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-631k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-707k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/01</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+13390k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+822k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-771k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+13441k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/30</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+8205k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-1466k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+95k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+6835k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/27</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+4582k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+1253k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-189k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+5648k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/26</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+7051k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+439k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+1080k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+8571k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/25</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-1878k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+49k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-331k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-2159k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">11/24</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-1011k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-151k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+116k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-1044k</span></td></tr>
         </table>
         <div style="margin-top:8px;padding-top:7px;border-top:1px solid #1e3050">
           <div style="font-size:.58rem;color:#6b7280;margin-bottom:4px">5日累計</div>
           <div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:6px">
-            <span style="font-size:.62rem">外資 <span style="color:#10b981">+35261k</span></span>
-            <span style="font-size:.62rem">投信 <span style="color:#ef4444">-1058k</span></span>
-            <span style="font-size:.62rem">自營 <span style="color:#ef4444">-414k</span></span>
+            <span style="font-size:.62rem">外資 <span style="color:#10b981">+26703k</span></span>
+            <span style="font-size:.62rem">投信 <span style="color:#ef4444">-2070k</span></span>
+            <span style="font-size:.62rem">自營 <span style="color:#ef4444">-1430k</span></span>
           </div>
           <div style="display:flex;gap:5px;flex-wrap:wrap">
             <div style="background:#10b98122;border:1px solid #10b981;
@@ -2037,15 +2037,15 @@ tr:hover td{background:rgba(255,255,255,.014)}
             <div style="background:#9ca3af22;border:1px solid #9ca3af;
                         border-radius:5px;padding:2px 7px;font-size:.65rem;
                         font-weight:700;color:#9ca3af">散戶 量能正常</div>
-            <div style="background:#ef444422;border:1px solid #ef4444;border-radius:5px;padding:2px 7px;font-size:.65rem;font-weight:700;color:#ef4444">📉 投信連賣 1 日</div>
+            <div style="background:#ef444422;border:1px solid #ef4444;border-radius:5px;padding:2px 7px;font-size:.65rem;font-weight:700;color:#ef4444">📉 投信連賣 2 日</div>
           </div>
-          
+          <div style="margin-top:6px;font-size:.6rem;color:#ef4444">💡 投信連賣，籌碼鬆動要當心</div>
         </div>
       </div>
     </div>
   </div>
 
-  <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px"><div style="font-size:.6rem;color:#6b7280;margin-bottom:6px">💳 融資融券（散戶槓桿）</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:7px"><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融資餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">36,649</div><div style="font-size:.6rem">5日 <span style="color:#10b981">-4,047</span></div></div><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融券餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">1,663</div><div style="font-size:.6rem">5日 <span style="color:#10b981">+1,128</span></div></div></div><div style="font-size:.66rem;color:#10b981;font-weight:600">融資5日減少（散戶退場，籌碼沉澱）</div></div>
+  <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px"><div style="font-size:.6rem;color:#6b7280;margin-bottom:6px">💳 融資融券（散戶槓桿）</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:7px"><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融資餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">37,561</div><div style="font-size:.6rem">5日 <span style="color:#10b981">-1,734</span></div></div><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融券餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">1,497</div><div style="font-size:.6rem">5日 <span style="color:#10b981">+780</span></div></div></div><div style="font-size:.66rem;color:#10b981;font-weight:600">融資5日減少（散戶退場，籌碼沉澱）</div></div>
 
   <!-- 散戶情緒 -->
   <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px">
@@ -2055,10 +2055,10 @@ tr:hover td{background:rgba(255,255,255,.014)}
       <div style="flex:1">
         <div style="font-size:.58rem;color:#475569;margin-bottom:2px">成交量 / 20日均量</div>
         <div style="background:#162032;border-radius:4px;height:7px;overflow:hidden">
-          <div style="background:#6b7280;height:100%;width:25%;border-radius:4px"></div>
+          <div style="background:#10b981;height:100%;width:36%;border-radius:4px"></div>
         </div>
       </div>
-      <div style="font-size:.75rem;font-weight:700;color:#6b7280">0.8x</div>
+      <div style="font-size:.75rem;font-weight:700;color:#10b981">1.1x</div>
     </div>
     <div style="font-size:.7rem;color:#475569">量能正常，無特殊訊號</div>
   </div>
@@ -2066,7 +2066,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
   <!-- 技術面評分依據 -->
   <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px">
     <div style="font-size:.6rem;color:#6b7280;margin-bottom:6px">📊 技術面評分依據</div>
-    <div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📈</span><span style="color:#cbd5e1">MA5&gt;MA10 短線偏多</span><span style="float:right;color:#10b981;font-weight:700">+1</span></div><div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📉</span><span style="color:#cbd5e1">RSI=49 中性偏空</span><span style="float:right;color:#ef4444;font-weight:700">-1</span></div><div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📈</span><span style="color:#cbd5e1">MACD金叉（零軸下）</span><span style="float:right;color:#10b981;font-weight:700">+1</span></div><div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📈</span><span style="color:#cbd5e1">站上MA20支撐</span><span style="float:right;color:#10b981;font-weight:700">+1</span></div>
+    <div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📈</span><span style="color:#cbd5e1">MA5&gt;MA10 短線偏多</span><span style="float:right;color:#10b981;font-weight:700">+1</span></div><div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📉</span><span style="color:#cbd5e1">RSI=46 中性偏空</span><span style="float:right;color:#ef4444;font-weight:700">-1</span></div><div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📈</span><span style="color:#cbd5e1">MACD金叉（零軸下）</span><span style="float:right;color:#10b981;font-weight:700">+1</span></div><div style="font-size:.72rem;padding:3px 0;border-bottom:1px solid #0f172a"><span style="margin-right:4px">📈</span><span style="color:#cbd5e1">站上MA20支撐</span><span style="float:right;color:#10b981;font-weight:700">+1</span></div>
   </div>
 
   <!-- 下週走勢預估 -->
@@ -2076,11 +2076,11 @@ tr:hover td{background:rgba(255,255,255,.014)}
       <div style="background:#162032;border-radius:8px;padding:8px">
         <div style="font-size:.58rem;color:#6b7280;margin-bottom:3px">預估區間</div>
         <div style="font-size:.85rem;font-weight:800">
-          <span style="color:#10b981">325.24</span>
+          <span style="color:#10b981">315.04</span>
           <span style="color:#475569"> ~ </span>
-          <span style="color:#ef4444">412.76</span>
+          <span style="color:#ef4444">399.96</span>
         </div>
-        <div style="font-size:.62rem;color:#475569;margin-top:2px">中心 369.0</div>
+        <div style="font-size:.62rem;color:#475569;margin-top:2px">中心 357.5</div>
       </div>
       <div style="background:#162032;border-radius:8px;padding:8px">
         <div style="font-size:.58rem;color:#6b7280;margin-bottom:3px">支撐 / 壓力</div>
@@ -2102,10 +2102,10 @@ tr:hover td{background:rgba(255,255,255,.014)}
   <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:14px">
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
       <div style="font-size:.6rem;color:#6b7280">📅 月線方向預測（MA5/MA10 交叉模型）</div>
-      <div style="font-size:.6rem;color:#f59e0b">準確率 54% / 134筆</div>
+      <div style="font-size:.6rem;color:#f59e0b">準確率 54% / 132筆</div>
     </div>
     <div style="font-size:.6rem;color:#475569;margin-bottom:6px">
-      月線 MA5&gt;MA10 偏多 📈 · 上市(2000-08-18)累計 <span style="color:#ef4444;font-weight:700">-56.9%</span>
+      月線 MA5&gt;MA10 偏多 📈 · 上市(2000-08-18)累計 <span style="color:#ef4444;font-weight:700">-58.3%</span>
     </div>
     <table style="width:100%;border-collapse:collapse;font-size:.75rem">
       <tr style="border-bottom:1px solid #1e3050">
@@ -2113,10 +2113,10 @@ tr:hover td{background:rgba(255,255,255,.014)}
         <th style="color:#475569;font-size:.6rem;padding:3px 3px;text-align:left">預測方向</th>
         <th style="color:#475569;font-size:.6rem;padding:3px 3px;text-align:right">±σ波動區間</th>
       </tr>
-      <tr><td style="color:#94a3b8;padding:4px 3px">2027-01</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">278.6~457.48</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-02</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">240.92~493.24</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-03</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">219.68~512.58</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-04</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">219.11~511.25</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-05</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">218.54~509.92</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-06</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+1.2）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">217.97~508.59</td></tr>
+      <tr><td style="color:#94a3b8;padding:4px 3px">2027-01</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+2.8）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">269.18~442.36</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-02</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+2.8）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">232.19~475.92</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-03</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+2.8）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">211.4~493.27</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-04</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+2.8）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">210.38~490.89</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-05</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+2.8）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">209.36~488.52</td></tr><tr><td style="color:#94a3b8;padding:4px 3px">2027-06</td><td style="color:#9ca3af;font-weight:700;padding:4px 3px">─ ⚪ 觀望（分+2.8）</td><td style="color:#6b7280;font-size:.68rem;padding:4px 3px">208.35~486.15</td></tr>
     </table>
     <div style="font-size:.6rem;color:#374155;margin-top:6px">
-      ⚠️ 方向預測（非精確價格）· 每月月底重新判斷 · 54%準確率基於134筆回測
+      ⚠️ 方向預測（非精確價格）· 每月月底重新判斷 · 54%準確率基於132筆回測
     </div>
   </div>
 
@@ -2128,7 +2128,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
 <div class="card">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
     <div class="stitle" style="margin-bottom:0">💰 月月配三劍客 ETF（0056 ＋ 00878 ＋ 00919）</div>
-    <span style="font-size:.6rem;color:#475569">2026-12-03 15:02</span>
+    <span style="font-size:.6rem;color:#475569">2026-12-04 00:09</span>
   </div>
   <div style="font-size:.64rem;color:#64748b;margin-bottom:9px">
     三檔季配、除息月份錯開，一年 12 個月月月有息｜自 <b>2026-07-07</b> 起依<b>除息日</b>累計
@@ -2140,18 +2140,18 @@ tr:hover td{background:rgba(255,255,255,.014)}
         <div style="font-size:.98rem;font-weight:800;color:#e2e8f0">0056
           <span style="font-size:.72rem;color:#94a3b8;font-weight:600">元大高股息</span></div>
         <div style="text-align:right">
-          <span style="font-size:1.05rem;font-weight:800;color:#10b981">48.99</span>
-          <span style="font-size:.74rem;color:#10b981;margin-left:4px">+0.06%</span>
+          <span style="font-size:1.05rem;font-weight:800;color:#ef4444">48.02</span>
+          <span style="font-size:.74rem;color:#ef4444;margin-left:4px">-1.92%</span>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;align-items:center;margin:5px 0 6px">
         <span style="font-size:.72rem;font-weight:700;color:#9ca3af">⚪ 暫時整理</span>
-        <span style="font-size:.66rem;color:#f59e0b">距一年高 -15.3%</span>
+        <span style="font-size:.66rem;color:#f59e0b">距一年高 -17.0%</span>
       </div>
       <div style="font-size:.68rem;color:#94a3b8;line-height:1.7">
         ⚪ 中性 — 續抱、空手等訊號<br>
-        RSI 42.9　MACD -1.63　KD 66.4/50.9　MA5/20/60 48.12/49.37/53.42<br>
-        除息月 <b style="color:#cbd5e1">1、4、7、10</b>　殖利率 <b style="color:#10b981">10.08%</b>
+        RSI 41.2　MACD -1.7　KD 61.0/49.1　MA5/20/60 47.93/49.32/53.4<br>
+        除息月 <b style="color:#cbd5e1">1、4、7、10</b>　殖利率 <b style="color:#10b981">10.28%</b>
         <span style="color:#64748b">（近12個月）</span><br>
         近幾次配息 01-22<b>0.866</b>　04-23<b>1.0</b>　07-21<b>1.35</b>　10-22<b>1.72</b><br>
         <span style="color:#cbd5e1">上線後累計：2 次，每股 <b style="color:#10b981">3.07</b> 元</span>　<span style="color:#64748b">累計現金：設定持股後顯示</span>
@@ -2163,18 +2163,18 @@ tr:hover td{background:rgba(255,255,255,.014)}
         <div style="font-size:.98rem;font-weight:800;color:#e2e8f0">00878
           <span style="font-size:.72rem;color:#94a3b8;font-weight:600">國泰永續高股息</span></div>
         <div style="text-align:right">
-          <span style="font-size:1.05rem;font-weight:800;color:#ef4444">29.77</span>
-          <span style="font-size:.74rem;color:#ef4444;margin-left:4px">-0.67%</span>
+          <span style="font-size:1.05rem;font-weight:800;color:#ef4444">29.54</span>
+          <span style="font-size:.74rem;color:#ef4444;margin-left:4px">-1.43%</span>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;align-items:center;margin:5px 0 6px">
         <span style="font-size:.72rem;font-weight:700;color:#9ca3af">⚪ 暫時整理</span>
-        <span style="font-size:.66rem;color:#f59e0b">距一年高 -13.1%</span>
+        <span style="font-size:.66rem;color:#f59e0b">距一年高 -13.8%</span>
       </div>
       <div style="font-size:.68rem;color:#94a3b8;line-height:1.7">
         ⚪ 中性 — 續抱、空手等訊號<br>
-        RSI 41.8　MACD -0.86　KD 59.3/49.0　MA5/20/60 29.67/30.41/32.47<br>
-        除息月 <b style="color:#cbd5e1">2、5、8、11</b>　殖利率 <b style="color:#10b981">11.22%</b>
+        RSI 41.0　MACD -0.87　KD 57.0/48.2　MA5/20/60 29.63/30.4/32.47<br>
+        除息月 <b style="color:#cbd5e1">2、5、8、11</b>　殖利率 <b style="color:#10b981">11.31%</b>
         <span style="color:#64748b">（近12個月）</span><br>
         近幾次配息 02-26<b>0.42</b>　05-19<b>0.66</b>　08-18<b>1.01</b>　11-17<b>1.25</b><br>
         <span style="color:#cbd5e1">上線後累計：2 次，每股 <b style="color:#10b981">2.26</b> 元</span>　<span style="color:#64748b">累計現金：設定持股後顯示</span>
@@ -2186,18 +2186,18 @@ tr:hover td{background:rgba(255,255,255,.014)}
         <div style="font-size:.98rem;font-weight:800;color:#e2e8f0">00919
           <span style="font-size:.72rem;color:#94a3b8;font-weight:600">群益台灣精選高息</span></div>
         <div style="text-align:right">
-          <span style="font-size:1.05rem;font-weight:800;color:#ef4444">28.65</span>
-          <span style="font-size:.74rem;color:#ef4444;margin-left:4px">-0.97%</span>
+          <span style="font-size:1.05rem;font-weight:800;color:#ef4444">28.63</span>
+          <span style="font-size:.74rem;color:#ef4444;margin-left:4px">-1.04%</span>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;align-items:center;margin:5px 0 6px">
         <span style="font-size:.72rem;font-weight:700;color:#ef4444">🔴 明日看跌</span>
-        <span style="font-size:.66rem;color:#f59e0b">距一年高 -12.9%</span>
+        <span style="font-size:.66rem;color:#f59e0b">距一年高 -13.0%</span>
       </div>
       <div style="font-size:.68rem;color:#94a3b8;line-height:1.7">
         🔴 賣出 / 停損 — 空頭轉強<br>
-        RSI 39.1　MACD -0.8　KD 57.7/49.0　MA5/20/60 28.81/29.65/31.25<br>
-        除息月 <b style="color:#cbd5e1">3、6、9、12</b>　殖利率 <b style="color:#10b981">11.94%</b>
+        RSI 39.0　MACD -0.8　KD 57.5/48.9　MA5/20/60 28.8/29.65/31.25<br>
+        除息月 <b style="color:#cbd5e1">3、6、9、12</b>　殖利率 <b style="color:#10b981">11.95%</b>
         <span style="color:#64748b">（近12個月）</span><br>
         近幾次配息 12-16<b>0.54</b>　03-17<b>0.78</b>　06-16<b>1.0</b>　09-16<b>1.1</b><br>
         <span style="color:#cbd5e1">上線後累計：1 次，每股 <b style="color:#10b981">1.1</b> 元</span>　<span style="color:#64748b">累計現金：設定持股後顯示</span>
@@ -2270,7 +2270,7 @@ function toggleAcc(btnEl) {
   tick(); setInterval(tick,1000);
 
   /* 新資料輪詢（每5分鐘） */
-  var SIG_AT='2026-12-03 14:56',STK_AT='2026-12-03 14:56',notified=false;
+  var SIG_AT='2026-12-04 00:07',STK_AT='2026-12-04 00:07',notified=false;
   function showBanner(){
     if(notified) return; notified=true;
     var b=document.getElementById('update-banner');
@@ -2424,7 +2424,7 @@ function toggleAcc(btnEl) {
 
 /* ── 明日→今日 標籤自動切換 ───────────────────────── */
 (function(){
-  var TRADE_DATE='2026-12-04';  /* e.g. "2026-06-17" */
+  var TRADE_DATE='2026-12-07';  /* e.g. "2026-06-17" */
   function todayStr(){
     var d=new Date();
     return d.getFullYear()+'-'
