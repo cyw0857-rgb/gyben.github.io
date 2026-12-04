@@ -1,18 +1,18 @@
 {
   "symbol": "2645.TW",
   "name": "長榮航太",
-  "updated": "2026-12-04 07:49",
-  "direction": 0,
-  "signal_text": "⚪ 暫時整理",
-  "signal_color": "#9ca3af",
+  "updated": "2026-12-04 14:21",
+  "direction": 1,
+  "signal_text": "🟢 明日看漲",
+  "signal_color": "#10b981",
   "hold_advice": "⚠️ 輕倉續抱 — 訊號偏多但不強",
   "hold_color": "#f59e0b",
-  "score": 2,
-  "total_score": 2,
-  "tech_score": 2,
+  "score": 5,
+  "total_score": 5,
+  "tech_score": 5,
   "reasons": [
     "MA5>MA10 短線偏多",
-    "RSI=48 中性偏空",
+    "RSI=50 多頭健康區",
     "MACD金叉（零軸下）",
     "站上MA20支撐"
   ],
@@ -23,9 +23,9 @@
       "score": 1
     },
     {
-      "icon": "📉",
-      "text": "RSI=48 中性偏空",
-      "score": -1
+      "icon": "📈",
+      "text": "RSI=50 多頭健康區",
+      "score": 2
     },
     {
       "icon": "📈",
@@ -38,36 +38,36 @@
       "score": 1
     }
   ],
-  "rsi": 48.2,
-  "macd": -1.09,
-  "macds": -2.37,
-  "k": 80.6,
-  "d": 71.2,
-  "ma5": 161.4,
-  "ma10": 156.95,
-  "ma20": 158.4,
-  "ma60": 166.22,
-  "last_close": 164.0,
-  "chg_pct": 2.82,
+  "rsi": 50.3,
+  "macd": -0.89,
+  "macds": -2.07,
+  "k": 79.4,
+  "d": 74.0,
+  "ma5": 161.7,
+  "ma10": 158.8,
+  "ma20": 159.1,
+  "ma60": 166.01,
+  "last_close": 161.0,
+  "chg_pct": -1.83,
   "ma_bull": false,
   "ma_bear": false,
   "retail": {
     "mood": "冷清（量縮）",
-    "vol_ratio": 0.29,
+    "vol_ratio": 0.46,
     "score": 0,
     "signals": [
       {
         "icon": "💤",
-        "text": "量縮 0.3倍，觀望氣氛濃"
+        "text": "量縮 0.5倍，觀望氣氛濃"
       }
     ]
   },
   "forecast": [
     {
       "month": "2027-01",
-      "price": 163.98,
-      "price_high": 194.63,
-      "price_low": 133.32,
+      "price": 160.97,
+      "price_high": 191.17,
+      "price_low": 130.78,
       "chg_pct": -0.0,
       "trend": "neutral",
       "model_note": "⚪ 觀望（分+1.8）",
@@ -75,9 +75,9 @@
     },
     {
       "month": "2027-02",
-      "price": 163.95,
-      "price_high": 207.3,
-      "price_low": 120.6,
+      "price": 160.94,
+      "price_high": 203.64,
+      "price_low": 118.25,
       "chg_pct": -0.0,
       "trend": "neutral",
       "model_note": "⚪ 觀望（分+1.8）",
@@ -85,19 +85,19 @@
     },
     {
       "month": "2027-03",
-      "price": 163.93,
-      "price_high": 217.01,
-      "price_low": 110.84,
-      "chg_pct": -0.0,
+      "price": 160.92,
+      "price_high": 213.2,
+      "price_low": 108.63,
+      "chg_pct": -0.1,
       "trend": "neutral",
       "model_note": "⚪ 觀望（分+1.8）",
       "score": 1.8
     },
     {
       "month": "2027-04",
-      "price": 163.9,
-      "price_high": 225.19,
-      "price_low": 102.61,
+      "price": 160.89,
+      "price_high": 221.25,
+      "price_low": 100.53,
       "chg_pct": -0.1,
       "trend": "neutral",
       "model_note": "⚪ 觀望（分+1.8）",
@@ -105,9 +105,9 @@
     },
     {
       "month": "2027-05",
-      "price": 163.88,
-      "price_high": 232.39,
-      "price_low": 95.36,
+      "price": 160.86,
+      "price_high": 228.33,
+      "price_low": 93.39,
       "chg_pct": -0.1,
       "trend": "neutral",
       "model_note": "⚪ 觀望（分+1.8）",
@@ -115,9 +115,9 @@
     },
     {
       "month": "2027-06",
-      "price": 163.85,
-      "price_high": 238.89,
-      "price_low": 88.81,
+      "price": 160.83,
+      "price_high": 234.73,
+      "price_low": 86.93,
       "chg_pct": -0.1,
       "trend": "neutral",
       "model_note": "⚪ 觀望（分+1.8）",
@@ -126,23 +126,23 @@
   ],
   "trend_label": "月線 MA5>MA10 偏多 📈",
   "support": 159.15,
-  "resistance": 173.35,
+  "resistance": 173.0,
   "weekly": {
-    "proj_center": 164.0,
-    "proj_high": 173.97,
-    "proj_low": 154.03,
+    "proj_center": 161.0,
+    "proj_high": 170.82,
+    "proj_low": 151.18,
     "support": 159.15,
-    "resistance": 173.35,
+    "resistance": 173.0,
     "trend_bias": "偏多",
     "op_hint": "逢回偏多操作"
   },
-  "daily_vol_pct": 2.72,
+  "daily_vol_pct": 2.73,
   "slope_per_day": 0.1,
   "model_accuracy": 71.4,
   "model_samples": 21,
-  "total_return": 95.6,
+  "total_return": 92.0,
   "ipo_date": "2022-02-18",
   "model_score": 1.8,
   "model_threshold": 3.5,
-  "model_factors": "MA5>MA10 多頭  海運↑+6%"
+  "model_factors": "MA5>MA10 多頭  海運↑+5%"
 }

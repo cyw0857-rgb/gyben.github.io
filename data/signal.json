@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-04 07:49",
+  "generated_at": "2026-12-04 14:21",
   "mode": "morning",
-  "signal_date": "2026-12-02",
+  "signal_date": "2026-12-04",
   "trade_date": "2026-12-07",
   "direction": 0,
-  "total_score": 5,
+  "total_score": 7,
   "tw_score": 2,
-  "intl_score": 5,
+  "intl_score": 2,
   "news_score": -2,
   "psy_score": 0,
-  "inst_score": 1,
-  "foreign_fut_net": 493,
+  "inst_score": 3,
+  "foreign_fut_net": 3116,
   "foreign_cash_b": 0,
-  "veto_msg": "RSI=45 過熱(需45~72)或過冷 → 觀望",
+  "veto_msg": "看多需: 均線連續2日多頭排列 + MACD金叉向上 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 41252.01171875,
-  "tw_chg_pct": -0.693372828361194,
-  "tw_ma5": 40474.29765625,
-  "tw_ma10": 39196.133984375,
-  "tw_rsi": 44.91169763770817,
-  "tw_macd": -1197.7840459792205,
-  "tw_macds": -1621.6991196776064,
+  "tw_last_close": 40963.4609375,
+  "tw_chg_pct": -2.5679104705728317,
+  "tw_ma5": 41383.63046875,
+  "tw_ma10": 40050.77109375,
+  "tw_rsi": 49.77104208884697,
+  "tw_macd": -872.9842839415069,
+  "tw_macds": -1368.2601099563108,
   "tw_prev_close_up": true,
-  "tw_ma5_p2": 39862.98125,
-  "tw_ma10_p2": 39090.423828125,
-  "tw_ma20_p2": 40582.9728515625,
-  "tw_ma20": 40498.1279296875,
+  "tw_ma5_p2": 41052.55390625,
+  "tw_ma10_p2": 39557.75390625,
+  "tw_ma20_p2": 40521.546484375,
+  "tw_ma20": 40584.6375,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3751.800048828125,
-    "chg_pct": 1.9649422157392307,
-    "signal": -1,
-    "level": "warn",
-    "warning": "黃金上漲 +2.0%，避險需求增加 → 明日偏空 ⚠️",
-    "oil_usd": 84.38999938964844,
-    "oil_chg": -2.9888476123344834
+    "price_usd": 3666.0,
+    "chg_pct": -2.7818267538353627,
+    "signal": 2,
+    "level": "good",
+    "warning": "黃金大跌 -2.8%，市場風險偏好回升 → 明日偏多 ✅✅",
+    "oil_usd": 84.11000061035156,
+    "oil_chg": -0.29634897841539753
   },
   "intl_data": {
     "S&P500": {
@@ -448,8 +448,8 @@
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 10002.2939453125,
-      "chg_pct": 3.900508458087636,
+      "price": 10002.2900390625,
+      "chg_pct": 3.9004678812596225,
       "signal": 1,
       "note": "+3.90%",
       "desc": "對台股影響最大"
@@ -464,131 +464,131 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 60632.73046875,
-      "chg_pct": 0.4587440970214544,
-      "signal": 1,
-      "note": "+0.46%",
+      "price": 59936.94921875,
+      "chg_pct": -2.7153903206756933,
+      "signal": -1,
+      "note": "-2.72%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5348.85986328125,
-      "chg_pct": 1.2163650508832264,
-      "signal": 1,
-      "note": "+1.22%",
+      "price": 5226.8701171875,
+      "chg_pct": -5.280638702208758,
+      "signal": -1,
+      "note": "-5.28%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22663.349609375,
-      "chg_pct": -0.6032265049953504,
+      "price": 22308.330078125,
+      "chg_pct": -1.012969430221595,
       "signal": -1,
-      "note": "-0.60%",
+      "note": "-1.01%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": NaN,
-      "chg_pct": NaN,
-      "signal": 0,
-      "note": "+nan%",
+      "price": 3623.460205078125,
+      "chg_pct": -1.1070021448803724,
+      "signal": -1,
+      "note": "-1.11%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 41252.01171875,
-      "chg_pct": -0.6933728283611914,
+      "price": 40963.4609375,
+      "chg_pct": -2.567910470572834,
       "signal": -1,
-      "note": "-0.69%",
+      "note": "-2.57%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 105.0510025024414,
-      "chg_pct": 0.20126494841789755,
+      "price": 105.0780029296875,
+      "chg_pct": 0.036178611794488925,
       "signal": 0,
-      "note": "+0.20%(中性)",
+      "note": "+0.04%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3751.800048828125,
-      "chg_pct": 1.9649422157392307,
-      "signal": -1,
-      "note": "+1.96%(避險↑)",
+      "price": 3666.0,
+      "chg_pct": -2.7818267538353627,
+      "signal": 1,
+      "note": "-2.78%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 84.38999938964844,
-      "chg_pct": -2.9888476123344834,
-      "signal": -1,
-      "note": "-2.99%",
+      "price": 84.11000061035156,
+      "chg_pct": -0.29634897841539753,
+      "signal": 0,
+      "note": "-0.30%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.075999736785889,
-      "chg_pct": -9.39395465199907e-06,
+      "price": 5.076000213623047,
+      "chg_pct": 0.0,
       "signal": 0,
-      "note": "5.08%(-0.00%)",
+      "note": "5.08%(+0.00%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 53042.6015625,
-      "chg_pct": -9.895684239485512,
+      "price": 51836.51953125,
+      "chg_pct": -11.944475078840993,
       "signal": -1,
-      "note": "-9.90%",
+      "note": "-11.94%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits - The Ne",
+      "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump proposes new tariffs on China, Europe and other trade partners - The Washi",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "川普動態",
+      "title": "Are Trump’s tariffs aimed at securing US-friendly trade deals? - Al Jazeera",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Trump has asked allies about who could replace Hegseth at the Pentagon - The Was",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Trump proposes a new wave of tariffs on China, E.U. and other trade partners - N",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "川普動態",
-      "title": "WATCH: Trump signs energy and infrastructure permitting reform bill at Interior ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled' - Reu",
+      "title": "Trump says he's working on a 'fair' trade deal with Canada - CBC",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
     {
       "label": "川普動態",
-      "title": "Trump says Republicans should ‘feel comfortable’ to do what they want in Huang i",
+      "title": "Trump says Thailand will eliminate tariffs on US exports under new deal - The Hi",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
-      "label": "川普動態",
-      "title": "'Never been anything like it': Trump says Fed's Warsh called to gush about econo",
+      "label": "關稅/貿易",
+      "title": "World reacts to Trump’s new tariffs as US stocks tumble - Al Jazeera",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "關稅/貿易",
-      "title": "What Is a Trade War? History, Tariffs, & Impact - Britannica",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
-      "title": "What are tariffs, how do they work and why is Trump using them? - BBC",
+      "title": "How Congress might take back its trade powers and limit Trump's tariffs - Peters",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -600,7 +600,7 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "Taxes, tariffs and trade wars in the global economy - Nature",
+      "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -612,19 +612,25 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 T",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
       "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027 -",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Trump Heads to Arizona this Week for a High-Stakes Expansion of TSMC's Computer ",
+      "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 T",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Global investors cool on TSMC shares amid fallout of Nvidia scandal - The Japan ",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets:",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -636,21 +642,15 @@
     },
     {
       "label": "聯準會",
-      "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Fed to raise interest rates this month and again early next year - Reuters",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "聯準會",
-      "title": "Dollar rallies on Fed rate hike expectations, safe-haven appeal - Yahoo Finance",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock r",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a ",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     }
   ]
 }
