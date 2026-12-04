@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04 16:55",
+  "generated_at": "2026-12-04 18:51",
   "mode": "morning",
   "signal_date": "2026-12-04",
   "trade_date": "2026-12-07",
   "direction": 0,
-  "total_score": 4,
+  "total_score": 5,
   "tw_score": 2,
   "intl_score": 1,
   "news_score": -2,
-  "psy_score": -2,
+  "psy_score": -1,
   "inst_score": 3,
   "foreign_fut_net": 3116,
   "foreign_cash_b": 0,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3670.89990234375,
-    "chg_pct": -2.6518868861474263,
+    "price_usd": 3666.89990234375,
+    "chg_pct": -2.757962361593323,
     "signal": 2,
     "level": "good",
-    "warning": "黃金大跌 -2.7%，市場風險偏好回升 → 明日偏多 ✅✅",
-    "oil_usd": 83.30000305175781,
-    "oil_chg": -1.2565167744482932
+    "warning": "黃金大跌 -2.8%，市場風險偏好回升 → 明日偏多 ✅✅",
+    "oil_usd": 82.5999984741211,
+    "oil_chg": -2.0862993403232672
   },
   "intl_data": {
     "S&P500": {
@@ -456,10 +456,10 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 21.280000686645508,
-      "chg_pct": 15.276282459541681,
+      "price": 20.469999313354492,
+      "chg_pct": 10.888409147173341,
       "signal": 0,
-      "note": "VIX=21.3(中性)",
+      "note": "VIX=20.5(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -504,26 +504,26 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 105.1500015258789,
-      "chg_pct": 0.10472259081568788,
+      "price": 105.28900146484375,
+      "chg_pct": 0.23705307230209496,
       "signal": 0,
-      "note": "+0.10%(中性)",
+      "note": "+0.24%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3670.89990234375,
-      "chg_pct": -2.6518868861474263,
+      "price": 3666.89990234375,
+      "chg_pct": -2.757962361593323,
       "signal": 1,
-      "note": "-2.65%()",
+      "note": "-2.76%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 83.30000305175781,
-      "chg_pct": -1.2565167744482932,
+      "price": 82.5999984741211,
+      "chg_pct": -2.0862993403232672,
       "signal": -1,
-      "note": "-1.26%",
+      "note": "-2.09%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 50762.37109375,
-      "chg_pct": -3.7878805827114483,
+      "price": 51232.01953125,
+      "chg_pct": -2.897735568219476,
       "signal": -1,
-      "note": "-3.79%",
+      "note": "-2.90%",
       "desc": "風險偏好指標"
     }
   },
@@ -606,7 +606,7 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 T",
+      "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semicon",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -618,27 +618,21 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027 -",
+      "title": "TSMC to continue site search after Cabinet approves Longtan expansion - Focus Ta",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Global investors cool on TSMC shares amid fallout of Nvidia scandal - The Japan ",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "TSMC expansion could bring more jobs, housing growth and challenges to Surprise ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "聯準會",
-      "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets:",
+      "title": "Nasdaq futures drop 2.2% as OpenAI reportedly struggles to meet revenue targets:",
       "sentiment": "⚠️偏空",
       "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Aw",
-      "sentiment": "⚪中性",
-      "sent_val": 0
     },
     {
       "label": "聯準會",
@@ -648,9 +642,15 @@
     },
     {
       "label": "聯準會",
-      "title": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a ",
+      "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report - WSJ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path - Bloomberg.com",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
