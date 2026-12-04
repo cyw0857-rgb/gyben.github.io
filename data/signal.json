@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04 18:51",
+  "generated_at": "2026-12-04 20:59",
   "mode": "morning",
   "signal_date": "2026-12-04",
   "trade_date": "2026-12-07",
   "direction": 0,
-  "total_score": 5,
+  "total_score": 6,
   "tw_score": 2,
   "intl_score": 1,
   "news_score": -2,
-  "psy_score": -1,
+  "psy_score": 0,
   "inst_score": 3,
   "foreign_fut_net": 3116,
   "foreign_cash_b": 0,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3666.89990234375,
-    "chg_pct": -2.757962361593323,
+    "price_usd": 3673.89990234375,
+    "chg_pct": -2.572330279563003,
     "signal": 2,
     "level": "good",
-    "warning": "黃金大跌 -2.8%，市場風險偏好回升 → 明日偏多 ✅✅",
-    "oil_usd": 82.5999984741211,
-    "oil_chg": -2.0862993403232672
+    "warning": "黃金大跌 -2.6%，市場風險偏好回升 → 明日偏多 ✅✅",
+    "oil_usd": 82.30999755859375,
+    "oil_chg": -2.4300652405475005
   },
   "intl_data": {
     "S&P500": {
@@ -456,10 +456,10 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 20.469999313354492,
-      "chg_pct": 10.888409147173341,
-      "signal": 0,
-      "note": "VIX=20.5(中性)",
+      "price": 19.920000076293945,
+      "chg_pct": 7.908998181096045,
+      "signal": 1,
+      "note": "VIX=19.9(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -504,26 +504,26 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 105.28900146484375,
-      "chg_pct": 0.23705307230209496,
+      "price": 105.18900299072266,
+      "chg_pct": 0.14185269792137495,
       "signal": 0,
-      "note": "+0.24%(中性)",
+      "note": "+0.14%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3666.89990234375,
-      "chg_pct": -2.757962361593323,
+      "price": 3673.89990234375,
+      "chg_pct": -2.572330279563003,
       "signal": 1,
-      "note": "-2.76%()",
+      "note": "-2.57%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 82.5999984741211,
-      "chg_pct": -2.0862993403232672,
+      "price": 82.30999755859375,
+      "chg_pct": -2.4300652405475005,
       "signal": -1,
-      "note": "-2.09%",
+      "note": "-2.43%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 51232.01953125,
-      "chg_pct": -2.897735568219476,
+      "price": 51908.5,
+      "chg_pct": -1.6155728512211784,
       "signal": -1,
-      "note": "-2.90%",
+      "note": "-1.62%",
       "desc": "風險偏好指標"
     }
   },
@@ -606,6 +606,12 @@
     },
     {
       "label": "台股/半導體",
+      "title": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push -",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
       "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semicon",
       "sentiment": "⚪中性",
       "sent_val": 0
@@ -623,18 +629,6 @@
       "sent_val": 0
     },
     {
-      "label": "台股/半導體",
-      "title": "TSMC expansion could bring more jobs, housing growth and challenges to Surprise ",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "聯準會",
-      "title": "Nasdaq futures drop 2.2% as OpenAI reportedly struggles to meet revenue targets:",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
       "label": "聯準會",
       "title": "Dec 9 Could Be A Huge Day For The Stock Market - The Motley Fool",
       "sentiment": "⚪中性",
@@ -642,13 +636,19 @@
     },
     {
       "label": "聯準會",
-      "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report - WSJ",
+      "title": "BofA’s Hartnett Says Equity Markets Underprice Risks to Economy - Bloomberg.com",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path - Bloomberg.com",
+      "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targe",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebou",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
