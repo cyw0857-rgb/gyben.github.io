@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-04 22:39",
+  "generated_at": "2026-12-05 11:12",
   "mode": "morning",
   "signal_date": "2026-12-04",
   "trade_date": "2026-12-07",
   "direction": 0,
-  "total_score": -8,
+  "total_score": -12,
   "tw_score": 2,
-  "intl_score": -11,
+  "intl_score": -12,
   "news_score": -2,
-  "psy_score": 0,
+  "psy_score": -2,
   "inst_score": 3,
   "foreign_fut_net": 3116,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(+2) vs 國際(-11) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(+2) vs 國際(-12) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
   "tw_last_close": 40963.4609375,
@@ -413,53 +413,53 @@
     }
   ],
   "gold": {
-    "price_usd": 3742.60009765625,
-    "chg_pct": -0.750478809313147,
-    "signal": 0,
-    "level": "neutral",
-    "warning": "黃金小幅變動 -0.8%，影響中性",
-    "oil_usd": 82.56999969482422,
-    "oil_chg": -2.1218597707166187
+    "price_usd": 3820.10009765625,
+    "chg_pct": 1.304733527451108,
+    "signal": -1,
+    "level": "warn",
+    "warning": "黃金上漲 +1.3%，避險需求增加 → 明日偏空 ⚠️",
+    "oil_usd": 83.06999969482422,
+    "oil_chg": -1.5291618138858236
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7354.18017578125,
-      "chg_pct": -0.6994321456999323,
+      "price": 7297.06982421875,
+      "chg_pct": -1.470570492186325,
       "signal": -1,
-      "note": "-0.70%",
+      "note": "-1.47%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 51309.140625,
-      "chg_pct": 0.2976521589269037,
-      "signal": 0,
-      "note": "+0.30%",
+      "price": 50760.7890625,
+      "chg_pct": -0.7742499155668467,
+      "signal": -1,
+      "note": "-0.77%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 24436.599609375,
-      "chg_pct": -1.35800935146651,
+      "price": 24186.779296875,
+      "chg_pct": -2.366446422227559,
       "signal": -1,
-      "note": "-1.36%",
+      "note": "-2.37%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9414.5888671875,
-      "chg_pct": -5.875666168245651,
+      "price": 9362.482421875,
+      "chg_pct": -6.3966113228952945,
       "signal": -1,
-      "note": "-5.88%",
+      "note": "-6.40%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 19.90999984741211,
-      "chg_pct": 7.854825757597675,
-      "signal": 1,
-      "note": "VIX=19.9(低恐慌)",
+      "price": 21.670000076293945,
+      "chg_pct": 17.388955314311648,
+      "signal": 0,
+      "note": "VIX=21.7(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -504,42 +504,42 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 104.98200225830078,
-      "chg_pct": -0.05521578134143843,
+      "price": 104.94499969482422,
+      "chg_pct": -0.09044289782472918,
       "signal": 0,
-      "note": "-0.06%(中性)",
+      "note": "-0.09%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3742.60009765625,
-      "chg_pct": -0.750478809313147,
-      "signal": 1,
-      "note": "-0.75%()",
+      "price": 3820.10009765625,
+      "chg_pct": 1.304733527451108,
+      "signal": -1,
+      "note": "+1.30%(避險↑)",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 82.56999969482422,
-      "chg_pct": -2.1218597707166187,
+      "price": 83.06999969482422,
+      "chg_pct": -1.5291618138858236,
       "signal": -1,
-      "note": "-2.12%",
+      "note": "-1.53%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.038000106811523,
-      "chg_pct": -0.74862303412711,
+      "price": 5.022000312805176,
+      "chg_pct": -1.0638277885202867,
       "signal": 0,
-      "note": "5.04%(-0.75%)",
+      "note": "5.02%(-1.06%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 51356.6015625,
-      "chg_pct": -2.6616098512836657,
+      "price": 43885.73828125,
+      "chg_pct": -16.821460439002966,
       "signal": -1,
-      "note": "-2.66%",
+      "note": "-16.82%",
       "desc": "風險偏好指標"
     }
   },
@@ -552,31 +552,31 @@
     },
     {
       "label": "川普動態",
+      "title": "Trump says Jensen Huang’s future should largely be determined by lawmakers - The",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense F",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling - Reuters",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
       "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wra",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Trump says he spoke with Fed Chair Warsh about strong US economy - Reuters",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "'Never been anything like it': Trump says Fed's Warsh called to gush about econo",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "川普動態",
-      "title": "We Must Stop Funding Trump’s War in Iran - Time Magazine",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "川普動態",
-      "title": "Federal judge extends block on Trump’s proposed triumphal arch - CNN",
+      "title": "Trump says it's ‘insulting’ that Senate panel voted to authorize subpoena for Lu",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -594,63 +594,63 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
       "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
-      "label": "台股/半導體",
-      "title": "Here is What to Know Beyond Why Taiwan Semiconductor Manufacturing Company Ltd. ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push -",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Trump Heads to TSMC's Arizona Plant Today. Taiwan Semiconductor Slides 3% as a R",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027 -",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: L",
+      "label": "關稅/貿易",
+      "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
-      "label": "聯準會",
-      "title": "US unexpectedly lost jobs in November, report shows - ABC News - Breaking News, ",
+      "label": "台股/半導體",
+      "title": "Trump Visits TSMC Chip-Making Plant in Phoenix - The New York Times",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. He",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Taiwan Semiconductor Manufacturing company's latest expansion - KXLY.com",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebou",
+      "title": "Dollar rallies on Fed rate hike expectations, safe-haven appeal - CNBC",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap - Bloomberg.com",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Fed rate hike seen next week, with two on tap in 2027 - Yahoo Finance",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Fed Rate-Hike Expectations Little Changed After Report - WSJ",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
