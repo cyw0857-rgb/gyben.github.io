@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05 11:12",
+  "generated_at": "2026-12-06 10:51",
   "mode": "morning",
   "signal_date": "2026-12-04",
   "trade_date": "2026-12-07",
   "direction": 0,
-  "total_score": -12,
+  "total_score": -11,
   "tw_score": 2,
   "intl_score": -12,
   "news_score": -2,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3820.10009765625,
-    "chg_pct": 1.304733527451108,
-    "signal": -1,
-    "level": "warn",
-    "warning": "黃金上漲 +1.3%，避險需求增加 → 明日偏空 ⚠️",
-    "oil_usd": 83.06999969482422,
-    "oil_chg": -1.5291618138858236
+    "price_usd": 3783.300048828125,
+    "chg_pct": 0.3288378584822117,
+    "signal": 0,
+    "level": "neutral",
+    "warning": "黃金小幅變動 +0.3%，影響中性",
+    "oil_usd": 83.1500015258789,
+    "oil_chg": -1.4343279702681522
   },
   "intl_data": {
     "S&P500": {
@@ -448,8 +448,8 @@
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9362.482421875,
-      "chg_pct": -6.3966113228952945,
+      "price": 9362.48046875,
+      "chg_pct": -6.396630849673586,
       "signal": -1,
       "note": "-6.40%",
       "desc": "對台股影響最大"
@@ -504,46 +504,52 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 104.94499969482422,
-      "chg_pct": -0.09044289782472918,
+      "price": 104.9000015258789,
+      "chg_pct": -0.13328197679760526,
       "signal": 0,
-      "note": "-0.09%(中性)",
+      "note": "-0.13%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3820.10009765625,
-      "chg_pct": 1.304733527451108,
-      "signal": -1,
-      "note": "+1.30%(避險↑)",
+      "price": 3783.300048828125,
+      "chg_pct": 0.3288378584822117,
+      "signal": 0,
+      "note": "+0.33%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 83.06999969482422,
-      "chg_pct": -1.5291618138858236,
+      "price": 83.1500015258789,
+      "chg_pct": -1.4343279702681522,
       "signal": -1,
-      "note": "-1.53%",
+      "note": "-1.43%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.022000312805176,
-      "chg_pct": -1.0638277885202867,
+      "price": 5.021999835968018,
+      "chg_pct": -1.0638371824749386,
       "signal": 0,
       "note": "5.02%(-1.06%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 43885.73828125,
-      "chg_pct": -16.821460439002966,
+      "price": 43794.98828125,
+      "chg_pct": -3.4465602948468796,
       "signal": -1,
-      "note": "-16.82%",
+      "note": "-3.45%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
+    {
+      "label": "川普動態",
+      "title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him el",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
     {
       "label": "川普動態",
       "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits - The Ne",
@@ -552,33 +558,27 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump says Jensen Huang’s future should largely be determined by lawmakers - The",
+      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name c",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense F",
+      "title": "President Trump Delivers Historic Investment in American Technological Dominance",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling - Reuters",
+      "title": "Trump says U.N. Ambassador Mike Waltz to be new White House press secretary - NB",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wra",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump says it's ‘insulting’ that Senate panel voted to authorize subpoena for Lu",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday sea",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "關稅/貿易",
@@ -606,49 +606,49 @@
     },
     {
       "label": "台股/半導體",
+      "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy - Y",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "TSMC says it has not increased investment in Arizona factory - Reuters",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "台股/半導體",
       "title": "Trump Visits TSMC Chip-Making Plant in Phoenix - The New York Times",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. He",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on ",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Manufacturing company's latest expansion - KXLY.com",
+      "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy - T",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Dollar rallies on Fed rate hike expectations, safe-haven appeal - CNBC",
+      "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile reb",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Fed rate hike seen next week, with two on tap in 2027 - Yahoo Finance",
+      "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next? - Barr",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Fed Rate-Hike Expectations Little Changed After Report - WSJ",
+      "title": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate h",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
