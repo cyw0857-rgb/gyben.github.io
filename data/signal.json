@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-07 10:56",
+  "generated_at": "2026-12-07 14:19",
   "mode": "morning",
   "signal_date": "2026-12-07",
   "trade_date": "2026-12-08",
   "direction": 0,
-  "total_score": -7,
+  "total_score": -9,
   "tw_score": -1,
-  "intl_score": -6,
-  "news_score": -1,
+  "intl_score": -9,
+  "news_score": 0,
   "psy_score": -2,
   "inst_score": 3,
-  "foreign_fut_net": 3116,
+  "foreign_fut_net": 6631,
   "foreign_cash_b": 0,
   "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 39497.69921875,
-  "tw_chg_pct": -3.5782174777331144,
-  "tw_ma5": 41059.26015625,
-  "tw_ma10": 40319.351953125,
-  "tw_rsi": 48.27702324001472,
-  "tw_macd": -901.1492469257282,
-  "tw_macds": -1274.8579107567998,
+  "tw_last_close": 38886.28125,
+  "tw_chg_pct": -5.070811010498499,
+  "tw_ma5": 40936.9765625,
+  "tw_ma10": 40258.21015625,
+  "tw_rsi": 46.62439708879236,
+  "tw_macd": -949.9233299029438,
+  "tw_macds": -1284.612727352243,
   "tw_prev_close_up": false,
   "tw_ma5_p2": 41383.63046875,
   "tw_ma10_p2": 40050.77109375,
   "tw_ma20_p2": 40584.6375,
-  "tw_ma20": 40476.4375,
+  "tw_ma20": 40445.8666015625,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3796.10009765625,
-    "chg_pct": 0.33833025831746566,
+    "price_usd": 3791.5,
+    "chg_pct": 0.2167407043069431,
     "signal": 0,
     "level": "neutral",
-    "warning": "黃金小幅變動 +0.3%，影響中性",
-    "oil_usd": 84.16999816894531,
-    "oil_chg": 1.2266946775087564
+    "warning": "黃金小幅變動 +0.2%，影響中性",
+    "oil_usd": 84.31999969482422,
+    "oil_chg": 1.4070933824110299
   },
   "intl_data": {
     "S&P500": {
@@ -464,66 +464,66 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 59918.48046875,
-      "chg_pct": -0.043790337857444336,
-      "signal": 0,
-      "note": "-0.04%",
+      "price": 59613.01171875,
+      "chg_pct": -0.5533743289961567,
+      "signal": -1,
+      "note": "-0.55%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5261.83984375,
-      "chg_pct": 0.3870999955844107,
-      "signal": 1,
-      "note": "+0.39%",
+      "price": 5210.02978515625,
+      "chg_pct": -0.6013492326842292,
+      "signal": -1,
+      "note": "-0.60%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22322.80078125,
-      "chg_pct": 0.22575465667210065,
+      "price": 22297.990234375,
+      "chg_pct": 0.11435932557725546,
       "signal": 0,
-      "note": "+0.23%",
+      "note": "+0.11%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3610.39697265625,
-      "chg_pct": -0.22914354530213227,
-      "signal": 0,
-      "note": "-0.23%",
+      "price": 3578.93359375,
+      "chg_pct": -1.0986125494614478,
+      "signal": -1,
+      "note": "-1.10%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 39497.69921875,
-      "chg_pct": -3.5782174777331095,
+      "price": 38886.28125,
+      "chg_pct": -5.070811010498495,
       "signal": -1,
-      "note": "-3.58%",
+      "note": "-5.07%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 105.03500366210938,
-      "chg_pct": 0.12869602885292963,
+      "price": 104.97899627685547,
+      "chg_pct": 0.07530481394423473,
       "signal": 0,
-      "note": "+0.13%(中性)",
+      "note": "+0.08%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3796.10009765625,
-      "chg_pct": 0.33833025831746566,
+      "price": 3792.300048828125,
+      "chg_pct": 0.2378875554104609,
       "signal": 0,
-      "note": "+0.34%()",
+      "note": "+0.24%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 84.16999816894531,
-      "chg_pct": 1.2266946775087564,
+      "price": 84.30000305175781,
+      "chg_pct": 1.383044503638391,
       "signal": 1,
-      "note": "+1.23%",
+      "note": "+1.38%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,121 +536,12 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 47094.921875,
-      "chg_pct": 9.47639151691675,
+      "price": 48173.48828125,
+      "chg_pct": 11.983616361264556,
       "signal": 1,
-      "note": "+9.48%",
+      "note": "+11.98%",
       "desc": "風險偏好指標"
     }
   },
-  "news": [
-    {
-      "label": "川普動態",
-      "title": "Musk says SpaceX shares could reach Trump Accounts within a week - CNBC",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut - T",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "川普動態",
-      "title": "Zelenskyy In UK To Bolster Support After Calling Out Trump On Putin - Radio Free",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "川普動態",
-      "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality - The ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "‘No real inflation’: Trump says prices going down, calls for Fed to lower intere",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
-      "title": "World reacts to Trump’s new tariffs as US stocks tumble - Al Jazeera",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
-      "title": "How Congress might take back its trade powers and limit Trump's tariffs - Peters",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
-      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
-      "title": "US tariffs impact could include global trade war; Singapore may downgrade full-y",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM): Profit Is Soaring Whil",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "台股/半導體",
-      "title": "TSMC expansion would not ease the US’ reliance on Taiwan: academic - Taipei Time",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest - The",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Taiwan Stock Market May Open In The Red On Monday - Nasdaq",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebo",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "聯準會",
-      "title": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hik",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "聯準會",
-      "title": "Trump wants a giant Fed rate cut, but markets see 95%-plus odds of a hike this w",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    }
-  ]
+  "news": []
 }
