@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08 15:19",
+  "generated_at": "2026-12-08 17:53",
   "mode": "morning",
   "signal_date": "2026-12-08",
   "trade_date": "2026-12-09",
   "direction": 0,
-  "total_score": -11,
+  "total_score": -8,
   "tw_score": -1,
-  "intl_score": -6,
+  "intl_score": -4,
   "news_score": -2,
-  "psy_score": -1,
+  "psy_score": 0,
   "inst_score": -1,
   "foreign_fut_net": -89,
   "foreign_cash_b": 0,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3811.300048828125,
-    "chg_pct": 0.700169088409442,
+    "price_usd": 3804.0,
+    "chg_pct": 0.5072910305478309,
     "signal": 0,
     "level": "neutral",
-    "warning": "黃金小幅變動 +0.7%，影響中性",
-    "oil_usd": 81.08999633789062,
-    "oil_chg": -0.6128202260597462
+    "warning": "黃金小幅變動 +0.5%，影響中性",
+    "oil_usd": 81.87999725341797,
+    "oil_chg": 0.35543685322200036
   },
   "intl_data": {
     "S&P500": {
@@ -456,10 +456,10 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 23.260000228881836,
-      "chg_pct": 7.3373333963541745,
+      "price": 21.93000030517578,
+      "chg_pct": -5.717970380991655,
       "signal": 0,
-      "note": "VIX=23.3(中性)",
+      "note": "VIX=21.9(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -480,10 +480,10 @@
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22600.6796875,
-      "chg_pct": 1.1131973780145528,
+      "price": 22552.779296875,
+      "chg_pct": 0.8988957853757971,
       "signal": 1,
-      "note": "+1.11%",
+      "note": "+0.90%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
@@ -504,26 +504,26 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 104.63899993896484,
-      "chg_pct": -0.0009551325395865982,
+      "price": 104.8219985961914,
+      "chg_pct": 0.1739289063499107,
       "signal": 0,
-      "note": "-0.00%(中性)",
+      "note": "+0.17%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3811.300048828125,
-      "chg_pct": 0.700169088409442,
+      "price": 3804.0,
+      "chg_pct": 0.5072910305478309,
       "signal": 0,
-      "note": "+0.70%()",
+      "note": "+0.51%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 81.08999633789062,
-      "chg_pct": -0.6128202260597462,
-      "signal": -1,
-      "note": "-0.61%",
+      "price": 81.87999725341797,
+      "chg_pct": 0.35543685322200036,
+      "signal": 1,
+      "note": "+0.36%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 47340.46875,
-      "chg_pct": -0.132827601244273,
-      "signal": 0,
-      "note": "-0.13%",
+      "price": 47581.58984375,
+      "chg_pct": 0.3758298428903036,
+      "signal": 1,
+      "note": "+0.38%",
       "desc": "風險偏好指標"
     }
   },
@@ -624,31 +624,31 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor vs. Broadcom: One Bottleneck Separates Foundry Scale From C",
+      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest - The",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Stock Market Today, Dec. 7: Markets Turn to Fed’s Interest Rate Decision, CPI Re",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures creep higher as chip stocks rec",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on in",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
       "title": "U.S. Treasury Yields Little Changed as Market Ponders Fed’s Rate Path Beyond Exp",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "The Fed is set to raise rates this week. Its next move is less clear. - Yahoo Fi",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "聯準會",
-      "title": "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic. - Investo",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
