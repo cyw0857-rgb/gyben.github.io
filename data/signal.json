@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-08 11:14",
+  "generated_at": "2026-12-08 15:19",
   "mode": "morning",
   "signal_date": "2026-12-08",
   "trade_date": "2026-12-09",
   "direction": 0,
   "total_score": -11,
   "tw_score": -1,
-  "intl_score": -8,
+  "intl_score": -6,
   "news_score": -2,
   "psy_score": -1,
-  "inst_score": 1,
-  "foreign_fut_net": 6631,
+  "inst_score": -1,
+  "foreign_fut_net": -89,
   "foreign_cash_b": 0,
   "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 39159.26953125,
-  "tw_chg_pct": 0.702016938814376,
-  "tw_ma5": 40460.82265625,
-  "tw_ma10": 40161.901953125,
-  "tw_rsi": 47.1281850862853,
-  "tw_macd": -977.5833783104099,
-  "tw_macds": -1223.2013312070821,
+  "tw_last_close": 38976.80859375,
+  "tw_chg_pct": 0.23280020829967718,
+  "tw_ma5": 40424.33046875,
+  "tw_ma10": 40143.655859375,
+  "tw_rsi": 46.58769392653858,
+  "tw_macd": -992.1386667719489,
+  "tw_macds": -1226.11238889939,
   "tw_prev_close_up": false,
   "tw_ma5_p2": 40936.9765625,
   "tw_ma10_p2": 40258.21015625,
   "tw_ma20_p2": 40445.8666015625,
-  "tw_ma20": 40268.233984375,
+  "tw_ma20": 40259.1109375,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3807.5,
-    "chg_pct": 0.6396519139255402,
+    "price_usd": 3811.300048828125,
+    "chg_pct": 0.700169088409442,
     "signal": 0,
     "level": "neutral",
-    "warning": "黃金小幅變動 +0.6%，影響中性",
-    "oil_usd": 81.27999877929688,
-    "oil_chg": -2.24895094680188
+    "warning": "黃金小幅變動 +0.7%，影響中性",
+    "oil_usd": 81.08999633789062,
+    "oil_chg": -0.6128202260597462
   },
   "intl_data": {
     "S&P500": {
@@ -440,16 +440,16 @@
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 23826.03515625,
-      "chg_pct": -1.491493084701894,
+      "price": 23826.0390625,
+      "chg_pct": -1.4914769343498688,
       "signal": -1,
       "note": "-1.49%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 8991.845703125,
-      "chg_pct": -3.9587240460698556,
+      "price": 8991.849609375,
+      "chg_pct": -3.958682323686423,
       "signal": -1,
       "note": "-3.96%",
       "desc": "對台股影響最大"
@@ -464,66 +464,66 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 59357.2109375,
-      "chg_pct": -0.44638282761973275,
-      "signal": -1,
-      "note": "-0.45%",
+      "price": 60012.328125,
+      "chg_pct": 0.6523764411756613,
+      "signal": 1,
+      "note": "+0.65%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5268.490234375,
-      "chg_pct": 0.8528102058684341,
+      "price": 5328.41015625,
+      "chg_pct": 1.999835679880104,
       "signal": 1,
-      "note": "+0.85%",
+      "note": "+2.00%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22512.859375,
-      "chg_pct": 0.7202980177124526,
+      "price": 22600.6796875,
+      "chg_pct": 1.1131973780145528,
       "signal": 1,
-      "note": "+0.72%",
+      "note": "+1.11%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3613.54833984375,
-      "chg_pct": 0.35902822755188724,
+      "price": 3639.5947265625,
+      "chg_pct": 1.0824141668266867,
       "signal": 1,
-      "note": "+0.36%",
+      "note": "+1.08%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 39159.26953125,
-      "chg_pct": 0.7020169388143794,
-      "signal": 1,
-      "note": "+0.70%",
+      "price": 38976.80859375,
+      "chg_pct": 0.2328002082996815,
+      "signal": 0,
+      "note": "+0.23%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 104.71600341796875,
-      "chg_pct": -0.17540334150020367,
+      "price": 104.63899993896484,
+      "chg_pct": -0.0009551325395865982,
       "signal": 0,
-      "note": "-0.18%(中性)",
+      "note": "-0.00%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3807.5,
-      "chg_pct": 0.6396519139255402,
+      "price": 3811.300048828125,
+      "chg_pct": 0.700169088409442,
       "signal": 0,
-      "note": "+0.64%()",
+      "note": "+0.70%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 81.27999877929688,
-      "chg_pct": -2.24895094680188,
+      "price": 81.08999633789062,
+      "chg_pct": -0.6128202260597462,
       "signal": -1,
-      "note": "-2.25%",
+      "note": "-0.61%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 46675.1484375,
-      "chg_pct": 0.5735945830086819,
-      "signal": 1,
-      "note": "+0.57%",
+      "price": 47340.46875,
+      "chg_pct": -0.132827601244273,
+      "signal": 0,
+      "note": "-0.13%",
       "desc": "風險偏好指標"
     }
   },
@@ -612,6 +612,12 @@
     },
     {
       "label": "台股/半導體",
+      "title": "Taiwan Semiconductor Manufacturing Company Ltd. (TSM) Stock Price and Data - Bus",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
       "title": "TSMC Falls 4% on Nvidia’s Taiwan Shipment Review: Strategist Says Taiwan Is “In ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
@@ -623,28 +629,22 @@
       "sent_val": 0
     },
     {
-      "label": "台股/半導體",
-      "title": "Taiwan Stock Market May Continue Its Freefall - Nasdaq",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
       "label": "聯準會",
-      "title": "'I don’t hold out a lot of hope' for a Fed rescue of stocks, says portfolio mana",
+      "title": "U.S. Treasury Yields Little Changed as Market Ponders Fed’s Rate Path Beyond Exp",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027. - T",
+      "title": "The Fed is set to raise rates this week. Its next move is less clear. - Yahoo Fi",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "聯準會",
