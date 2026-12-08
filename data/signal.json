@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-09 01:11",
+  "generated_at": "2026-12-09 02:04",
   "mode": "morning",
   "signal_date": "2026-12-07",
   "trade_date": "2026-12-10",
   "direction": 0,
-  "total_score": -5,
+  "total_score": -3,
   "tw_score": -1,
-  "intl_score": -1,
+  "intl_score": 1,
   "news_score": -2,
   "psy_score": 0,
   "inst_score": -1,
   "foreign_fut_net": -89,
   "foreign_cash_b": 0,
-  "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
+  "veto_msg": "台灣技術(-1) vs 國際(+1) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
   "tw_last_close": 38886.28125,
@@ -413,53 +413,53 @@
     }
   ],
   "gold": {
-    "price_usd": 3795.10009765625,
-    "chg_pct": 0.2721424829645669,
+    "price_usd": 3796.39990234375,
+    "chg_pct": 0.3064852400648384,
     "signal": 0,
     "level": "neutral",
     "warning": "黃金小幅變動 +0.3%，影響中性",
-    "oil_usd": 81.54000091552734,
-    "oil_chg": -0.06127641206923702
+    "oil_usd": 81.81999969482422,
+    "oil_chg": 0.28190141838109084
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7234.259765625,
-      "chg_pct": 0.1622659964377469,
-      "signal": 0,
-      "note": "+0.16%",
+      "price": 7249.18017578125,
+      "chg_pct": 0.3688472002186082,
+      "signal": 1,
+      "note": "+0.37%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 50525.4609375,
-      "chg_pct": 0.20795377882122235,
-      "signal": 0,
-      "note": "+0.21%",
+      "price": 50595.30859375,
+      "chg_pct": 0.34648375121904207,
+      "signal": 1,
+      "note": "+0.35%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 23921.056640625,
-      "chg_pct": 0.3987972061816559,
+      "price": 24015.142578125,
+      "chg_pct": 0.7936842339968778,
       "signal": 1,
-      "note": "+0.40%",
+      "note": "+0.79%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 8914.28515625,
-      "chg_pct": -0.8626084342439453,
+      "price": 8962.6884765625,
+      "chg_pct": -0.3243062782333046,
       "signal": -1,
-      "note": "-0.86%",
+      "note": "-0.32%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 22.469999313354492,
-      "chg_pct": -3.396392552681075,
+      "price": 22.079999923706055,
+      "chg_pct": -5.0730881064677735,
       "signal": 0,
-      "note": "VIX=22.5(中性)",
+      "note": "VIX=22.1(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -472,10 +472,10 @@
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": NaN,
-      "chg_pct": NaN,
-      "signal": 0,
-      "note": "+nan%",
+      "price": 5223.93994140625,
+      "chg_pct": -0.3359667262057027,
+      "signal": -1,
+      "note": "-0.34%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
@@ -504,42 +504,42 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 104.72100067138672,
-      "chg_pct": 0.07740948223504514,
+      "price": 104.70999908447266,
+      "chg_pct": 0.06689573321150412,
       "signal": 0,
-      "note": "+0.08%(中性)",
+      "note": "+0.07%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3795.10009765625,
-      "chg_pct": 0.2721424829645669,
+      "price": 3796.39990234375,
+      "chg_pct": 0.3064852400648384,
       "signal": 0,
-      "note": "+0.27%()",
+      "note": "+0.31%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 81.54000091552734,
-      "chg_pct": -0.06127641206923702,
+      "price": 81.81999969482422,
+      "chg_pct": 0.28190141838109084,
       "signal": 0,
-      "note": "-0.06%",
+      "note": "+0.28%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 4.986999988555908,
-      "chg_pct": -0.33973216884951796,
+      "price": 4.984999656677246,
+      "chg_pct": -0.37970682520326327,
       "signal": 0,
-      "note": "4.99%(-0.34%)",
+      "note": "4.98%(-0.38%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 46340.87890625,
-      "chg_pct": -2.2415141835634764,
+      "price": 47180.140625,
+      "chg_pct": -0.4710480904476939,
       "signal": -1,
-      "note": "-2.24%",
+      "note": "-0.47%",
       "desc": "風險偏好指標"
     }
   },
@@ -570,15 +570,15 @@
     },
     {
       "label": "川普動態",
-      "title": "Vietnam unveils plan for 86-story Trump Tower in Hanoi as it negotiates deal to ",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukra",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Australian PM hits Trump over tariffs and Iran war oil spike — but not Putin inv",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Vietnam unveils plan for 86-story Trump Tower in Hanoi as it negotiates deal to ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "關稅/貿易",
@@ -612,7 +612,7 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Starts Plant Construction in Arizona - Advanced Manufacturi",
+      "title": "The AI Boom Has a Billion-Dollar Backbone: Taiwan Semiconductor - 24/7 Wall St.",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -624,7 +624,13 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest - The",
+      "title": "Taiwan Semiconductor Starts Plant Construction in Arizona - Advanced Manufacturi",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "💬 Hawk vs. Dove: To Raise, or Not to Raise Rates? - WSJ",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -636,21 +642,15 @@
     },
     {
       "label": "聯準會",
-      "title": "Dow gives up earlier gains, falls for fourth straight day as Nvidia wavers: Live",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Gold edges up as traders brace for Fed's final rate decision of the year - Reute",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "The Fed is poised to raise rates again. What comes next could be key. - Fox Busi",
+      "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates - CNBC",
       "sentiment": "✅偏多",
       "sent_val": 1
+    },
+    {
+      "label": "聯準會",
+      "title": "Gold steadies as traders brace for Fed's final rate decision of the year - Reute",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
