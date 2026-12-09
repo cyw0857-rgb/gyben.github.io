@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-10 03:26",
+  "generated_at": "2026-12-10 04:34",
   "mode": "morning",
   "signal_date": "2026-12-08",
   "trade_date": "2026-12-11",
   "direction": 0,
-  "total_score": 2,
+  "total_score": -4,
   "tw_score": -1,
-  "intl_score": 0,
-  "news_score": 1,
+  "intl_score": -3,
+  "news_score": -1,
   "psy_score": 0,
   "inst_score": 1,
   "foreign_fut_net": -368,
   "foreign_cash_b": 0,
-  "veto_msg": "看多需: 均線連續2日多頭排列 + MACD金叉向上 → 條件不足",
+  "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
   "tw_last_close": 38976.80859375,
@@ -413,53 +413,53 @@
     }
   ],
   "gold": {
-    "price_usd": 3748.0,
-    "chg_pct": -1.2930946352074548,
-    "signal": 1,
-    "level": "ok",
-    "warning": "黃金下跌 -1.3%，風險情緒改善 → 明日偏多 ✅",
-    "oil_usd": 82.38999938964844,
-    "oil_chg": 0.12151959291353585
+    "price_usd": 3789.39990234375,
+    "chg_pct": -0.2027914754539372,
+    "signal": 0,
+    "level": "neutral",
+    "warning": "黃金小幅變動 -0.2%，影響中性",
+    "oil_usd": 81.69999694824219,
+    "oil_chg": -0.7169813594859593
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7192.830078125,
-      "chg_pct": -0.8853423044575273,
+      "price": 7184.9501953125,
+      "chg_pct": -0.9939243061396131,
       "signal": -1,
-      "note": "-0.89%",
+      "note": "-0.99%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 50295.41015625,
-      "chg_pct": -0.8738689487589357,
+      "price": 50328.08984375,
+      "chg_pct": -0.8094612627340101,
       "signal": -1,
-      "note": "-0.87%",
+      "note": "-0.81%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 23836.509765625,
-      "chg_pct": -0.7891398745245245,
+      "price": 23776.451171875,
+      "chg_pct": -1.0391120727385768,
       "signal": -1,
-      "note": "-0.79%",
+      "note": "-1.04%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9017.87890625,
-      "chg_pct": 0.9409031165803404,
-      "signal": 1,
-      "note": "+0.94%",
+      "price": 8939.2919921875,
+      "chg_pct": 0.061246807033315295,
+      "signal": 0,
+      "note": "+0.06%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 22.440000534057617,
-      "chg_pct": 2.794322549168399,
+      "price": 22.459999084472656,
+      "chg_pct": 2.885932949923929,
       "signal": 0,
-      "note": "VIX=22.4(中性)",
+      "note": "VIX=22.5(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -504,42 +504,42 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 105.22100067138672,
-      "chg_pct": 0.4592350748782768,
-      "signal": -1,
-      "note": "+0.46%(偏空)",
+      "price": 104.83300018310547,
+      "chg_pct": 0.08879350891041769,
+      "signal": 0,
+      "note": "+0.09%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3748.0,
-      "chg_pct": -1.2930946352074548,
-      "signal": 1,
-      "note": "-1.29%()",
+      "price": 3789.39990234375,
+      "chg_pct": -0.2027914754539372,
+      "signal": 0,
+      "note": "-0.20%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 82.38999938964844,
-      "chg_pct": 0.12151959291353585,
-      "signal": 0,
-      "note": "+0.12%",
+      "price": 81.69999694824219,
+      "chg_pct": -0.7169813594859593,
+      "signal": -1,
+      "note": "-0.72%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 4.993000030517578,
-      "chg_pct": -0.21982725802730646,
+      "price": 4.936999797821045,
+      "chg_pct": -1.338936582661443,
       "signal": 0,
-      "note": "4.99%(-0.22%)",
+      "note": "4.94%(-1.34%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 49578.30078125,
-      "chg_pct": 4.822200556401404,
+      "price": 49671.19921875,
+      "chg_pct": 5.018613472809464,
       "signal": 1,
-      "note": "+4.82%",
+      "note": "+5.02%",
       "desc": "風險偏好指標"
     }
   },
@@ -547,6 +547,12 @@
     {
       "label": "川普動態",
       "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Tim",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Zelenskyy: Trump doesn’t want Ukraine to win - POLITICO.eu",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -564,21 +570,15 @@
     },
     {
       "label": "川普動態",
+      "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - A",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
       "title": "Trump pressed Federal Reserve to cut interest rates in email to Board of Governo",
       "sentiment": "✅偏多",
       "sent_val": 1
-    },
-    {
-      "label": "川普動態",
-      "title": "‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hik",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "川普動態",
-      "title": "Vietnam concludes US trade talks as Hanoi fast-tracks a Trump Tower project - AP",
-      "sentiment": "⚪中性",
-      "sent_val": 0
     },
     {
       "label": "關稅/貿易",
@@ -612,7 +612,7 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest - The",
+      "title": "How to participate in College Station ISD's public hearings on TSMC - kcentv.com",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -624,33 +624,33 @@
     },
     {
       "label": "台股/半導體",
-      "title": "How to participate in College Station ISD's public hearings on TSMC - kcentv.com",
+      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest - The",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates ",
+      "title": "Dow drops 500 points after Fed forecasts two more hikes next year: Live updates ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Federal Reserve ignores Trump’s demands, raises interest rates - NBC News",
+      "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, pr",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure - CNN",
+      "title": "Fed Meeting: Get Ready For S&P 500 Whiplash. Here's Why. (Live Coverage) - Inves",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebo",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     }
   ]
 }
