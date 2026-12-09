@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-09 08:24",
+  "generated_at": "2026-12-09 14:15",
   "mode": "morning",
-  "signal_date": "2026-12-07",
+  "signal_date": "2026-12-09",
   "trade_date": "2026-12-10",
   "direction": 0,
-  "total_score": 0,
+  "total_score": -5,
   "tw_score": -1,
-  "intl_score": 4,
+  "intl_score": -1,
   "news_score": -2,
   "psy_score": 0,
   "inst_score": -1,
-  "foreign_fut_net": -89,
+  "foreign_fut_net": -368,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-1) vs 國際(+4) 方向相反 → 觀望",
+  "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38886.28125,
-  "tw_chg_pct": -5.070811010498499,
-  "tw_ma5": 40936.9765625,
-  "tw_ma10": 40258.21015625,
-  "tw_rsi": 46.62439708879236,
-  "tw_macd": -949.9186325017872,
-  "tw_macds": -1284.6058194312502,
-  "tw_prev_close_up": false,
-  "tw_ma5_p2": 41383.63046875,
-  "tw_ma10_p2": 40050.77109375,
-  "tw_ma20_p2": 40584.6375,
-  "tw_ma20": 40445.8666015625,
+  "tw_last_close": 38633.2890625,
+  "tw_chg_pct": -0.8813434030232159,
+  "tw_ma5": 39900.5859375,
+  "tw_ma10": 40187.441796875,
+  "tw_rsi": 50.62833802345249,
+  "tw_macd": -1041.3163393390641,
+  "tw_macds": -1189.1562973075602,
+  "tw_prev_close_up": true,
+  "tw_ma5_p2": 40424.33046875,
+  "tw_ma10_p2": 40143.655859375,
+  "tw_ma20_p2": 40259.1109375,
+  "tw_ma20": 39977.91796875,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3784.0,
-    "chg_pct": -0.021138470138540515,
+    "price_usd": 3780.699951171875,
+    "chg_pct": -0.43191240848504225,
     "signal": 0,
     "level": "neutral",
-    "warning": "黃金小幅變動 -0.0%，影響中性",
-    "oil_usd": 82.16000366210938,
-    "oil_chg": 0.6986240345668909
+    "warning": "黃金小幅變動 -0.4%，影響中性",
+    "oil_usd": 82.18000030517578,
+    "oil_chg": -0.13367433361008316
   },
   "intl_data": {
     "S&P500": {
@@ -440,16 +440,16 @@
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 24026.10546875,
-      "chg_pct": 0.8396964586735953,
+      "price": 24026.109375,
+      "chg_pct": 0.8397128535514421,
       "signal": 1,
       "note": "+0.84%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 8933.8232421875,
-      "chg_pct": -0.6453218159587665,
+      "price": 8933.8203125,
+      "chg_pct": -0.6453543975479531,
       "signal": -1,
       "note": "-0.65%",
       "desc": "對台股影響最大"
@@ -464,66 +464,66 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 59149.48828125,
-      "chg_pct": -0.7947742272782663,
+      "price": 59335.55859375,
+      "chg_pct": -1.1277175080432693,
       "signal": -1,
-      "note": "-0.79%",
+      "note": "-1.13%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5245.14013671875,
-      "chg_pct": 0.40582769997912815,
-      "signal": 1,
-      "note": "+0.41%",
+      "price": 5247.72998046875,
+      "chg_pct": -1.5141510021824345,
+      "signal": -1,
+      "note": "-1.51%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22351.859375,
-      "chg_pct": 0.3562230291848226,
-      "signal": 1,
-      "note": "+0.36%",
+      "price": 22432.0390625,
+      "chg_pct": -0.5353674276045003,
+      "signal": -1,
+      "note": "-0.54%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": NaN,
-      "chg_pct": NaN,
+      "price": 3641.309326171875,
+      "chg_pct": 0.04710291893877432,
       "signal": 0,
-      "note": "+nan%",
+      "note": "+0.05%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38886.28125,
-      "chg_pct": -5.070811010498495,
+      "price": 38633.2890625,
+      "chg_pct": -0.8813434030232121,
       "signal": -1,
-      "note": "-5.07%",
+      "note": "-0.88%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 104.75299835205078,
-      "chg_pct": 0.10798830567799317,
+      "price": 104.77100372314453,
+      "chg_pct": 0.02960269238818191,
       "signal": 0,
-      "note": "+0.11%(中性)",
+      "note": "+0.03%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3784.0,
-      "chg_pct": -0.021138470138540515,
+      "price": 3780.699951171875,
+      "chg_pct": -0.43191240848504225,
       "signal": 0,
-      "note": "-0.02%()",
+      "note": "-0.43%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 82.16000366210938,
-      "chg_pct": 0.6986240345668909,
-      "signal": 1,
-      "note": "+0.70%",
+      "price": 82.18000030517578,
+      "chg_pct": -0.13367433361008316,
+      "signal": 0,
+      "note": "-0.13%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,26 +536,14 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 47412.26953125,
-      "chg_pct": 0.018639868106864292,
-      "signal": 0,
-      "note": "+0.02%",
+      "price": 47551.6015625,
+      "chg_pct": 0.3125680093552031,
+      "signal": 1,
+      "note": "+0.31%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
-    {
-      "label": "川普動態",
-      "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover -",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch - The Wash",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
     {
       "label": "川普動態",
       "title": "Trump administration says redevelopment will close DC golf course for 4 years - ",
@@ -576,7 +564,19 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump Says He’s ‘Entitled’ to Use TikTok Settlement to Pay for D.C. Projects - T",
+      "title": "Trump says he’s declaring Fort Hood shooting ‘Act of Terrorism’ - The Hill",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "US, Canada eye breakthrough on key trade sticking point - Politico",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut U",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -612,7 +612,7 @@
     },
     {
       "label": "台股/半導體",
-      "title": "The AI Boom Has a Billion-Dollar Backbone: Taiwan Semiconductor - 24/7 Wall St.",
+      "title": "What Taiwan Can Teach America About Building a Chip Industry - The New York Time",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -624,33 +624,33 @@
     },
     {
       "label": "台股/半導體",
-      "title": "What Taiwan Can Teach America About Building a Chip Industry - The New York Time",
+      "title": "Trump's Social Media Post Fails to Shore Up Nvidia; Taiwan Stock Market Opens Do",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Stock Market Today, Dec. 7: Markets Turn to Fed’s Interest Rate Decision, CPI Re",
+      "title": "Stock futures slip as traders await Fed interest rate decision: Live updates - C",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Fed meeting live updates: Federal Reserve meets for final interest rate decision",
+      "title": "The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Wall Street’s Fear of 2018-Style Meltdown Misses One Key Point - Bloomberg.com",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure - CNN",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Buy any dip following the Fed meeting: The market has already done the central b",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap - Bloomberg.com",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
