@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-09 14:15",
+  "generated_at": "2026-12-09 17:44",
   "mode": "morning",
   "signal_date": "2026-12-09",
   "trade_date": "2026-12-10",
   "direction": 0,
-  "total_score": -5,
+  "total_score": -4,
   "tw_score": -1,
   "intl_score": -1,
   "news_score": -2,
-  "psy_score": 0,
-  "inst_score": -1,
+  "psy_score": -1,
+  "inst_score": 1,
   "foreign_fut_net": -368,
   "foreign_cash_b": 0,
   "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3780.699951171875,
-    "chg_pct": -0.43191240848504225,
+    "price_usd": 3804.699951171875,
+    "chg_pct": 0.2001488852062654,
     "signal": 0,
     "level": "neutral",
-    "warning": "黃金小幅變動 -0.4%，影響中性",
-    "oil_usd": 82.18000030517578,
-    "oil_chg": -0.13367433361008316
+    "warning": "黃金小幅變動 +0.2%，影響中性",
+    "oil_usd": 82.06999969482422,
+    "oil_chg": -0.2673486672201663
   },
   "intl_data": {
     "S&P500": {
@@ -456,42 +456,42 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 21.829999923706055,
-      "chg_pct": -6.14789463071525,
+      "price": 23.010000228881836,
+      "chg_pct": 5.40540682226193,
       "signal": 0,
-      "note": "VIX=21.8(中性)",
+      "note": "VIX=23.0(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 59335.55859375,
-      "chg_pct": -1.1277175080432693,
+      "price": 59354.98828125,
+      "chg_pct": -1.0953413478324374,
       "signal": -1,
-      "note": "-1.13%",
+      "note": "-1.10%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5247.72998046875,
-      "chg_pct": -1.5141510021824345,
+      "price": 5260.8798828125,
+      "chg_pct": -1.2673625238531956,
       "signal": -1,
-      "note": "-1.51%",
+      "note": "-1.27%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22432.0390625,
-      "chg_pct": -0.5353674276045003,
+      "price": 22443.2890625,
+      "chg_pct": -0.4854844404484169,
       "signal": -1,
-      "note": "-0.54%",
+      "note": "-0.49%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3641.309326171875,
-      "chg_pct": 0.04710291893877432,
+      "price": 3635.0712890625,
+      "chg_pct": -0.12429079820799621,
       "signal": 0,
-      "note": "+0.05%",
+      "note": "-0.12%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
@@ -512,18 +512,18 @@
     },
     "黃金": {
       "category": "商品",
-      "price": 3780.699951171875,
-      "chg_pct": -0.43191240848504225,
+      "price": 3804.699951171875,
+      "chg_pct": 0.2001488852062654,
       "signal": 0,
-      "note": "-0.43%()",
+      "note": "+0.20%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 82.18000030517578,
-      "chg_pct": -0.13367433361008316,
+      "price": 82.06999969482422,
+      "chg_pct": -0.2673486672201663,
       "signal": 0,
-      "note": "-0.13%",
+      "note": "-0.27%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,29 +536,35 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 47551.6015625,
-      "chg_pct": 0.3125680093552031,
+      "price": 48164.05859375,
+      "chg_pct": 1.8321025522859988,
       "signal": 1,
-      "note": "+0.31%",
+      "note": "+1.83%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Trump administration says redevelopment will close DC golf course for 4 years - ",
+      "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover -",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Exclusive | Hegseth Drafts Order to Halt Ukraine Aid, Pull Troops From Europe in",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Vietnam unveils plan for 86-story Trump Tower in Hanoi as it negotiates deal to ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "川普動態",
-      "title": "Trump administration moves to cut military ties with Canada as 50% auto tariffs ",
+      "title": "Vietnam Says US Trade Deal Done Days After Unveiling Trump Tower - Bloomberg.com",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump administration says redevelopment will close DC golf course for 4 years - ",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -570,15 +576,9 @@
     },
     {
       "label": "川普動態",
-      "title": "US, Canada eye breakthrough on key trade sticking point - Politico",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut U",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Exclusive | Hegseth Drafts Order to Halt Ukraine Aid, Pull Troops From Europe in",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "關稅/貿易",
@@ -594,13 +594,13 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "How Congress might take back its trade powers and limit Trump's tariffs - Peters",
+      "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "關稅/貿易",
-      "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
+      "title": "How Congress might take back its trade powers and limit Trump's tariffs - Peters",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -636,19 +636,19 @@
     },
     {
       "label": "聯準會",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to open lower ahead of Fed's int",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate dec",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "聯準會",
       "title": "The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure - CNN",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap - Bloomberg.com",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
