@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-09 02:04",
+  "generated_at": "2026-12-09 08:24",
   "mode": "morning",
   "signal_date": "2026-12-07",
   "trade_date": "2026-12-10",
   "direction": 0,
-  "total_score": -3,
+  "total_score": 0,
   "tw_score": -1,
-  "intl_score": 1,
+  "intl_score": 4,
   "news_score": -2,
   "psy_score": 0,
   "inst_score": -1,
   "foreign_fut_net": -89,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-1) vs 國際(+1) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-1) vs 國際(+4) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
   "tw_last_close": 38886.28125,
@@ -413,69 +413,69 @@
     }
   ],
   "gold": {
-    "price_usd": 3796.39990234375,
-    "chg_pct": 0.3064852400648384,
+    "price_usd": 3784.0,
+    "chg_pct": -0.021138470138540515,
     "signal": 0,
     "level": "neutral",
-    "warning": "黃金小幅變動 +0.3%，影響中性",
-    "oil_usd": 81.81999969482422,
-    "oil_chg": 0.28190141838109084
+    "warning": "黃金小幅變動 -0.0%，影響中性",
+    "oil_usd": 82.16000366210938,
+    "oil_chg": 0.6986240345668909
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7249.18017578125,
-      "chg_pct": 0.3688472002186082,
+      "price": 7257.080078125,
+      "chg_pct": 0.4782256501963728,
       "signal": 1,
-      "note": "+0.37%",
+      "note": "+0.48%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 50595.30859375,
-      "chg_pct": 0.34648375121904207,
+      "price": 50738.80078125,
+      "chg_pct": 0.6310740988540463,
       "signal": 1,
-      "note": "+0.35%",
+      "note": "+0.63%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 24015.142578125,
-      "chg_pct": 0.7936842339968778,
+      "price": 24026.10546875,
+      "chg_pct": 0.8396964586735953,
       "signal": 1,
-      "note": "+0.79%",
+      "note": "+0.84%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 8962.6884765625,
-      "chg_pct": -0.3243062782333046,
+      "price": 8933.8232421875,
+      "chg_pct": -0.6453218159587665,
       "signal": -1,
-      "note": "-0.32%",
+      "note": "-0.65%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 22.079999923706055,
-      "chg_pct": -5.0730881064677735,
+      "price": 21.829999923706055,
+      "chg_pct": -6.14789463071525,
       "signal": 0,
-      "note": "VIX=22.1(中性)",
+      "note": "VIX=21.8(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 59623.359375,
-      "chg_pct": -0.5361123342068159,
+      "price": 59149.48828125,
+      "chg_pct": -0.7947742272782663,
       "signal": -1,
-      "note": "-0.54%",
+      "note": "-0.79%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5223.93994140625,
-      "chg_pct": -0.3359667262057027,
-      "signal": -1,
-      "note": "-0.34%",
+      "price": 5245.14013671875,
+      "chg_pct": 0.40582769997912815,
+      "signal": 1,
+      "note": "+0.41%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
@@ -504,42 +504,42 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 104.70999908447266,
-      "chg_pct": 0.06689573321150412,
+      "price": 104.75299835205078,
+      "chg_pct": 0.10798830567799317,
       "signal": 0,
-      "note": "+0.07%(中性)",
+      "note": "+0.11%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3796.39990234375,
-      "chg_pct": 0.3064852400648384,
+      "price": 3784.0,
+      "chg_pct": -0.021138470138540515,
       "signal": 0,
-      "note": "+0.31%()",
+      "note": "-0.02%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 81.81999969482422,
-      "chg_pct": 0.28190141838109084,
-      "signal": 0,
-      "note": "+0.28%",
+      "price": 82.16000366210938,
+      "chg_pct": 0.6986240345668909,
+      "signal": 1,
+      "note": "+0.70%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 4.984999656677246,
-      "chg_pct": -0.37970682520326327,
+      "price": 5.004000186920166,
+      "chg_pct": 0.0,
       "signal": 0,
-      "note": "4.98%(-0.38%)",
+      "note": "5.00%(+0.00%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 47180.140625,
-      "chg_pct": -0.4710480904476939,
-      "signal": -1,
-      "note": "-0.47%",
+      "price": 47412.26953125,
+      "chg_pct": 0.018639868106864292,
+      "signal": 0,
+      "note": "+0.02%",
       "desc": "風險偏好指標"
     }
   },
@@ -552,13 +552,25 @@
     },
     {
       "label": "川普動態",
+      "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch - The Wash",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump administration says redevelopment will close DC golf course for 4 years - ",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
       "title": "Exclusive | Hegseth Drafts Order to Halt Ukraine Aid, Pull Troops From Europe in",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "川普動態",
-      "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch - The Wash",
+      "title": "Trump administration moves to cut military ties with Canada as 50% auto tariffs ",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -567,18 +579,6 @@
       "title": "Trump Says He’s ‘Entitled’ to Use TikTok Settlement to Pay for D.C. Projects - T",
       "sentiment": "⚪中性",
       "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukra",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Vietnam unveils plan for 86-story Trump Tower in Hanoi as it negotiates deal to ",
-      "sentiment": "✅偏多",
-      "sent_val": 1
     },
     {
       "label": "關稅/貿易",
@@ -606,9 +606,9 @@
     },
     {
       "label": "台股/半導體",
-      "title": "$1,000 in Taiwan Semiconductor 10 Years Ago Is Worth $12,444 Today. $1,000 in th",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Ca",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "台股/半導體",
@@ -618,39 +618,39 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Manufacturing Company Ltd. (TSM) Stock Price and Data - Bus",
+      "title": "$1,000 in Taiwan Semiconductor 10 Years Ago Is Worth $12,444 Today. $1,000 in th",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Starts Plant Construction in Arizona - Advanced Manufacturi",
+      "title": "What Taiwan Can Teach America About Building a Chip Industry - The New York Time",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "💬 Hawk vs. Dove: To Raise, or Not to Raise Rates? - WSJ",
+      "title": "Stock Market Today, Dec. 7: Markets Turn to Fed’s Interest Rate Decision, CPI Re",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
+      "title": "Fed meeting live updates: Federal Reserve meets for final interest rate decision",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates - CNBC",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Wall Street’s Fear of 2018-Style Meltdown Misses One Key Point - Bloomberg.com",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Gold steadies as traders brace for Fed's final rate decision of the year - Reute",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Buy any dip following the Fed meeting: The market has already done the central b",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     }
   ]
 }
