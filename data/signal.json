@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-10 04:34",
+  "generated_at": "2026-12-10 12:45",
   "mode": "morning",
-  "signal_date": "2026-12-08",
+  "signal_date": "2026-12-10",
   "trade_date": "2026-12-11",
   "direction": 0,
-  "total_score": -4,
-  "tw_score": -1,
-  "intl_score": -3,
-  "news_score": -1,
+  "total_score": 3,
+  "tw_score": 0,
+  "intl_score": 4,
+  "news_score": -2,
   "psy_score": 0,
   "inst_score": 1,
   "foreign_fut_net": -368,
   "foreign_cash_b": 0,
-  "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
+  "veto_msg": "看多需: 均線連續2日多頭排列 + MACD金叉向上 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38976.80859375,
-  "tw_chg_pct": 0.23280020829967718,
-  "tw_ma5": 40424.33046875,
-  "tw_ma10": 40143.655859375,
-  "tw_rsi": 46.58769392653858,
-  "tw_macd": -992.1413173525434,
-  "tw_macds": -1226.116286799684,
+  "tw_last_close": 38985.37109375,
+  "tw_chg_pct": 0.9113436618880977,
+  "tw_ma5": 39289.0421875,
+  "tw_ma10": 40170.798046875,
+  "tw_rsi": 60.26265937525038,
+  "tw_macd": -1039.890609464237,
+  "tw_macds": -1159.3031597388956,
   "tw_prev_close_up": false,
-  "tw_ma5_p2": 40936.9765625,
-  "tw_ma10_p2": 40258.21015625,
-  "tw_ma20_p2": 40445.8666015625,
-  "tw_ma20": 40259.1109375,
+  "tw_ma5_p2": 39900.5859375,
+  "tw_ma10_p2": 40187.441796875,
+  "tw_ma20_p2": 39977.91796875,
+  "tw_ma20": 39772.59296875,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,117 +413,117 @@
     }
   ],
   "gold": {
-    "price_usd": 3789.39990234375,
-    "chg_pct": -0.2027914754539372,
+    "price_usd": 3809.60009765625,
+    "chg_pct": 0.32919859046422273,
     "signal": 0,
     "level": "neutral",
-    "warning": "黃金小幅變動 -0.2%，影響中性",
-    "oil_usd": 81.69999694824219,
-    "oil_chg": -0.7169813594859593
+    "warning": "黃金小幅變動 +0.3%，影響中性",
+    "oil_usd": 82.01000213623047,
+    "oil_chg": -0.3402585686981587
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7184.9501953125,
-      "chg_pct": -0.9939243061396131,
-      "signal": -1,
-      "note": "-0.99%",
+      "price": 7258.06982421875,
+      "chg_pct": 0.013638351555929351,
+      "signal": 0,
+      "note": "+0.01%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 50328.08984375,
-      "chg_pct": -0.8094612627340101,
-      "signal": -1,
-      "note": "-0.81%",
+      "price": 50735.171875,
+      "chg_pct": -0.0071521324787420385,
+      "signal": 0,
+      "note": "-0.01%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 23776.451171875,
-      "chg_pct": -1.0391120727385768,
-      "signal": -1,
-      "note": "-1.04%",
+      "price": 24063.3828125,
+      "chg_pct": 0.15513721725908858,
+      "signal": 0,
+      "note": "+0.16%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 8939.2919921875,
-      "chg_pct": 0.061246807033315295,
-      "signal": 0,
-      "note": "+0.06%",
+      "price": 9228.14453125,
+      "chg_pct": 3.294494499046373,
+      "signal": 1,
+      "note": "+3.29%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 22.459999084472656,
-      "chg_pct": 2.885932949923929,
+      "price": 20.729999542236328,
+      "chg_pct": -5.0389390073941,
       "signal": 0,
-      "note": "VIX=22.5(中性)",
+      "note": "VIX=20.7(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 60012.328125,
-      "chg_pct": 0.6523764411756613,
+      "price": 59941.8515625,
+      "chg_pct": 0.9887345583646383,
       "signal": 1,
-      "note": "+0.65%",
+      "note": "+0.99%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5328.41015625,
-      "chg_pct": 1.999835679880104,
+      "price": 5371.1298828125,
+      "chg_pct": 2.095657047031069,
       "signal": 1,
-      "note": "+2.00%",
+      "note": "+2.10%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22552.779296875,
-      "chg_pct": 0.8988957853757971,
-      "signal": 1,
-      "note": "+0.90%",
+      "price": 22439.599609375,
+      "chg_pct": -0.016439003725013845,
+      "signal": 0,
+      "note": "-0.02%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": NaN,
-      "chg_pct": NaN,
-      "signal": 0,
-      "note": "+nan%",
+      "price": 3673.083251953125,
+      "chg_pct": 1.0457074032803932,
+      "signal": 1,
+      "note": "+1.05%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38976.80859375,
-      "chg_pct": 0.2328002082996815,
-      "signal": 0,
-      "note": "+0.23%",
+      "price": 38984.62890625,
+      "chg_pct": 0.9094225531292738,
+      "signal": 1,
+      "note": "+0.91%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 104.83300018310547,
-      "chg_pct": 0.08879350891041769,
+      "price": 104.69499969482422,
+      "chg_pct": -0.04296178142359668,
       "signal": 0,
-      "note": "+0.09%(中性)",
+      "note": "-0.04%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3789.39990234375,
-      "chg_pct": -0.2027914754539372,
+      "price": 3809.60009765625,
+      "chg_pct": 0.32919859046422273,
       "signal": 0,
-      "note": "-0.20%()",
+      "note": "+0.33%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 81.69999694824219,
-      "chg_pct": -0.7169813594859593,
+      "price": 82.01000213623047,
+      "chg_pct": -0.3402585686981587,
       "signal": -1,
-      "note": "-0.72%",
+      "note": "-0.34%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,20 +536,14 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 49671.19921875,
-      "chg_pct": 5.018613472809464,
+      "price": 48931.98828125,
+      "chg_pct": 3.455717691326473,
       "signal": 1,
-      "note": "+5.02%",
+      "note": "+3.46%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
-    {
-      "label": "川普動態",
-      "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Tim",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
     {
       "label": "川普動態",
       "title": "Zelenskyy: Trump doesn’t want Ukraine to win - POLITICO.eu",
@@ -558,27 +552,33 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts -",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "川普動態",
-      "title": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in gro",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "川普動態",
-      "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - A",
+      "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Tim",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Trump pressed Federal Reserve to cut interest rates in email to Board of Governo",
+      "title": "Trump rejects calls to take troops out of Iran conflict - The Hill",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "川普動態",
+      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Fed Raises Interest Rates Despite Trump’s Call for a Cut - Time Magazine",
       "sentiment": "✅偏多",
       "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Supreme Court grills Trump administration on ‘third country’ deportations - The ",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "關稅/貿易",
@@ -606,13 +606,19 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Short Interest Rises After Q3 Results - Benzinga",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Opinion: Taiwan Semiconductor Stock Can Retake Its $486 High at 16x Earnings. It",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "How to participate in College Station ISD's public hearings on TSMC - kcentv.com",
+      "title": "Taiwan Stock Market May Reverse Wednesday's Losses - Nasdaq",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Taiwan Semiconductor Starts Plant Construction in Arizona - Advanced Manufacturi",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -623,32 +629,26 @@
       "sent_val": 1
     },
     {
-      "label": "台股/半導體",
-      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest - The",
+      "label": "聯準會",
+      "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on ",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Dow drops 500 points after Fed forecasts two more hikes next year: Live updates ",
+      "title": "Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hi",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, pr",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg.com",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "聯準會",
-      "title": "Fed Meeting: Get Ready For S&P 500 Whiplash. Here's Why. (Live Coverage) - Inves",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement",
+      "title": "Gold falls from 3-week high as markets assess Fed decision - Reuters",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     }
