@@ -1,7 +1,7 @@
 {
   "symbol": "2408.TW",
   "name": "南亞科",
-  "updated": "2026-12-11 06:23",
+  "updated": "2026-12-11 14:52",
   "direction": 0,
   "signal_text": "⚪ 暫時整理",
   "signal_color": "#9ca3af",
@@ -12,7 +12,7 @@
   "tech_score": 1,
   "reasons": [
     "MA5<MA10 短線偏空",
-    "RSI=62 多頭健康區",
+    "RSI=54 多頭健康區",
     "MACD金叉（零軸下）",
     "跌破MA20壓力"
   ],
@@ -24,7 +24,7 @@
     },
     {
       "icon": "📈",
-      "text": "RSI=62 多頭健康區",
+      "text": "RSI=54 多頭健康區",
       "score": 2
     },
     {
@@ -38,111 +38,106 @@
       "score": -1
     }
   ],
-  "rsi": 61.9,
-  "macd": -16.41,
-  "macds": -21.52,
-  "k": 35.4,
-  "d": 49.4,
-  "ma5": 332.1,
-  "ma10": 340.25,
-  "ma20": 325.3,
-  "ma60": 416.73,
-  "last_close": 325.0,
-  "chg_pct": 3.34,
+  "rsi": 54.2,
+  "macd": -17.62,
+  "macds": -20.74,
+  "k": 25.2,
+  "d": 41.4,
+  "ma5": 321.0,
+  "ma10": 339.75,
+  "ma20": 321.6,
+  "ma60": 413.89,
+  "last_close": 303.0,
+  "chg_pct": -6.77,
   "ma_bull": false,
   "ma_bear": false,
   "retail": {
-    "mood": "冷清（量縮）",
-    "vol_ratio": 0.66,
+    "mood": "量能正常",
+    "vol_ratio": 0.75,
     "score": 0,
-    "signals": [
-      {
-        "icon": "💤",
-        "text": "量縮 0.7倍，觀望氣氛濃"
-      }
-    ]
+    "signals": []
   },
   "forecast": [
     {
       "month": "2027-01",
-      "price": 323.87,
-      "price_high": 403.23,
-      "price_low": 244.51,
-      "chg_pct": -0.3,
+      "price": 297.65,
+      "price_high": 371.14,
+      "price_low": 224.16,
+      "chg_pct": -1.8,
       "trend": "down",
-      "model_note": "📉 死叉↓  費半↓-7%  台股↓-6%",
+      "model_note": "📉 死叉↓  費半↓-7%  台股↓-10%",
       "score": -5.2
     },
     {
       "month": "2027-02",
-      "price": 322.74,
-      "price_high": 434.58,
-      "price_low": 210.9,
-      "chg_pct": -0.7,
+      "price": 292.39,
+      "price_high": 394.49,
+      "price_low": 190.3,
+      "chg_pct": -3.5,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
       "score": -5.2
     },
     {
       "month": "2027-03",
-      "price": 321.62,
-      "price_high": 450.26,
-      "price_low": 192.97,
-      "chg_pct": -1.0,
+      "price": 287.23,
+      "price_high": 402.12,
+      "price_low": 172.34,
+      "chg_pct": -5.2,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
       "score": -5.2
     },
     {
       "month": "2027-04",
-      "price": 320.5,
-      "price_high": 448.7,
-      "price_low": 192.3,
-      "chg_pct": -1.4,
+      "price": 282.16,
+      "price_high": 395.02,
+      "price_low": 169.29,
+      "chg_pct": -6.9,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
       "score": -5.2
     },
     {
       "month": "2027-05",
-      "price": 319.38,
-      "price_high": 447.14,
-      "price_low": 191.63,
-      "chg_pct": -1.7,
+      "price": 277.17,
+      "price_high": 388.04,
+      "price_low": 166.3,
+      "chg_pct": -8.5,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
       "score": -5.2
     },
     {
       "month": "2027-06",
-      "price": 318.27,
-      "price_high": 445.58,
-      "price_low": 190.96,
-      "chg_pct": -2.1,
+      "price": 272.28,
+      "price_high": 381.19,
+      "price_low": 163.37,
+      "chg_pct": -10.1,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
       "score": -5.2
     }
   ],
   "trend_label": "月線 MA5<MA10 偏空 📉",
-  "support": 326.05,
-  "resistance": 515.7,
+  "support": 325.0,
+  "resistance": 515.0,
   "weekly": {
-    "proj_center": 325.0,
-    "proj_high": 363.86,
-    "proj_low": 286.14,
-    "support": 326.05,
-    "resistance": 515.7,
+    "proj_center": 303.0,
+    "proj_high": 339.5,
+    "proj_low": 266.5,
+    "support": 325.0,
+    "resistance": 515.0,
     "trend_bias": "中性",
     "op_hint": "區間操作"
   },
-  "daily_vol_pct": 5.35,
+  "daily_vol_pct": 5.39,
   "slope_per_day": -0.046,
-  "model_accuracy": 54.1,
-  "model_samples": 133,
-  "total_return": -62.1,
+  "model_accuracy": 53.7,
+  "model_samples": 134,
+  "total_return": -64.6,
   "ipo_date": "2000-08-18",
   "model_score": -5.2,
   "model_threshold": 3.5,
-  "model_factors": "死叉↓  費半↓-7%  台股↓-6%"
+  "model_factors": "死叉↓  費半↓-7%  台股↓-10%"
 }
