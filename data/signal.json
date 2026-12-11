@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11 14:51",
+  "generated_at": "2026-12-11 19:14",
   "mode": "morning",
   "signal_date": "2026-12-11",
   "trade_date": "2026-12-14",
   "direction": 0,
   "total_score": -16,
   "tw_score": -4,
-  "intl_score": -12,
-  "news_score": -1,
-  "psy_score": -3,
-  "inst_score": 3,
+  "intl_score": -11,
+  "news_score": -2,
+  "psy_score": 0,
+  "inst_score": 1,
   "foreign_fut_net": 3386,
   "foreign_cash_b": 0,
   "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3677.699951171875,
-    "chg_pct": -1.818038783932291,
-    "signal": 1,
-    "level": "ok",
-    "warning": "黃金下跌 -1.8%，風險情緒改善 → 明日偏多 ✅",
-    "oil_usd": 79.23999786376953,
-    "oil_chg": -3.2596821865055756
+    "price_usd": 3755.89990234375,
+    "chg_pct": 0.26963141075255054,
+    "signal": 0,
+    "level": "neutral",
+    "warning": "黃金小幅變動 +0.3%，影響中性",
+    "oil_usd": 77.04000091552734,
+    "oil_chg": -5.945553081246947
   },
   "intl_data": {
     "S&P500": {
@@ -456,10 +456,10 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 26.229999542236328,
-      "chg_pct": 26.53159730560547,
+      "price": 25.809999465942383,
+      "chg_pct": -1.6012202959349984,
       "signal": -1,
-      "note": "VIX=26.2(高恐慌⚠️)",
+      "note": "VIX=25.8(高恐慌⚠️)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -472,24 +472,24 @@
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5064.31005859375,
-      "chg_pct": -5.3592780822247805,
+      "price": 5064.31982421875,
+      "chg_pct": -5.359095584354531,
       "signal": -1,
       "note": "-5.36%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22227.98046875,
-      "chg_pct": -0.8760500110266183,
+      "price": 22227.41015625,
+      "chg_pct": -0.8785932752609721,
       "signal": -1,
       "note": "-0.88%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3628.90625,
-      "chg_pct": -0.6516195042579979,
+      "price": 3629.097900390625,
+      "chg_pct": -0.6463727013321934,
       "signal": -1,
       "note": "-0.65%",
       "desc": "中國市場情緒"
@@ -504,26 +504,26 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 105.59200286865234,
-      "chg_pct": -0.07381025990770793,
-      "signal": 0,
-      "note": "-0.07%(中性)",
+      "price": 105.08200073242188,
+      "chg_pct": -0.5564469070808031,
+      "signal": 1,
+      "note": "-0.56%(偏多)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3677.699951171875,
-      "chg_pct": -1.818038783932291,
-      "signal": 1,
-      "note": "-1.82%()",
+      "price": 3755.89990234375,
+      "chg_pct": 0.26963141075255054,
+      "signal": 0,
+      "note": "+0.27%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 79.23999786376953,
-      "chg_pct": -3.2596821865055756,
+      "price": 77.04000091552734,
+      "chg_pct": -5.945553081246947,
       "signal": -1,
-      "note": "-3.26%",
+      "note": "-5.95%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,23 +536,23 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 46869.80859375,
-      "chg_pct": -7.041474088853247,
-      "signal": -1,
-      "note": "-7.04%",
+      "price": 46803.6796875,
+      "chg_pct": -0.15561959221917038,
+      "signal": 0,
+      "note": "-0.16%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
+      "title": "Trump says US will extend trade truce with China - Reuters",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Trump says US will extend trade truce with China - Reuters",
+      "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -612,13 +612,13 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Manufacturing Company Limited Reports November 2026 Net Rev",
+      "title": "TSMC to keep core operations in Taiwan - Taipei Times",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "TSMC to keep core operations in Taiwan - Taipei Times",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited Reports November 2026 Net Rev",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -630,27 +630,27 @@
     },
     {
       "label": "聯準會",
-      "title": "Trump blames Fed’s ‘INSANE’ rates policy for stock market slide - The Hill",
+      "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on ",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals m",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 20",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Data Cements Fed-Hike E",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     }
   ]
 }
