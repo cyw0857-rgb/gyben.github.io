@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-12 07:14",
+  "generated_at": "2026-12-12 19:34",
   "mode": "morning",
-  "signal_date": "2026-12-10",
+  "signal_date": "2026-12-11",
   "trade_date": "2026-12-14",
   "direction": 0,
-  "total_score": 3,
-  "tw_score": 0,
-  "intl_score": 4,
+  "total_score": -5,
+  "tw_score": -4,
+  "intl_score": 0,
   "news_score": -2,
   "psy_score": 0,
   "inst_score": 1,
   "foreign_fut_net": 3386,
   "foreign_cash_b": 0,
-  "veto_msg": "看多需: 均線連續2日多頭排列 + MACD金叉向上 → 條件不足",
+  "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38880.12109375,
-  "tw_chg_pct": 0.6389102176899364,
-  "tw_ma5": 39267.9921875,
-  "tw_ma10": 40160.273046875,
-  "tw_rsi": 59.96972375732932,
-  "tw_macd": -1048.28662086025,
-  "tw_macds": -1160.9823620180982,
+  "tw_last_close": 36814.390625,
+  "tw_chg_pct": -5.313076221570889,
+  "tw_ma5": 38438.178125,
+  "tw_ma10": 39910.904296875,
+  "tw_rsi": 50.00803108834298,
+  "tw_macd": -1206.588997099243,
+  "tw_macds": -1170.103689034327,
   "tw_prev_close_up": false,
-  "tw_ma5_p2": 39900.5859375,
-  "tw_ma10_p2": 40187.441796875,
-  "tw_ma20_p2": 39977.91796875,
-  "tw_ma20": 39767.33046875,
+  "tw_ma5_p2": 39267.9921875,
+  "tw_ma10_p2": 40160.273046875,
+  "tw_ma20_p2": 39767.33046875,
+  "tw_ma20": 39424.2939453125,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3753.39990234375,
-    "chg_pct": 0.2028899945687869,
+    "price_usd": 3743.699951171875,
+    "chg_pct": -0.05606539668093113,
     "signal": 0,
     "level": "neutral",
-    "warning": "黃金小幅變動 +0.2%，影響中性",
-    "oil_usd": 76.94999694824219,
-    "oil_chg": -6.055434613735257
+    "warning": "黃金小幅變動 -0.1%，影響中性",
+    "oil_usd": 77.19999694824219,
+    "oil_chg": -5.750221588679995
   },
   "intl_data": {
     "S&P500": {
@@ -448,8 +448,8 @@
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9167.837890625,
-      "chg_pct": 4.23979314301564,
+      "price": 9167.83984375,
+      "chg_pct": 4.239815350361408,
       "signal": 1,
       "note": "+4.24%",
       "desc": "對台股影響最大"
@@ -464,92 +464,86 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 59814.0390625,
-      "chg_pct": 0.7733988238272675,
-      "signal": 1,
-      "note": "+0.77%",
+      "price": 57564.609375,
+      "chg_pct": -3.760705216963461,
+      "signal": -1,
+      "note": "-3.76%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": NaN,
-      "chg_pct": NaN,
-      "signal": 0,
-      "note": "+nan%",
+      "price": 5064.31982421875,
+      "chg_pct": -5.359095584354531,
+      "signal": -1,
+      "note": "-5.36%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22424.4296875,
-      "chg_pct": -0.08403124402791619,
-      "signal": 0,
-      "note": "-0.08%",
+      "price": 22227.41015625,
+      "chg_pct": -0.8785932752609721,
+      "signal": -1,
+      "note": "-0.88%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": NaN,
-      "chg_pct": NaN,
-      "signal": 0,
-      "note": "+nan%",
+      "price": 3629.097900390625,
+      "chg_pct": -0.6463727013321934,
+      "signal": -1,
+      "note": "-0.65%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38880.12109375,
-      "chg_pct": 0.6389102176899334,
-      "signal": 1,
-      "note": "+0.64%",
+      "price": 36814.390625,
+      "chg_pct": -5.313076221570892,
+      "signal": -1,
+      "note": "-5.31%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 105.49299621582031,
-      "chg_pct": -0.16750445366906233,
+      "price": 105.51000213623047,
+      "chg_pct": -0.15141103008163387,
       "signal": 0,
-      "note": "-0.17%(中性)",
+      "note": "-0.15%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3753.39990234375,
-      "chg_pct": 0.2028899945687869,
+      "price": 3743.699951171875,
+      "chg_pct": -0.05606539668093113,
       "signal": 0,
-      "note": "+0.20%()",
+      "note": "-0.06%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 76.94999694824219,
-      "chg_pct": -6.055434613735257,
+      "price": 77.19999694824219,
+      "chg_pct": -5.750221588679995,
       "signal": -1,
-      "note": "-6.06%",
+      "note": "-5.75%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 4.883000373840332,
-      "chg_pct": -0.9332426030259473,
+      "price": 4.882999897003174,
+      "chg_pct": -0.9332522771417476,
       "signal": 0,
       "note": "4.88%(-0.93%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 46867.6484375,
-      "chg_pct": -0.01915766760438408,
-      "signal": 0,
-      "note": "-0.02%",
+      "price": 47721.37109375,
+      "chg_pct": 1.685314886708172,
+      "signal": 1,
+      "note": "+1.69%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
-    {
-      "label": "川普動態",
-      "title": "Trump says US will extend trade truce with China - Reuters",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
     {
       "label": "川普動態",
       "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg",
@@ -559,6 +553,12 @@
     {
       "label": "川普動態",
       "title": "Trump says US to extend trade truce with China - Politico",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says US will extend trade truce with China - Reuters",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -594,19 +594,19 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "US announces new tariffs on host of countries including China - BBC",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
       "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
+      "label": "關稅/貿易",
+      "title": "US announces new tariffs on host of countries including China - BBC",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Is Set Up to Double to $700 in 2027—One Valuation Clue Tell",
+      "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies - Financial Times",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -618,39 +618,39 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Broadcom's Move to Quietly Lock Down 460,000 Pieces of Taiwan Semiconductor’s Mo",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited Reports November 2026 Net Rev",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Here's How Much $1,000 Invested In Taiwan Semiconductor 20 Years Ago Would Be Wo",
+      "title": "TSMC to keep core operations in Taiwan - Taipei Times",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy",
+      "title": "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "The Fed could nuke stocks in 2027. Here's the warning investors can't ignore - Y",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "If Fed has to raise rates more it could be very damaging to bank stocks, says RB",
+      "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market - WSJ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
     }
   ]
 }
