@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-15 23:50",
+  "generated_at": "2026-12-16 02:23",
   "mode": "morning",
-  "signal_date": "2026-12-15",
-  "trade_date": "2026-12-16",
+  "signal_date": "2026-12-14",
+  "trade_date": "2026-12-17",
   "direction": 0,
-  "total_score": -15,
-  "tw_score": -9,
-  "intl_score": -1,
+  "total_score": -11,
+  "tw_score": -7,
+  "intl_score": 2,
   "news_score": -2,
   "psy_score": -1,
   "inst_score": -2,
   "foreign_fut_net": -1467,
   "foreign_cash_b": 0,
-  "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
+  "veto_msg": "台灣技術(-7) vs 國際(+2) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 36102.05859375,
-  "tw_chg_pct": -2.501104522190245,
-  "tw_ma5": 37491.60625,
-  "tw_ma10": 38957.968359375,
-  "tw_rsi": 40.87221547923241,
-  "tw_macd": -1431.905677893992,
-  "tw_macds": -1243.207316894589,
+  "tw_last_close": 37028.171875,
+  "tw_chg_pct": 0.580700227195452,
+  "tw_ma5": 38066.55625,
+  "tw_ma10": 39501.76640625,
+  "tw_rsi": 37.59135224825379,
+  "tw_macd": -1299.8025499267605,
+  "tw_macds": -1196.032726644738,
   "tw_prev_close_up": false,
-  "tw_ma5_p2": 38066.55625,
-  "tw_ma10_p2": 39501.76640625,
-  "tw_ma20_p2": 39223.6986328125,
-  "tw_ma20": 39024.19609375,
+  "tw_ma5_p2": 38438.178125,
+  "tw_ma10_p2": 39910.904296875,
+  "tw_ma20_p2": 39424.2939453125,
+  "tw_ma20": 39223.6986328125,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,53 +413,53 @@
     }
   ],
   "gold": {
-    "price_usd": 3712.199951171875,
-    "chg_pct": 0.6125285374417986,
-    "signal": 0,
-    "level": "neutral",
-    "warning": "黃金小幅變動 +0.6%，影響中性",
-    "oil_usd": 76.18000030517578,
-    "oil_chg": -1.7285815220819905
+    "price_usd": 3745.5,
+    "chg_pct": 1.5150666973165838,
+    "signal": -1,
+    "level": "warn",
+    "warning": "黃金上漲 +1.5%，避險需求增加 → 明日偏空 ⚠️",
+    "oil_usd": 76.0999984741211,
+    "oil_chg": -1.831783062999295
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 6963.27978515625,
-      "chg_pct": -0.3049616831720545,
+      "price": 6946.83984375,
+      "chg_pct": -0.5403364834086248,
       "signal": -1,
-      "note": "-0.30%",
+      "note": "-0.54%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 48098.2890625,
-      "chg_pct": -0.8273514131292292,
+      "price": 47951.75,
+      "chg_pct": -1.1294966085784461,
       "signal": -1,
-      "note": "-0.83%",
+      "note": "-1.13%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 23332.005859375,
-      "chg_pct": 0.09977308682361774,
+      "price": 23309.12890625,
+      "chg_pct": 0.0016255966107148602,
       "signal": 0,
-      "note": "+0.10%",
+      "note": "+0.00%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 8977.9189453125,
-      "chg_pct": 1.0335138371482961,
+      "price": 9003.6337890625,
+      "chg_pct": 1.3228972719577867,
       "signal": 1,
-      "note": "+1.03%",
+      "note": "+1.32%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 25.170000076293945,
-      "chg_pct": 2.27549553861788,
-      "signal": -1,
-      "note": "VIX=25.2(高恐慌⚠️)",
+      "price": 24.31999969482422,
+      "chg_pct": -1.1783864621497098,
+      "signal": 0,
+      "note": "VIX=24.3(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -472,74 +472,74 @@
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": NaN,
-      "chg_pct": NaN,
-      "signal": 0,
-      "note": "+nan%",
+      "price": 5131.240234375,
+      "chg_pct": 1.3214096360230074,
+      "signal": 1,
+      "note": "+1.32%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22126.359375,
-      "chg_pct": -0.922471612070239,
-      "signal": -1,
-      "note": "-0.92%",
+      "price": 22332.369140625,
+      "chg_pct": 0.4722051900656864,
+      "signal": 1,
+      "note": "+0.47%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3627.564208984375,
-      "chg_pct": -0.13821430213236474,
+      "price": NaN,
+      "chg_pct": NaN,
       "signal": 0,
-      "note": "-0.14%",
+      "note": "+nan%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 36102.05859375,
-      "chg_pct": -2.501104522190241,
-      "signal": -1,
-      "note": "-2.50%",
+      "price": 37028.171875,
+      "chg_pct": 0.5807002271954624,
+      "signal": 1,
+      "note": "+0.58%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 105.91600036621094,
-      "chg_pct": -0.0037743606528376204,
+      "price": 105.677001953125,
+      "chg_pct": -0.2294148602917523,
       "signal": 0,
-      "note": "-0.00%(中性)",
+      "note": "-0.23%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3712.199951171875,
-      "chg_pct": 0.6125285374417986,
-      "signal": 0,
-      "note": "+0.61%()",
+      "price": 3745.5,
+      "chg_pct": 1.5150666973165838,
+      "signal": -1,
+      "note": "+1.52%(避險↑)",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 76.18000030517578,
-      "chg_pct": -1.7285815220819905,
+      "price": 76.0999984741211,
+      "chg_pct": -1.831783062999295,
       "signal": -1,
-      "note": "-1.73%",
+      "note": "-1.83%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 4.859000205993652,
-      "chg_pct": 0.0,
+      "price": 4.8389997482299805,
+      "chg_pct": -0.41161673010429184,
       "signal": 0,
-      "note": "4.86%(+0.00%)",
+      "note": "4.84%(-0.41%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 45111.3515625,
-      "chg_pct": -1.2808142009892003,
-      "signal": -1,
-      "note": "-1.28%",
+      "price": 45639.6796875,
+      "chg_pct": -0.12465016404036812,
+      "signal": 0,
+      "note": "-0.12%",
       "desc": "風險偏好指標"
     }
   },
@@ -552,7 +552,7 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg",
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -594,15 +594,15 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "Trump’s trade war with Canada grows increasingly costly as Section 338 tariffs h",
+      "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "關稅/貿易",
-      "title": "Canada Shows the Limits of Trump’s Hardball Trade Tactics - Council on Foreign R",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Trump’s trade war with Canada grows increasingly costly as Section 338 tariffs h",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "台股/半導體",
@@ -624,9 +624,15 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Billionaire Philippe Laffont Made Taiwan Semiconductor His #1 Holding and I’m Fo",
+      "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Sto",
       "sentiment": "⚪中性",
       "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Stocks See a Rebound, Bonds See Recession. Both Could Be Wrong. - Barron's",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
@@ -636,19 +642,13 @@
     },
     {
       "label": "聯準會",
-      "title": "Dow falls 300 points as another comeback attempt fails with Nvidia hitting new l",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "Stock Market Outlook For 2027— What Investors Can Expect In The First 6 Months -",
+      "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg.com",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh - WSJ",
+      "title": "Dow drops nearly 500 points as tech and bank stocks flounder - CNBC",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     }

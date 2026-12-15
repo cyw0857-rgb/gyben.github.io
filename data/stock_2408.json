@@ -1,19 +1,19 @@
 {
   "symbol": "2408.TW",
   "name": "南亞科",
-  "updated": "2026-12-15 23:51",
-  "direction": -1,
-  "signal_text": "🔴 明日看跌",
-  "signal_color": "#ef4444",
-  "hold_advice": "🔴 賣出 / 停損 — 空頭轉強，建議出場",
-  "hold_color": "#ef4444",
-  "score": -5,
-  "total_score": -5,
-  "tech_score": -5,
+  "updated": "2026-12-16 02:24",
+  "direction": 0,
+  "signal_text": "⚪ 暫時整理",
+  "signal_color": "#9ca3af",
+  "hold_advice": "🟠 偏弱 — 中性偏空，逢高調節、嚴設停損",
+  "hold_color": "#f59e0b",
+  "score": -2,
+  "total_score": -2,
+  "tech_score": -2,
   "reasons": [
     "MA5<MA10 短線偏空",
-    "RSI=50 中性偏空",
-    "MACD死叉零軸下",
+    "RSI=45 中性偏空",
+    "MACD金叉（零軸下）",
     "跌破MA20壓力"
   ],
   "tech_details": [
@@ -24,13 +24,13 @@
     },
     {
       "icon": "📉",
-      "text": "RSI=50 中性偏空",
+      "text": "RSI=45 中性偏空",
       "score": -1
     },
     {
-      "icon": "📉",
-      "text": "MACD死叉零軸下",
-      "score": -2
+      "icon": "📈",
+      "text": "MACD金叉（零軸下）",
+      "score": 1
     },
     {
       "icon": "📉",
@@ -38,111 +38,106 @@
       "score": -1
     }
   ],
-  "rsi": 50.0,
-  "macd": -21.71,
-  "macds": -20.77,
-  "k": 14.2,
-  "d": 27.1,
-  "ma5": 301.5,
-  "ma10": 325.5,
-  "ma20": 316.4,
-  "ma60": 407.34,
-  "last_close": 278.5,
-  "chg_pct": -2.79,
+  "rsi": 45.5,
+  "macd": -19.68,
+  "macds": -20.53,
+  "k": 17.8,
+  "d": 33.5,
+  "ma5": 311.5,
+  "ma10": 334.55,
+  "ma20": 318.93,
+  "ma60": 410.91,
+  "last_close": 286.5,
+  "chg_pct": -5.45,
   "ma_bull": false,
   "ma_bear": false,
   "retail": {
-    "mood": "冷清（量縮）",
-    "vol_ratio": 0.69,
+    "mood": "量能正常",
+    "vol_ratio": 0.94,
     "score": 0,
-    "signals": [
-      {
-        "icon": "💤",
-        "text": "量縮 0.7倍，觀望氣氛濃"
-      }
-    ]
+    "signals": []
   },
   "forecast": [
     {
       "month": "2027-01",
-      "price": 264.87,
-      "price_high": 329.97,
-      "price_low": 199.78,
-      "chg_pct": -4.9,
+      "price": 275.45,
+      "price_high": 343.89,
+      "price_low": 207.0,
+      "chg_pct": -3.9,
       "trend": "down",
-      "model_note": "📉 死叉↓  美光↑+11%  費半↓-5%  台股↓-12%",
-      "score": -5.0
+      "model_note": "📉 死叉↓  美光↑+11%  費半↓-5%  台股↓-10%",
+      "score": -4.2
     },
     {
       "month": "2027-02",
-      "price": 251.91,
-      "price_high": 339.47,
-      "price_low": 164.36,
-      "chg_pct": -9.5,
+      "price": 264.82,
+      "price_high": 357.88,
+      "price_low": 171.76,
+      "chg_pct": -7.6,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
-      "score": -5.0
+      "score": -4.2
     },
     {
       "month": "2027-03",
-      "price": 239.59,
-      "price_high": 335.42,
-      "price_low": 143.75,
-      "chg_pct": -14.0,
+      "price": 254.6,
+      "price_high": 356.44,
+      "price_low": 152.76,
+      "chg_pct": -11.1,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
-      "score": -5.0
+      "score": -4.2
     },
     {
       "month": "2027-04",
-      "price": 227.87,
-      "price_high": 319.01,
-      "price_low": 136.72,
-      "chg_pct": -18.2,
+      "price": 244.78,
+      "price_high": 342.69,
+      "price_low": 146.87,
+      "chg_pct": -14.6,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
-      "score": -5.0
+      "score": -4.2
     },
     {
       "month": "2027-05",
-      "price": 216.72,
-      "price_high": 303.4,
-      "price_low": 130.03,
-      "chg_pct": -22.2,
+      "price": 235.33,
+      "price_high": 329.47,
+      "price_low": 141.2,
+      "chg_pct": -17.9,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
-      "score": -5.0
+      "score": -4.2
     },
     {
       "month": "2027-06",
-      "price": 206.11,
-      "price_high": 288.56,
-      "price_low": 123.67,
-      "chg_pct": -26.0,
+      "price": 226.25,
+      "price_high": 316.76,
+      "price_low": 135.75,
+      "chg_pct": -21.0,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
-      "score": -5.0
+      "score": -4.2
     }
   ],
   "trend_label": "月線 MA5<MA10 偏空 📉",
-  "support": 310.65,
+  "support": 317.65,
   "resistance": 514.7,
   "weekly": {
-    "proj_center": 278.5,
-    "proj_high": 311.9,
-    "proj_low": 245.1,
-    "support": 310.65,
+    "proj_center": 286.5,
+    "proj_high": 321.24,
+    "proj_low": 251.76,
+    "support": 317.65,
     "resistance": 514.7,
     "trend_bias": "中性",
     "op_hint": "區間操作"
   },
-  "daily_vol_pct": 5.36,
+  "daily_vol_pct": 5.42,
   "slope_per_day": -0.046,
-  "model_accuracy": 53.7,
-  "model_samples": 134,
-  "total_return": -67.5,
+  "model_accuracy": 54.1,
+  "model_samples": 133,
+  "total_return": -66.6,
   "ipo_date": "2000-08-18",
-  "model_score": -5.0,
+  "model_score": -4.2,
   "model_threshold": 3.5,
-  "model_factors": "死叉↓  美光↑+11%  費半↓-5%  台股↓-12%"
+  "model_factors": "死叉↓  美光↑+11%  費半↓-5%  台股↓-10%"
 }
