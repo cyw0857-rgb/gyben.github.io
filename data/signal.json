@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-15 07:27",
+  "generated_at": "2026-12-15 09:21",
   "mode": "morning",
-  "signal_date": "2026-12-11",
+  "signal_date": "2026-12-15",
   "trade_date": "2026-12-16",
   "direction": 0,
-  "total_score": -17,
-  "tw_score": -4,
-  "intl_score": -12,
+  "total_score": -20,
+  "tw_score": -7,
+  "intl_score": -10,
   "news_score": -2,
   "psy_score": -1,
-  "inst_score": 1,
-  "foreign_fut_net": 3451,
+  "inst_score": -1,
+  "foreign_fut_net": 0,
   "foreign_cash_b": 0,
   "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 36814.390625,
-  "tw_chg_pct": -5.313076221570889,
-  "tw_ma5": 38438.178125,
-  "tw_ma10": 39910.904296875,
-  "tw_rsi": 50.00803108834298,
-  "tw_macd": -1206.5887841624935,
-  "tw_macds": -1170.103375891295,
+  "tw_last_close": 36288.94140625,
+  "tw_chg_pct": -1.4272929955634672,
+  "tw_ma5": 37918.71015625,
+  "tw_ma10": 39427.843359375,
+  "tw_rsi": 35.001725480223,
+  "tw_macd": -1358.7725018498386,
+  "tw_macds": -1207.8267170293536,
   "tw_prev_close_up": false,
-  "tw_ma5_p2": 39267.9921875,
-  "tw_ma10_p2": 40160.273046875,
-  "tw_ma20_p2": 39767.33046875,
-  "tw_ma20": 39424.2939453125,
+  "tw_ma5_p2": 38438.178125,
+  "tw_ma10_p2": 39910.904296875,
+  "tw_ma20_p2": 39424.2939453125,
+  "tw_ma20": 39186.737109375,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3682.300048828125,
-    "chg_pct": -1.6400860951618264,
+    "price_usd": 3697.800048828125,
+    "chg_pct": -1.2260571878732467,
     "signal": 1,
     "level": "ok",
-    "warning": "黃金下跌 -1.6%，風險情緒改善 → 明日偏多 ✅",
-    "oil_usd": 77.29000091552734,
-    "oil_chg": 0.11658545445992483
+    "warning": "黃金下跌 -1.2%，風險情緒改善 → 明日偏多 ✅",
+    "oil_usd": 77.01000213623047,
+    "oil_chg": -0.2461072791739856
   },
   "intl_data": {
     "S&P500": {
@@ -464,18 +464,18 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 57564.609375,
-      "chg_pct": -3.760705216963461,
-      "signal": -1,
-      "note": "-3.76%",
+      "price": 58289.87890625,
+      "chg_pct": 1.2599226141278754,
+      "signal": 1,
+      "note": "+1.26%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5064.31982421875,
-      "chg_pct": -5.359095584354531,
+      "price": 5014.080078125,
+      "chg_pct": -0.9920334385970629,
       "signal": -1,
-      "note": "-5.36%",
+      "note": "-0.99%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
@@ -496,34 +496,34 @@
     },
     "台股加權": {
       "category": "台股",
-      "price": 36814.390625,
-      "chg_pct": -5.313076221570892,
+      "price": 36288.94140625,
+      "chg_pct": -1.4272929955634708,
       "signal": -1,
-      "note": "-5.31%",
+      "note": "-1.43%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 105.92900085449219,
-      "chg_pct": 0.3971175336729912,
+      "price": 105.95500183105469,
+      "chg_pct": 0.42176067274612716,
       "signal": -1,
-      "note": "+0.40%(偏空)",
+      "note": "+0.42%(偏空)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3682.300048828125,
-      "chg_pct": -1.6400860951618264,
+      "price": 3697.800048828125,
+      "chg_pct": -1.2260571878732467,
       "signal": 1,
-      "note": "-1.64%()",
+      "note": "-1.23%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 77.29000091552734,
-      "chg_pct": 0.11658545445992483,
+      "price": 77.01000213623047,
+      "chg_pct": -0.2461072791739856,
       "signal": 0,
-      "note": "+0.12%",
+      "note": "-0.25%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 45560.359375,
-      "chg_pct": -4.256343684652336,
+      "price": 45600.328125,
+      "chg_pct": -4.172350618841405,
       "signal": -1,
-      "note": "-4.26%",
+      "note": "-4.17%",
       "desc": "風險偏好指標"
     }
   },
@@ -552,13 +552,19 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump says he will sign trade deal with India after months of negotiations - Reu",
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
     {
       "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+      "title": "Trump says US will extend trade truce with China - Reuters",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says he will sign trade deal with India after months of negotiations - Yah",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -573,12 +579,6 @@
       "title": "Trump says Thailand will eliminate tariffs on US exports under new deal - The Hi",
       "sentiment": "⚪中性",
       "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump says he's working on a 'fair' trade deal with Canada - CBC",
-      "sentiment": "✅偏多",
-      "sent_val": 1
     },
     {
       "label": "關稅/貿易",
@@ -630,7 +630,7 @@
     },
     {
       "label": "聯準會",
-      "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+      "title": "Fed Chair Kevin Warsh Just Defied President Donald Trump -- and It Likely Won't ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -642,15 +642,15 @@
     },
     {
       "label": "聯準會",
-      "title": "The Fed Raised Rates in December. History Says This Is What the Stock Market Doe",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Ec",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "The Fed Raised Rates in December. History Says This Is What the Stock Market Doe",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
