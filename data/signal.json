@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16 14:49",
+  "generated_at": "2026-12-16 17:39",
   "mode": "morning",
   "signal_date": "2026-12-16",
   "trade_date": "2026-12-17",
   "direction": 0,
-  "total_score": -19,
+  "total_score": -14,
   "tw_score": -9,
-  "intl_score": -5,
-  "news_score": -2,
+  "intl_score": -6,
+  "news_score": 1,
   "psy_score": -1,
-  "inst_score": -3,
-  "foreign_fut_net": -8472,
+  "inst_score": 0,
+  "foreign_fut_net": 0,
   "foreign_cash_b": 0,
   "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3699.60009765625,
-    "chg_pct": -1.029934966806777,
+    "price_usd": 3675.300048828125,
+    "chg_pct": -1.679999122214517,
     "signal": 1,
     "level": "ok",
-    "warning": "黃金下跌 -1.0%，風險情緒改善 → 明日偏多 ✅",
-    "oil_usd": 76.4800033569336,
-    "oil_chg": 0.5257643483857433
+    "warning": "黃金下跌 -1.7%，風險情緒改善 → 明日偏多 ✅",
+    "oil_usd": 76.22000122070312,
+    "oil_chg": 0.18401601771688167
   },
   "intl_data": {
     "S&P500": {
@@ -456,10 +456,10 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 24.610000610351562,
-      "chg_pct": 5.849464990759409,
+      "price": 24.219999313354492,
+      "chg_pct": -1.5847268887633685,
       "signal": 0,
-      "note": "VIX=24.6(中性)",
+      "note": "VIX=24.2(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -472,26 +472,26 @@
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5050.58984375,
-      "chg_pct": -1.571752382293663,
+      "price": 5039.68994140625,
+      "chg_pct": -1.7841747567272317,
       "signal": -1,
-      "note": "-1.57%",
+      "note": "-1.78%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 21974.349609375,
-      "chg_pct": -1.6031417401153543,
+      "price": 21956.810546875,
+      "chg_pct": -1.6816782464284912,
       "signal": -1,
-      "note": "-1.60%",
+      "note": "-1.68%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3629.394775390625,
-      "chg_pct": -0.08782136085405348,
+      "price": 3622.138916015625,
+      "chg_pct": -0.28756505447787456,
       "signal": 0,
-      "note": "-0.09%",
+      "note": "-0.29%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
@@ -504,26 +504,26 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.04000091552734,
-      "chg_pct": 0.11329564639023461,
+      "price": 106.23100280761719,
+      "chg_pct": 0.2936222092600625,
       "signal": 0,
-      "note": "+0.11%(中性)",
+      "note": "+0.29%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3699.60009765625,
-      "chg_pct": -1.029934966806777,
+      "price": 3675.300048828125,
+      "chg_pct": -1.679999122214517,
       "signal": 1,
-      "note": "-1.03%()",
+      "note": "-1.68%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 76.4800033569336,
-      "chg_pct": 0.5257643483857433,
-      "signal": 1,
-      "note": "+0.53%",
+      "price": 76.22000122070312,
+      "chg_pct": 0.18401601771688167,
+      "signal": 0,
+      "note": "+0.18%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 44302.6484375,
-      "chg_pct": -3.050535375104502,
+      "price": 43792.5703125,
+      "chg_pct": -0.998825062334395,
       "signal": -1,
-      "note": "-3.05%",
+      "note": "-1.00%",
       "desc": "風險偏好指標"
     }
   },
@@ -576,19 +576,13 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump says Thailand will eliminate tariffs on US exports under new deal - The Hi",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Trump says he's working on a 'fair' trade deal with Canada - CBC",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "關稅/貿易",
       "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
-      "title": "Trump’s trade war is hurting Canada, but Carney’s privatization agenda is turnin",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -600,13 +594,31 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
+      "title": "Trump’s trade war is hurting Canada, but Carney’s privatization agenda is turnin",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "關稅/貿易",
+      "title": "Trump’s trade war with Canada grows increasingly costly as Section 338 tariffs h",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor (TSM) Posted a Record November. Here’s the Catch. - Yahoo F",
+      "title": "Taiwan stocks reverse early losses, TSMC shares rise on report of Stabilization ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "台股/半導體",
+      "title": "TSMC affirms equal hiring policy amid gender bias lawsuit - Focus Taiwan",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Dem",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -617,14 +629,8 @@
       "sent_val": 0
     },
     {
-      "label": "台股/半導體",
-      "title": "TSMC affirms equal hiring policy amid gender bias lawsuit - Focus Taiwan",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "AI Stock Exodus Turns Taiwan’s Next Rate Move Into Tough Call - Bloomberg",
+      "label": "聯準會",
+      "title": "U.S. Futures Rebound as Investor Sentiment Remains Mixed - WSJ",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -636,19 +642,13 @@
     },
     {
       "label": "聯準會",
-      "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact - C",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh - WSJ",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "Treasury yields slide as equities fall again to start the week - CNBC",
+      "title": "Stock Market Outlook For 2027— What Investors Can Expect In The First 6 Months -",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
