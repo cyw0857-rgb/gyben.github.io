@@ -1,7 +1,7 @@
 {
   "symbol": "2408.TW",
   "name": "南亞科",
-  "updated": "2026-12-16 19:02",
+  "updated": "2026-12-17 00:20",
   "direction": -1,
   "signal_text": "🔴 明日看跌",
   "signal_color": "#ef4444",
@@ -12,7 +12,7 @@
   "tech_score": -5,
   "reasons": [
     "MA5<MA10 短線偏空",
-    "RSI=49 中性偏空",
+    "RSI=50 中性偏空",
     "MACD死叉零軸下",
     "跌破MA20壓力"
   ],
@@ -24,7 +24,7 @@
     },
     {
       "icon": "📉",
-      "text": "RSI=49 中性偏空",
+      "text": "RSI=50 中性偏空",
       "score": -1
     },
     {
@@ -38,41 +38,46 @@
       "score": -1
     }
   ],
-  "rsi": 48.6,
-  "macd": -21.34,
-  "macds": -20.88,
-  "k": 19.7,
-  "d": 24.6,
-  "ma5": 298.6,
-  "ma10": 319.75,
-  "ma20": 315.15,
-  "ma60": 404.21,
-  "last_close": 300.0,
-  "chg_pct": 7.72,
+  "rsi": 50.0,
+  "macd": -21.71,
+  "macds": -20.77,
+  "k": 14.2,
+  "d": 27.1,
+  "ma5": 301.5,
+  "ma10": 325.5,
+  "ma20": 316.4,
+  "ma60": 407.34,
+  "last_close": 278.5,
+  "chg_pct": -2.79,
   "ma_bull": false,
   "ma_bear": false,
   "retail": {
-    "mood": "偏熱（增溫）",
-    "vol_ratio": 1.55,
+    "mood": "冷清（量縮）",
+    "vol_ratio": 0.68,
     "score": 0,
-    "signals": []
+    "signals": [
+      {
+        "icon": "💤",
+        "text": "量縮 0.7倍，觀望氣氛濃"
+      }
+    ]
   },
   "forecast": [
     {
       "month": "2027-01",
-      "price": 285.41,
-      "price_high": 356.98,
-      "price_low": 213.83,
+      "price": 264.87,
+      "price_high": 329.97,
+      "price_low": 199.78,
       "chg_pct": -4.9,
       "trend": "down",
-      "model_note": "📉 死叉↓  美光↑+7%  費半↓-6%  台股↓-10%",
+      "model_note": "📉 死叉↓  美光↑+14%  費半↓-3%  台股↓-12%",
       "score": -5.0
     },
     {
       "month": "2027-02",
-      "price": 271.52,
-      "price_high": 367.83,
-      "price_low": 175.22,
+      "price": 251.91,
+      "price_high": 339.47,
+      "price_low": 164.36,
       "chg_pct": -9.5,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
@@ -80,64 +85,64 @@
     },
     {
       "month": "2027-03",
-      "price": 258.32,
-      "price_high": 361.64,
-      "price_low": 154.99,
-      "chg_pct": -13.9,
+      "price": 239.59,
+      "price_high": 335.42,
+      "price_low": 143.75,
+      "chg_pct": -14.0,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
       "score": -5.0
     },
     {
       "month": "2027-04",
-      "price": 245.75,
-      "price_high": 344.05,
-      "price_low": 147.45,
-      "chg_pct": -18.1,
+      "price": 227.87,
+      "price_high": 319.01,
+      "price_low": 136.72,
+      "chg_pct": -18.2,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
       "score": -5.0
     },
     {
       "month": "2027-05",
-      "price": 233.8,
-      "price_high": 327.32,
-      "price_low": 140.28,
-      "chg_pct": -22.1,
+      "price": 216.72,
+      "price_high": 303.4,
+      "price_low": 130.03,
+      "chg_pct": -22.2,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
       "score": -5.0
     },
     {
       "month": "2027-06",
-      "price": 222.43,
-      "price_high": 311.4,
-      "price_low": 133.46,
-      "chg_pct": -25.9,
+      "price": 206.11,
+      "price_high": 288.56,
+      "price_low": 123.67,
+      "chg_pct": -26.0,
       "trend": "down",
       "model_note": "📉 MA5<MA10 空頭（外部因素待觀察）",
       "score": -5.0
     }
   ],
   "trend_label": "月線 MA5<MA10 偏空 📉",
-  "support": 308.3,
+  "support": 310.65,
   "resistance": 514.7,
   "weekly": {
-    "proj_center": 300.0,
-    "proj_high": 336.71,
-    "proj_low": 263.29,
-    "support": 308.3,
+    "proj_center": 278.5,
+    "proj_high": 311.9,
+    "proj_low": 245.1,
+    "support": 310.65,
     "resistance": 514.7,
     "trend_bias": "中性",
     "op_hint": "區間操作"
   },
-  "daily_vol_pct": 5.47,
+  "daily_vol_pct": 5.36,
   "slope_per_day": -0.046,
   "model_accuracy": 53.7,
   "model_samples": 134,
-  "total_return": -65.0,
+  "total_return": -67.5,
   "ipo_date": "2000-08-18",
   "model_score": -5.0,
   "model_threshold": 3.5,
-  "model_factors": "死叉↓  美光↑+7%  費半↓-6%  台股↓-10%"
+  "model_factors": "死叉↓  美光↑+14%  費半↓-3%  台股↓-12%"
 }
