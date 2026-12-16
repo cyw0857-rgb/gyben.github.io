@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-16 09:33",
+  "generated_at": "2026-12-16 14:49",
   "mode": "morning",
   "signal_date": "2026-12-16",
   "trade_date": "2026-12-17",
   "direction": 0,
-  "total_score": -24,
+  "total_score": -19,
   "tw_score": -9,
-  "intl_score": -10,
+  "intl_score": -5,
   "news_score": -2,
   "psy_score": -1,
-  "inst_score": -2,
-  "foreign_fut_net": -1467,
+  "inst_score": -3,
+  "foreign_fut_net": -8472,
   "foreign_cash_b": 0,
   "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 35288.6484375,
-  "tw_chg_pct": -4.69783775275835,
-  "tw_ma5": 37328.92421875,
-  "tw_ma10": 38876.62734375,
-  "tw_rsi": 38.16499310386946,
-  "tw_macd": -1496.7891024797646,
-  "tw_macds": -1256.1789254669436,
+  "tw_last_close": 36866.51953125,
+  "tw_chg_pct": -0.4365658242478365,
+  "tw_ma5": 37644.4984375,
+  "tw_ma10": 39034.414453125,
+  "tw_rsi": 43.79162854119758,
+  "tw_macd": -1370.9190437190773,
+  "tw_macds": -1231.0049137148062,
   "tw_prev_close_up": false,
   "tw_ma5_p2": 38066.55625,
   "tw_ma10_p2": 39501.76640625,
   "tw_ma20_p2": 39223.6986328125,
-  "tw_ma20": 38983.5255859375,
+  "tw_ma20": 39062.419140625,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,133 +413,133 @@
     }
   ],
   "gold": {
-    "price_usd": 3711.60009765625,
-    "chg_pct": 0.5962705826567788,
-    "signal": 0,
-    "level": "neutral",
-    "warning": "黃金小幅變動 +0.6%，影響中性",
-    "oil_usd": 76.08000183105469,
-    "oil_chg": -1.857578527308303
+    "price_usd": 3699.60009765625,
+    "chg_pct": -1.029934966806777,
+    "signal": 1,
+    "level": "ok",
+    "warning": "黃金下跌 -1.0%，風險情緒改善 → 明日偏多 ✅",
+    "oil_usd": 76.4800033569336,
+    "oil_chg": 0.5257643483857433
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 6893.4599609375,
-      "chg_pct": -1.3045897701549591,
-      "signal": -1,
-      "note": "-1.30%",
+      "price": NaN,
+      "chg_pct": NaN,
+      "signal": 0,
+      "note": "+nan%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 47713.51171875,
-      "chg_pct": -1.6207141093848725,
-      "signal": -1,
-      "note": "-1.62%",
+      "price": NaN,
+      "chg_pct": NaN,
+      "signal": 0,
+      "note": "+nan%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 23106.427734375,
-      "chg_pct": -0.8680099345739261,
-      "signal": -1,
-      "note": "-0.87%",
+      "price": NaN,
+      "chg_pct": NaN,
+      "signal": 0,
+      "note": "+nan%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 8840.1865234375,
-      "chg_pct": -0.5164656888528032,
+      "price": 8886.080078125,
+      "chg_pct": -3.0733495613700574,
       "signal": -1,
-      "note": "-0.52%",
+      "note": "-3.07%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 25.399999618530273,
-      "chg_pct": 3.2100730946199905,
-      "signal": -1,
-      "note": "VIX=25.4(高恐慌⚠️)",
+      "price": 24.610000610351562,
+      "chg_pct": 5.849464990759409,
+      "signal": 0,
+      "note": "VIX=24.6(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 57195.41015625,
-      "chg_pct": -2.5358864955720204,
+      "price": 58033.109375,
+      "chg_pct": -1.1084011166617886,
       "signal": -1,
-      "note": "-2.54%",
+      "note": "-1.11%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 4916.0,
-      "chg_pct": -4.194701953985144,
+      "price": 5050.58984375,
+      "chg_pct": -1.571752382293663,
       "signal": -1,
-      "note": "-4.19%",
+      "note": "-1.57%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22332.369140625,
-      "chg_pct": 0.4722051900656864,
-      "signal": 1,
-      "note": "+0.47%",
+      "price": 21974.349609375,
+      "chg_pct": -1.6031417401153543,
+      "signal": -1,
+      "note": "-1.60%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3632.5849609375,
-      "chg_pct": 0.096086152608329,
+      "price": 3629.394775390625,
+      "chg_pct": -0.08782136085405348,
       "signal": 0,
-      "note": "+0.10%",
+      "note": "-0.09%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 35288.6484375,
-      "chg_pct": -4.6978377527583515,
+      "price": 36866.51953125,
+      "chg_pct": -0.43656582424783835,
       "signal": -1,
-      "note": "-4.70%",
+      "note": "-0.44%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 105.81300354003906,
-      "chg_pct": -0.10101456831182211,
+      "price": 106.04000091552734,
+      "chg_pct": 0.11329564639023461,
       "signal": 0,
-      "note": "-0.10%(中性)",
+      "note": "+0.11%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3711.60009765625,
-      "chg_pct": 0.5962705826567788,
-      "signal": 0,
-      "note": "+0.60%()",
+      "price": 3699.60009765625,
+      "chg_pct": -1.029934966806777,
+      "signal": 1,
+      "note": "-1.03%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 76.08000183105469,
-      "chg_pct": -1.857578527308303,
-      "signal": -1,
-      "note": "-1.86%",
+      "price": 76.4800033569336,
+      "chg_pct": 0.5257643483857433,
+      "signal": 1,
+      "note": "+0.53%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 4.8389997482299805,
-      "chg_pct": -0.41161673010429184,
+      "price": 4.859000205993652,
+      "chg_pct": -0.4914948088418091,
       "signal": 0,
-      "note": "4.84%(-0.41%)",
+      "note": "4.86%(-0.49%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 44588.73046875,
-      "chg_pct": -2.424489286514155,
+      "price": 44302.6484375,
+      "chg_pct": -3.050535375104502,
       "signal": -1,
-      "note": "-2.42%",
+      "note": "-3.05%",
       "desc": "風險偏好指標"
     }
   },
@@ -612,19 +612,19 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Billionaire Philippe Laffont Made Taiwan Semiconductor His #1 Holding and I’m Fo",
+      "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says - Reuters",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Texas lands $22.6B plant from world's largest chipmaker as state offers more inc",
+      "title": "TSMC affirms equal hiring policy amid gender bias lawsuit - Focus Taiwan",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Gov. Abbott approves $22.6 billion TSMC semiconductor campus for Brazos County -",
+      "title": "AI Stock Exodus Turns Taiwan’s Next Rate Move Into Tough Call - Bloomberg",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -642,15 +642,15 @@
     },
     {
       "label": "聯準會",
-      "title": "10-year Treasury yield slides as traders once again seek safety from equity sell",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
       "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh - WSJ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "Treasury yields slide as equities fall again to start the week - CNBC",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
