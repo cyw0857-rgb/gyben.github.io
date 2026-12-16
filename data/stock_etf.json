@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 00:21",
+  "updated": "2026-12-17 05:59",
   "start_date": "2026-07-07",
   "etfs": [
     {
@@ -224,7 +224,7 @@
       ],
       "style": "主打宣告股利精準卡位，殖利率最高",
       "drawdown_pct": -21.1,
-      "high_1y": 32.9,
+      "high_1y": 31.32,
       "direction": -1,
       "signal_text": "🔴 明日看跌",
       "signal_color": "#ef4444",
@@ -254,22 +254,18 @@
         }
       ],
       "rsi": 31.2,
-      "macd": -1.08,
-      "macds": -0.95,
+      "macd": -1.03,
+      "macds": -0.9,
       "k": 6.7,
       "d": 15.2,
-      "ma5": 26.68,
-      "ma10": 27.33,
-      "ma20": 27.99,
-      "ma60": 30.58,
-      "last_close": 25.96,
+      "ma5": 25.39,
+      "ma10": 26.01,
+      "ma20": 26.64,
+      "ma60": 29.11,
+      "last_close": 24.71,
       "chg_pct": -2.04,
       "dividend": {
         "recent": [
-          {
-            "ex_date": "2025-06-17",
-            "amount": 0.72
-          },
           {
             "ex_date": "2025-09-16",
             "amount": 0.54
@@ -289,21 +285,31 @@
           {
             "ex_date": "2026-09-16",
             "amount": 1.1
+          },
+          {
+            "ex_date": "2026-12-16",
+            "amount": 1.25
           }
         ],
         "latest": {
-          "ex_date": "2026-09-16",
-          "amount": 1.1
+          "ex_date": "2026-12-16",
+          "amount": 1.25
         },
-        "yield_ttm": 11.09,
+        "yield_ttm": 16.71,
         "yield_label": "近12個月",
-        "cum_per_share": 1.1,
+        "cum_per_share": 2.35,
         "cum_amount": 0.0,
-        "cum_count": 1,
+        "cum_count": 2,
         "cum_list": [
           {
             "ex_date": "2026-09-16",
             "amount": 1.1,
+            "shares": 0,
+            "cash": 0.0
+          },
+          {
+            "ex_date": "2026-12-16",
+            "amount": 1.25,
             "shares": 0,
             "cash": 0.0
           }
@@ -387,8 +393,8 @@
     }
   ],
   "portfolio": {
-    "cum_per_share_sum": 6.43,
+    "cum_per_share_sum": 7.68,
     "cum_cash_total": 0.0,
-    "cum_count_total": 5
+    "cum_count_total": 6
   }
 }
