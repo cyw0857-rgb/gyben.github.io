@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-17 20:50",
+  "generated_at": "2026-12-18 02:43",
   "mode": "morning",
-  "signal_date": "2026-12-17",
-  "trade_date": "2026-12-18",
+  "signal_date": "2026-12-16",
+  "trade_date": "2026-12-21",
   "direction": 0,
-  "total_score": 5,
-  "tw_score": -7,
-  "intl_score": 11,
-  "news_score": 2,
-  "psy_score": 0,
-  "inst_score": 0,
-  "foreign_fut_net": -2409,
+  "total_score": 3,
+  "tw_score": -9,
+  "intl_score": 10,
+  "news_score": 1,
+  "psy_score": 2,
+  "inst_score": 1,
+  "foreign_fut_net": 0,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-7) vs 國際(+11) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-9) vs 國際(+10) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38267.23046875,
-  "tw_chg_pct": 3.799411919838769,
-  "tw_ma5": 37015.67421875,
-  "tw_ma10": 38141.833203125,
-  "tw_rsi": 45.8431110091872,
-  "tw_macd": -1350.273242742871,
-  "tw_macds": -1298.9997195719795,
-  "tw_prev_close_up": true,
-  "tw_ma5_p2": 37138.25234375,
-  "tw_ma10_p2": 38519.419140625,
-  "tw_ma20_p2": 38857.7765625,
-  "tw_ma20": 38849.7935546875,
+  "tw_last_close": 36866.51953125,
+  "tw_chg_pct": 2.1174995755847137,
+  "tw_ma5": 37138.25234375,
+  "tw_ma10": 38519.419140625,
+  "tw_rsi": 39.865778741059884,
+  "tw_macd": -1458.1009279259451,
+  "tw_macds": -1286.1813387792565,
+  "tw_prev_close_up": false,
+  "tw_ma5_p2": 37491.60625,
+  "tw_ma10_p2": 38957.968359375,
+  "tw_ma20_p2": 39024.19609375,
+  "tw_ma20": 38857.7765625,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,133 +413,133 @@
     }
   ],
   "gold": {
-    "price_usd": 3706.10009765625,
-    "chg_pct": 1.8495121448016627,
-    "signal": -1,
-    "level": "warn",
-    "warning": "黃金上漲 +1.8%，避險需求增加 → 明日偏空 ⚠️",
-    "oil_usd": 79.79000091552734,
-    "oil_chg": 1.8509122356639638
+    "price_usd": 3727.60009765625,
+    "chg_pct": 2.440366264607561,
+    "signal": -2,
+    "level": "danger",
+    "warning": "黃金大漲 +2.4%，市場恐慌情緒強烈 → 明日偏空 ⚠️⚠️",
+    "oil_usd": 80.61000061035156,
+    "oil_chg": 2.8976313231750903
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 6974.080078125,
-      "chg_pct": 1.1695159998657014,
+      "price": 7175.5498046875,
+      "chg_pct": 2.8888358651692694,
       "signal": 1,
-      "note": "+1.17%",
+      "note": "+2.89%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 47916.421875,
-      "chg_pct": 0.4252677049764549,
+      "price": 48842.8203125,
+      "chg_pct": 1.9333631378334215,
       "signal": 1,
-      "note": "+0.43%",
+      "note": "+1.93%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 23448.5,
-      "chg_pct": 1.4804118036680132,
+      "price": 24358.291015625,
+      "chg_pct": 3.8799540082521267,
       "signal": 1,
-      "note": "+1.48%",
+      "note": "+3.88%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9369.9296875,
-      "chg_pct": 5.992396453740491,
+      "price": 10079.4208984375,
+      "chg_pct": 7.572001440779222,
       "signal": 1,
-      "note": "+5.99%",
+      "note": "+7.57%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 21.979999542236328,
-      "chg_pct": -7.53050433763328,
+      "price": 20.5,
+      "chg_pct": -13.756838009212727,
       "signal": 0,
-      "note": "VIX=22.0(中性)",
+      "note": "VIX=20.5(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 59765.9609375,
-      "chg_pct": 2.985970562601791,
-      "signal": 1,
-      "note": "+2.99%",
+      "price": 58033.109375,
+      "chg_pct": -0.2836883812069502,
+      "signal": 0,
+      "note": "-0.28%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5153.66015625,
-      "chg_pct": 2.2614529101754286,
+      "price": 5039.68994140625,
+      "chg_pct": 0.5918096883971853,
       "signal": 1,
-      "note": "+2.26%",
+      "note": "+0.59%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 21872.669921875,
-      "chg_pct": -0.3832096871281485,
+      "price": 21956.810546875,
+      "chg_pct": -0.7662753065313077,
       "signal": -1,
-      "note": "-0.38%",
+      "note": "-0.77%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3616.04248046875,
-      "chg_pct": -0.16831037373854,
+      "price": NaN,
+      "chg_pct": NaN,
       "signal": 0,
-      "note": "-0.17%",
+      "note": "+nan%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38267.23046875,
-      "chg_pct": 3.799411919838768,
+      "price": 36866.51953125,
+      "chg_pct": 2.1174995755847115,
       "signal": 1,
-      "note": "+3.80%",
+      "note": "+2.12%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.26300048828125,
-      "chg_pct": -0.3348360993286748,
+      "price": 106.15899658203125,
+      "chg_pct": -0.43238243544836147,
       "signal": 1,
-      "note": "-0.33%(偏多)",
+      "note": "-0.43%(偏多)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3706.10009765625,
-      "chg_pct": 1.8495121448016627,
+      "price": 3727.60009765625,
+      "chg_pct": 2.440366264607561,
       "signal": -1,
-      "note": "+1.85%(避險↑)",
+      "note": "+2.44%(避險↑)",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 79.79000091552734,
-      "chg_pct": 1.8509122356639638,
+      "price": 80.61000061035156,
+      "chg_pct": 2.8976313231750903,
       "signal": 1,
-      "note": "+1.85%",
+      "note": "+2.90%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 4.894999980926514,
-      "chg_pct": 1.157258798403921,
+      "price": 4.979000091552734,
+      "chg_pct": 1.716039038887215,
       "signal": 0,
-      "note": "4.89%(+1.16%)",
+      "note": "4.98%(+1.72%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 45628.08984375,
-      "chg_pct": 3.7272226270585755,
+      "price": 46030.7109375,
+      "chg_pct": 4.64250897739166,
       "signal": 1,
-      "note": "+3.73%",
+      "note": "+4.64%",
       "desc": "風險偏好指標"
     }
   },
@@ -564,7 +564,7 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -588,13 +588,13 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "World reacts to Trump’s new tariffs as US stocks tumble - Al Jazeera",
+      "title": "White House announces new tariffs on China, EU, and more - Marketplace.org",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "關稅/貿易",
-      "title": "White House announces new tariffs on China, EU, and more - Marketplace.org",
+      "title": "World reacts to Trump’s new tariffs as US stocks tumble - Al Jazeera",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -606,13 +606,19 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years - Yahoo Finan",
+      "title": "TSMC confirms new $22.6 billion factory in Texas - Reuters",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "TSMC confirms new $22.6 billion factory in Texas - Reuters",
+      "title": "Taiwan Semiconductor, Morgan Stanley, Viking And More On CNBC’s ‘Final Trades’ -",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years - Yahoo Finan",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -623,14 +629,8 @@
       "sent_val": 0
     },
     {
-      "label": "台股/半導體",
-      "title": "Taiwanese Stocks Rise on Stabilization Fund Hopes, Tech Rally - Bloomberg.com",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
       "label": "聯準會",
-      "title": "Treasury yields rise as stocks recover and oil climbs - CNBC",
+      "title": "Dow surges 1,000 points, S&P 500 gains 3% as tech rally accelerates: Live update",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -642,13 +642,13 @@
     },
     {
       "label": "聯準會",
-      "title": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks - Bloomberg.com",
+      "title": "Wall Street’s Biggest Warning About the Economy Isn’t Coming From Stocks - Barro",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Stocks could stay under pressure until the Fed sends a critical signal - Yahoo F",
+      "title": "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and Hist",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
