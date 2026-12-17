@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-17 12:42",
+  "generated_at": "2026-12-17 19:16",
   "mode": "morning",
   "signal_date": "2026-12-17",
   "trade_date": "2026-12-18",
   "direction": 0,
-  "total_score": 1,
+  "total_score": 5,
   "tw_score": -7,
-  "intl_score": 10,
-  "news_score": 0,
-  "psy_score": -2,
-  "inst_score": -1,
-  "foreign_fut_net": -8472,
+  "intl_score": 11,
+  "news_score": 2,
+  "psy_score": 0,
+  "inst_score": 0,
+  "foreign_fut_net": -2409,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-7) vs 國際(+10) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-7) vs 國際(+11) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38276.55078125,
-  "tw_chg_pct": 3.8246931577166743,
-  "tw_ma5": 37017.53828125,
-  "tw_ma10": 38142.765234375,
-  "tw_rsi": 45.88339868759375,
-  "tw_macd": -1349.5297420306233,
-  "tw_macds": -1298.85101942953,
+  "tw_last_close": 38267.23046875,
+  "tw_chg_pct": 3.799411919838769,
+  "tw_ma5": 37015.67421875,
+  "tw_ma10": 38141.833203125,
+  "tw_rsi": 45.8431110091872,
+  "tw_macd": -1350.273242742871,
+  "tw_macds": -1298.9997195719795,
   "tw_prev_close_up": true,
   "tw_ma5_p2": 37138.25234375,
   "tw_ma10_p2": 38519.419140625,
   "tw_ma20_p2": 38857.7765625,
-  "tw_ma20": 38850.2595703125,
+  "tw_ma20": 38849.7935546875,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3700.699951171875,
-    "chg_pct": -1.0005121721546328,
-    "signal": 1,
-    "level": "ok",
-    "warning": "黃金下跌 -1.0%，風險情緒改善 → 明日偏多 ✅",
-    "oil_usd": 79.95999908447266,
-    "oil_chg": 5.099891114663739
+    "price_usd": 3697.699951171875,
+    "chg_pct": 1.6186627886497558,
+    "signal": -1,
+    "level": "warn",
+    "warning": "黃金上漲 +1.6%，避險需求增加 → 明日偏空 ⚠️",
+    "oil_usd": 79.41999816894531,
+    "oil_chg": 1.3786084778412533
   },
   "intl_data": {
     "S&P500": {
@@ -440,8 +440,8 @@
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 23448.498046875,
-      "chg_pct": 1.4804033509341792,
+      "price": 23448.5,
+      "chg_pct": 1.4804118036680132,
       "signal": 1,
       "note": "+1.48%",
       "desc": "科技股連動"
@@ -456,74 +456,74 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 23.770000457763672,
-      "chg_pct": -6.417319626955642,
+      "price": 21.950000762939453,
+      "chg_pct": -7.656708707507731,
       "signal": 0,
-      "note": "VIX=23.8(中性)",
+      "note": "VIX=22.0(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 59584.05078125,
-      "chg_pct": 2.6725113007956933,
+      "price": 59765.9609375,
+      "chg_pct": 2.985970562601791,
       "signal": 1,
-      "note": "+2.67%",
+      "note": "+2.99%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5121.10009765625,
-      "chg_pct": 1.6153802554623768,
+      "price": 5153.66015625,
+      "chg_pct": 2.2614529101754286,
       "signal": 1,
-      "note": "+1.62%",
+      "note": "+2.26%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 21916.8203125,
-      "chg_pct": -0.18213134503131015,
-      "signal": 0,
-      "note": "-0.18%",
+      "price": 21872.669921875,
+      "chg_pct": -0.3832096871281485,
+      "signal": -1,
+      "note": "-0.38%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3617.750732421875,
-      "chg_pct": -0.12114895909561163,
+      "price": 3616.04248046875,
+      "chg_pct": -0.16831037373854,
       "signal": 0,
-      "note": "-0.12%",
+      "note": "-0.17%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38276.55078125,
-      "chg_pct": 3.8246931577166743,
+      "price": 38267.23046875,
+      "chg_pct": 3.799411919838768,
       "signal": 1,
-      "note": "+3.82%",
+      "note": "+3.80%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.50700378417969,
-      "chg_pct": 0.7444216367663492,
-      "signal": -1,
-      "note": "+0.74%(偏空)",
+      "price": 106.28199768066406,
+      "chg_pct": -0.3170184367011793,
+      "signal": 1,
+      "note": "-0.32%(偏多)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3700.699951171875,
-      "chg_pct": -1.0005121721546328,
-      "signal": 1,
-      "note": "-1.00%()",
+      "price": 3697.699951171875,
+      "chg_pct": 1.6186627886497558,
+      "signal": -1,
+      "note": "+1.62%(避險↑)",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 79.95999908447266,
-      "chg_pct": 5.099891114663739,
+      "price": 79.41999816894531,
+      "chg_pct": 1.3786084778412533,
       "signal": 1,
-      "note": "+5.10%",
+      "note": "+1.38%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,20 +536,14 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 45118.51953125,
-      "chg_pct": 1.9987274820171839,
+      "price": 45650.23828125,
+      "chg_pct": 3.777573100095497,
       "signal": 1,
-      "note": "+2.00%",
+      "note": "+3.78%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
-    {
-      "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
     {
       "label": "川普動態",
       "title": "Trump says he will sign trade deal with India after months of negotiations - Yah",
@@ -567,6 +561,12 @@
       "title": "Trump says US will extend trade truce with China - Reuters",
       "sentiment": "⚪中性",
       "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "川普動態",
@@ -594,13 +594,13 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
+      "title": "White House announces new tariffs on China, EU, and more - Marketplace.org",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "關稅/貿易",
-      "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
+      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -612,31 +612,31 @@
     },
     {
       "label": "台股/半導體",
+      "title": "TSMC confirms new $22.6 billion factory in Texas - Reuters",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
       "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years - The Motley ",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Manufacturing Company Limited Shareholders’ Meeting Resolut",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "TSMC confirms new $22.6 billion factory in Texas - Reuters",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech re",
+      "title": "Taiwanese Stocks Rise on Stabilization Fund Hopes, Tech Rally - Bloomberg.com",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
     {
       "label": "聯準會",
-      "title": "COMMENTARY: Trading Day: Stocks bounce back, dollar surges - Reuters",
+      "title": "Treasury yields rise as stocks recover and oil climbs - CNBC",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "聯準會",
+      "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -648,9 +648,9 @@
     },
     {
       "label": "聯準會",
-      "title": "Fed's Bowman Warns AI Investment Risks Could Trigger Stock Market Correction, Sa",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Stocks could stay under pressure until the Fed sends a critical signal - Yahoo F",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
