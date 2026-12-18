@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-18 11:58",
+  "generated_at": "2026-12-18 18:26",
   "mode": "morning",
   "signal_date": "2026-12-18",
   "trade_date": "2026-12-21",
   "direction": 0,
-  "total_score": 11,
+  "total_score": 4,
   "tw_score": -4,
-  "intl_score": 12,
-  "news_score": 2,
-  "psy_score": 2,
-  "inst_score": 0,
-  "foreign_fut_net": -2409,
+  "intl_score": 9,
+  "news_score": 0,
+  "psy_score": 0,
+  "inst_score": -2,
+  "foreign_fut_net": -2883,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-4) vs 國際(+12) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-4) vs 國際(+9) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38359.828125,
-  "tw_chg_pct": 0.2419763727756985,
-  "tw_ma5": 37324.76171875,
-  "tw_ma10": 37881.469921875,
-  "tw_rsi": 37.224305626130885,
-  "tw_macd": -1243.0184257305664,
-  "tw_macds": -1287.803460803697,
+  "tw_last_close": 38437.37890625,
+  "tw_chg_pct": 0.4446322229641142,
+  "tw_ma5": 37340.271875,
+  "tw_ma10": 37889.225,
+  "tw_rsi": 37.671832997824644,
+  "tw_macd": -1236.8320386223131,
+  "tw_macds": -1286.5661833820463,
   "tw_prev_close_up": true,
   "tw_ma5_p2": 37015.67421875,
   "tw_ma10_p2": 38141.833203125,
   "tw_ma20_p2": 38849.7935546875,
-  "tw_ma20": 38966.1205078125,
+  "tw_ma20": 38969.998046875,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3696.89990234375,
-    "chg_pct": 1.596676177201219,
-    "signal": -1,
-    "level": "warn",
-    "warning": "黃金上漲 +1.6%，避險需求增加 → 明日偏空 ⚠️",
-    "oil_usd": 80.68000030517578,
-    "oil_chg": 2.9869850353227156
+    "price_usd": 3661.89990234375,
+    "chg_pct": -1.9466661332260178,
+    "signal": 1,
+    "level": "ok",
+    "warning": "黃金下跌 -1.9%，風險情緒改善 → 明日偏多 ✅",
+    "oil_usd": 80.29000091552734,
+    "oil_chg": -1.4967503235542738
   },
   "intl_data": {
     "S&P500": {
@@ -440,116 +440,110 @@
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 24420.17578125,
-      "chg_pct": 4.143871809497409,
+      "price": 24420.1796875,
+      "chg_pct": 4.143888468345523,
       "signal": 1,
       "note": "+4.14%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 10180.0341796875,
-      "chg_pct": 8.645790515036882,
+      "price": 10180.0302734375,
+      "chg_pct": 8.645748825823299,
       "signal": 1,
       "note": "+8.65%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 20.3799991607666,
-      "chg_pct": -14.261679561263282,
+      "price": 20.8799991607666,
+      "chg_pct": 2.4533857732562945,
       "signal": 0,
-      "note": "VIX=20.4(中性)",
+      "note": "VIX=20.9(中性)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 60501.28125,
-      "chg_pct": 1.230332953684051,
+      "price": 60482.3515625,
+      "chg_pct": 1.1986599291010522,
       "signal": 1,
-      "note": "+1.23%",
+      "note": "+1.20%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5160.22021484375,
-      "chg_pct": 0.12728931273814045,
+      "price": 5150.47998046875,
+      "chg_pct": -0.06170713017220013,
       "signal": 0,
-      "note": "+0.13%",
+      "note": "-0.06%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22061.919921875,
-      "chg_pct": 0.8652350201231257,
+      "price": 22006.640625,
+      "chg_pct": 0.612502742479623,
       "signal": 1,
-      "note": "+0.87%",
+      "note": "+0.61%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3626.220458984375,
-      "chg_pct": 0.28148087933894833,
+      "price": 3619.739990234375,
+      "chg_pct": 0.1022664574931532,
       "signal": 0,
-      "note": "+0.28%",
+      "note": "+0.10%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38359.828125,
-      "chg_pct": 0.24197637277570327,
-      "signal": 0,
-      "note": "+0.24%",
+      "price": 38437.37890625,
+      "chg_pct": 0.4446322229641039,
+      "signal": 1,
+      "note": "+0.44%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 105.96900177001953,
-      "chg_pct": -0.6105805287867238,
-      "signal": 1,
-      "note": "-0.61%(偏多)",
+      "price": 106.12200164794922,
+      "chg_pct": 0.06789117785905886,
+      "signal": 0,
+      "note": "+0.07%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3696.89990234375,
-      "chg_pct": 1.596676177201219,
-      "signal": -1,
-      "note": "+1.60%(避險↑)",
+      "price": 3661.89990234375,
+      "chg_pct": -1.9466661332260178,
+      "signal": 1,
+      "note": "-1.95%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 80.68000030517578,
-      "chg_pct": 2.9869850353227156,
-      "signal": 1,
-      "note": "+2.99%",
+      "price": 80.29000091552734,
+      "chg_pct": -1.4967503235542738,
+      "signal": -1,
+      "note": "-1.50%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 4.970999717712402,
-      "chg_pct": 1.5525993275183554,
+      "price": 4.9710001945495605,
+      "chg_pct": 1.5526090688290817,
       "signal": 0,
       "note": "4.97%(+1.55%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 44714.6015625,
-      "chg_pct": 1.6505719795976685,
-      "signal": 1,
-      "note": "+1.65%",
+      "price": 44253.76953125,
+      "chg_pct": -1.1586693118662572,
+      "signal": -1,
+      "note": "-1.16%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
-    {
-      "label": "川普動態",
-      "title": "Trump says he will sign trade deal with India after months of negotiations - Yah",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
     {
       "label": "川普動態",
       "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
@@ -581,6 +575,12 @@
       "sent_val": 1
     },
     {
+      "label": "川普動態",
+      "title": "Trump says US will extend trade truce with China - Al Jazeera",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
       "label": "關稅/貿易",
       "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long",
       "sentiment": "⚠️偏空",
@@ -606,13 +606,13 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - The M",
+      "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - Yahoo",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - Yahoo",
+      "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - The M",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -624,21 +624,21 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor, Morgan Stanley, Viking And More On CNBC’s ‘Final Trades’ -",
+      "title": "TSMC confirms new $22.6 billion factory in Texas - Reuters",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Fed issues dark message on rising US interest rates: It’s just beginning. Don’t ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "The Tug of War Between A.I. and Interest Rates - The New York Times",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History I",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "聯準會",
@@ -648,9 +648,9 @@
     },
     {
       "label": "聯準會",
-      "title": "Treasury yields rise for a second day as stocks recover and oil climbs - CNBC",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History I",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
