@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-18 06:30",
+  "generated_at": "2026-12-18 09:05",
   "mode": "morning",
   "signal_date": "2026-12-16",
   "trade_date": "2026-12-21",
   "direction": 0,
-  "total_score": 0,
+  "total_score": 4,
   "tw_score": -9,
-  "intl_score": 10,
-  "news_score": -2,
+  "intl_score": 11,
+  "news_score": 2,
   "psy_score": 2,
-  "inst_score": 1,
-  "foreign_fut_net": 0,
+  "inst_score": 0,
+  "foreign_fut_net": -2409,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-9) vs 國際(+10) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-9) vs 國際(+11) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
   "tw_last_close": 36866.51953125,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3714.199951171875,
-    "chg_pct": 2.072108973617073,
+    "price_usd": 3715.199951171875,
+    "chg_pct": 2.099590560584789,
     "signal": -2,
     "level": "danger",
     "warning": "黃金大漲 +2.1%，市場恐慌情緒強烈 → 明日偏空 ⚠️⚠️",
-    "oil_usd": 80.63999938964844,
-    "oil_chg": 2.9359243799777563
+    "oil_usd": 80.5999984741211,
+    "oil_chg": 2.8848637246327975
   },
   "intl_data": {
     "S&P500": {
@@ -464,18 +464,18 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 58033.109375,
-      "chg_pct": -0.2836883812069502,
-      "signal": 0,
-      "note": "-0.28%",
+      "price": 60796.5703125,
+      "chg_pct": 4.761869503911964,
+      "signal": 1,
+      "note": "+4.76%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5039.68994140625,
-      "chg_pct": 0.5918096883971853,
+      "price": 5189.39990234375,
+      "chg_pct": 2.9706184840356604,
       "signal": 1,
-      "note": "+0.59%",
+      "note": "+2.97%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
@@ -504,26 +504,26 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.09400177001953,
-      "chg_pct": -0.4933417398353634,
+      "price": 106.00599670410156,
+      "chg_pct": -0.5758825986338219,
       "signal": 1,
-      "note": "-0.49%(偏多)",
+      "note": "-0.58%(偏多)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3714.199951171875,
-      "chg_pct": 2.072108973617073,
+      "price": 3715.199951171875,
+      "chg_pct": 2.099590560584789,
       "signal": -1,
-      "note": "+2.07%(避險↑)",
+      "note": "+2.10%(避險↑)",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 80.63999938964844,
-      "chg_pct": 2.9359243799777563,
+      "price": 80.5999984741211,
+      "chg_pct": 2.8848637246327975,
       "signal": 1,
-      "note": "+2.94%",
+      "note": "+2.88%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,14 +536,50 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 45574.80859375,
-      "chg_pct": 3.6060973268427694,
+      "price": 45222.44921875,
+      "chg_pct": 2.8050719177029957,
       "signal": 1,
-      "note": "+3.61%",
+      "note": "+2.81%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
+    {
+      "label": "川普動態",
+      "title": "Trump says he will sign trade deal with India after months of negotiations - Yah",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says US will extend trade truce with China - Reuters",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says US to extend trade truce with China - Politico",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says he's working on a 'fair' trade deal with Canada - CBC",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
     {
       "label": "關稅/貿易",
       "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long",
@@ -569,6 +605,30 @@
       "sent_val": -1
     },
     {
+      "label": "台股/半導體",
+      "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - Nasda",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - Yahoo",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - The M",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "The path to reshoring semiconductor manufacturing is bumpy - Marketplace.org",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
       "label": "聯準會",
       "title": "Fed issues dark message on rising US interest rates: It’s just beginning. Don’t ",
       "sentiment": "⚪中性",
@@ -588,7 +648,7 @@
     },
     {
       "label": "聯準會",
-      "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
+      "title": "Emerging markets lose their shine as Fed tests two-year rally - Reuters",
       "sentiment": "✅偏多",
       "sent_val": 1
     }
