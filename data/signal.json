@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-18 09:05",
+  "generated_at": "2026-12-18 11:58",
   "mode": "morning",
-  "signal_date": "2026-12-16",
+  "signal_date": "2026-12-18",
   "trade_date": "2026-12-21",
   "direction": 0,
-  "total_score": 4,
-  "tw_score": -9,
-  "intl_score": 11,
+  "total_score": 11,
+  "tw_score": -4,
+  "intl_score": 12,
   "news_score": 2,
   "psy_score": 2,
   "inst_score": 0,
   "foreign_fut_net": -2409,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-9) vs 國際(+11) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-4) vs 國際(+12) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 36866.51953125,
-  "tw_chg_pct": 2.1174995755847137,
-  "tw_ma5": 37138.25234375,
-  "tw_ma10": 38519.419140625,
-  "tw_rsi": 39.865778741059884,
-  "tw_macd": -1458.1009279259451,
-  "tw_macds": -1286.1813387792565,
-  "tw_prev_close_up": false,
-  "tw_ma5_p2": 37491.60625,
-  "tw_ma10_p2": 38957.968359375,
-  "tw_ma20_p2": 39024.19609375,
-  "tw_ma20": 38857.7765625,
+  "tw_last_close": 38359.828125,
+  "tw_chg_pct": 0.2419763727756985,
+  "tw_ma5": 37324.76171875,
+  "tw_ma10": 37881.469921875,
+  "tw_rsi": 37.224305626130885,
+  "tw_macd": -1243.0184257305664,
+  "tw_macds": -1287.803460803697,
+  "tw_prev_close_up": true,
+  "tw_ma5_p2": 37015.67421875,
+  "tw_ma10_p2": 38141.833203125,
+  "tw_ma20_p2": 38849.7935546875,
+  "tw_ma20": 38966.1205078125,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3715.199951171875,
-    "chg_pct": 2.099590560584789,
-    "signal": -2,
-    "level": "danger",
-    "warning": "黃金大漲 +2.1%，市場恐慌情緒強烈 → 明日偏空 ⚠️⚠️",
-    "oil_usd": 80.5999984741211,
-    "oil_chg": 2.8848637246327975
+    "price_usd": 3696.89990234375,
+    "chg_pct": 1.596676177201219,
+    "signal": -1,
+    "level": "warn",
+    "warning": "黃金上漲 +1.6%，避險需求增加 → 明日偏空 ⚠️",
+    "oil_usd": 80.68000030517578,
+    "oil_chg": 2.9869850353227156
   },
   "intl_data": {
     "S&P500": {
@@ -464,66 +464,66 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 60796.5703125,
-      "chg_pct": 4.761869503911964,
+      "price": 60501.28125,
+      "chg_pct": 1.230332953684051,
       "signal": 1,
-      "note": "+4.76%",
+      "note": "+1.23%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5189.39990234375,
-      "chg_pct": 2.9706184840356604,
-      "signal": 1,
-      "note": "+2.97%",
+      "price": 5160.22021484375,
+      "chg_pct": 0.12728931273814045,
+      "signal": 0,
+      "note": "+0.13%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 21956.810546875,
-      "chg_pct": -0.7662753065313077,
-      "signal": -1,
-      "note": "-0.77%",
+      "price": 22061.919921875,
+      "chg_pct": 0.8652350201231257,
+      "signal": 1,
+      "note": "+0.87%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": NaN,
-      "chg_pct": NaN,
+      "price": 3626.220458984375,
+      "chg_pct": 0.28148087933894833,
       "signal": 0,
-      "note": "+nan%",
+      "note": "+0.28%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 36866.51953125,
-      "chg_pct": 2.1174995755847115,
-      "signal": 1,
-      "note": "+2.12%",
+      "price": 38359.828125,
+      "chg_pct": 0.24197637277570327,
+      "signal": 0,
+      "note": "+0.24%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.00599670410156,
-      "chg_pct": -0.5758825986338219,
+      "price": 105.96900177001953,
+      "chg_pct": -0.6105805287867238,
       "signal": 1,
-      "note": "-0.58%(偏多)",
+      "note": "-0.61%(偏多)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3715.199951171875,
-      "chg_pct": 2.099590560584789,
+      "price": 3696.89990234375,
+      "chg_pct": 1.596676177201219,
       "signal": -1,
-      "note": "+2.10%(避險↑)",
+      "note": "+1.60%(避險↑)",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 80.5999984741211,
-      "chg_pct": 2.8848637246327975,
+      "price": 80.68000030517578,
+      "chg_pct": 2.9869850353227156,
       "signal": 1,
-      "note": "+2.88%",
+      "note": "+2.99%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 45222.44921875,
-      "chg_pct": 2.8050719177029957,
+      "price": 44714.6015625,
+      "chg_pct": 1.6505719795976685,
       "signal": 1,
-      "note": "+2.81%",
+      "note": "+1.65%",
       "desc": "風險偏好指標"
     }
   },
@@ -564,7 +564,7 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -606,7 +606,7 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - Nasda",
+      "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - The M",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -618,13 +618,13 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - The M",
+      "title": "The path to reshoring semiconductor manufacturing is bumpy - Marketplace.org",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "The path to reshoring semiconductor manufacturing is bumpy - Marketplace.org",
+      "title": "Taiwan Semiconductor, Morgan Stanley, Viking And More On CNBC’s ‘Final Trades’ -",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -636,12 +636,6 @@
     },
     {
       "label": "聯準會",
-      "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech re",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "聯準會",
       "title": "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History I",
       "sentiment": "⚪中性",
       "sent_val": 0
@@ -649,6 +643,12 @@
     {
       "label": "聯準會",
       "title": "Emerging markets lose their shine as Fed tests two-year rally - Reuters",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "聯準會",
+      "title": "Treasury yields rise for a second day as stocks recover and oil climbs - CNBC",
       "sentiment": "✅偏多",
       "sent_val": 1
     }
