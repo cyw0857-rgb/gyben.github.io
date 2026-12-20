@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20 08:15",
+  "generated_at": "2026-12-21 02:00",
   "mode": "morning",
   "signal_date": "2026-12-18",
-  "trade_date": "2026-12-21",
+  "trade_date": "2026-12-22",
   "direction": 0,
-  "total_score": 2,
+  "total_score": 3,
   "tw_score": -4,
   "intl_score": 6,
-  "news_score": -2,
+  "news_score": -1,
   "psy_score": 3,
   "inst_score": -2,
   "foreign_fut_net": -2883,
@@ -418,8 +418,8 @@
     "signal": 1,
     "level": "ok",
     "warning": "黃金下跌 -1.5%，風險情緒改善 → 明日偏多 ✅",
-    "oil_usd": 81.25,
-    "oil_chg": -0.3189818788078526
+    "oil_usd": 80.69000244140625,
+    "oil_chg": -1.0060111315587075
   },
   "intl_data": {
     "S&P500": {
@@ -520,10 +520,10 @@
     },
     "原油": {
       "category": "商品",
-      "price": 81.25,
-      "chg_pct": -0.3189818788078526,
+      "price": 80.69000244140625,
+      "chg_pct": -1.0060111315587075,
       "signal": -1,
-      "note": "-0.32%",
+      "note": "-1.01%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 46877.73828125,
-      "chg_pct": 2.570760288699311,
-      "signal": 1,
-      "note": "+2.57%",
+      "price": 46682.94921875,
+      "chg_pct": -0.7734645434391307,
+      "signal": -1,
+      "note": "-0.77%",
       "desc": "風險偏好指標"
     }
   },
@@ -552,19 +552,7 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump says US to extend trade truce with China - Politico",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump says he's working on a 'fair' trade deal with Canada - CBC",
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -576,9 +564,27 @@
     },
     {
       "label": "川普動態",
+      "title": "Trump says he's working on a 'fair' trade deal with Canada - CBC",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says US to extend trade truce with China - Politico",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
       "title": "Trump says US will extend trade truce with China - Al Jazeera",
       "sentiment": "⚪中性",
       "sent_val": 0
+    },
+    {
+      "label": "關稅/貿易",
+      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "關稅/貿易",
@@ -588,25 +594,25 @@
     },
     {
       "label": "關稅/貿易",
+      "title": "Bargaining With a Giant: Lessons from Canada’s Trade Fight with the United State",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "關稅/貿易",
       "title": "White House announces new tariffs on China, EU, and more - Marketplace.org",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
-      "label": "關稅/貿易",
-      "title": "World reacts to Trump’s new tariffs as US stocks tumble - Al Jazeera",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
-      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "label": "台股/半導體",
+      "title": "Trump Calls TSMC’s Taiwan Chips “Made in China” - Yahoo Finance",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant? ",
+      "title": "Trump Calls TSMC’s Taiwan Chips “Made in China” - 24/7 Wall St.",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -618,21 +624,15 @@
     },
     {
       "label": "台股/半導體",
-      "title": "How TSMC is turning Phoenix into nation's microchip capital - Axios",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "TSMC confirms new $22.6 billion factory in Texas - Reuters",
+      "title": "Germany’s Saxony seeks to build ‘Taiwan hub’ - Taipei Times",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Smart Investor: 2027 Fed and Economic Outlooks, and Best Dividend Stocks - Morni",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k) - The New York Tim",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
@@ -642,15 +642,15 @@
     },
     {
       "label": "聯準會",
-      "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k) - The New York Tim",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
