@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-21 05:10",
+  "generated_at": "2026-12-21 08:49",
   "mode": "morning",
   "signal_date": "2026-12-18",
   "trade_date": "2026-12-22",
   "direction": 0,
-  "total_score": 5,
+  "total_score": 4,
   "tw_score": -4,
-  "intl_score": 6,
-  "news_score": 1,
-  "psy_score": 3,
+  "intl_score": 8,
+  "news_score": 0,
+  "psy_score": 2,
   "inst_score": -2,
   "foreign_fut_net": -2883,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-4) vs 國際(+6) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-4) vs 國際(+8) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
   "tw_last_close": 38437.37890625,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3677.89990234375,
-    "chg_pct": -1.5182400747026101,
-    "signal": 1,
-    "level": "ok",
-    "warning": "黃金下跌 -1.5%，風險情緒改善 → 明日偏多 ✅",
-    "oil_usd": 80.69000244140625,
-    "oil_chg": -1.0060111315587075
+    "price_usd": 3703.699951171875,
+    "chg_pct": 0.7014886079875056,
+    "signal": 0,
+    "level": "neutral",
+    "warning": "黃金小幅變動 +0.7%，影響中性",
+    "oil_usd": 81.0999984741211,
+    "oil_chg": -0.18461726262019232
   },
   "intl_data": {
     "S&P500": {
@@ -464,18 +464,18 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 60482.3515625,
-      "chg_pct": 1.1986599291010522,
+      "price": 60995.28125,
+      "chg_pct": 0.84806505410088,
       "signal": 1,
-      "note": "+1.20%",
+      "note": "+0.85%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5150.47998046875,
-      "chg_pct": -0.06170713017220013,
-      "signal": 0,
-      "note": "-0.06%",
+      "price": 5194.14013671875,
+      "chg_pct": 0.847691019391681,
+      "signal": 1,
+      "note": "+0.85%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
@@ -504,26 +504,26 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.29000091552734,
-      "chg_pct": 0.22630632424630864,
+      "price": 106.27100372314453,
+      "chg_pct": -0.017872981672010974,
       "signal": 0,
-      "note": "+0.23%(中性)",
+      "note": "-0.02%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3677.89990234375,
-      "chg_pct": -1.5182400747026101,
-      "signal": 1,
-      "note": "-1.52%()",
+      "price": 3703.699951171875,
+      "chg_pct": 0.7014886079875056,
+      "signal": 0,
+      "note": "+0.70%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 80.69000244140625,
-      "chg_pct": -1.0060111315587075,
-      "signal": -1,
-      "note": "-1.01%",
+      "price": 81.0999984741211,
+      "chg_pct": -0.18461726262019232,
+      "signal": 0,
+      "note": "-0.18%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 46660.26953125,
-      "chg_pct": -0.821671155350415,
+      "price": 46083.2109375,
+      "chg_pct": -2.0482330151193238,
       "signal": -1,
-      "note": "-0.82%",
+      "note": "-2.05%",
       "desc": "風險偏好指標"
     }
   },
@@ -552,7 +552,7 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg",
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -582,13 +582,13 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long",
+      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "關稅/貿易",
-      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
+      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -606,19 +606,19 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Trump Calls TSMC’s Taiwan Chips “Made in China” - Yahoo Finance",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
       "title": "Trump Calls TSMC’s Taiwan Chips “Made in China” - 24/7 Wall St.",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Germany’s Saxony seeks to build ‘Taiwan hub’ - Taipei Times",
+      "title": "Trump Calls TSMC’s Taiwan Chips “Made in China” - Yahoo Finance",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "$NVIDIA (NVDA.US)$ $Taiwan Semiconductor (TSM.US)$ - Moomoo",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -636,19 +636,19 @@
     },
     {
       "label": "聯準會",
-      "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027 - Bloomberg",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "聯準會",
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot",
+      "title": "The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Smart Investor: 2027 Fed and Economic Outlooks, and Best Dividend Stocks - Morni",
+      "title": "Stock Market Investors Just Got Bad News About President Trump's Economy Ahead o",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
