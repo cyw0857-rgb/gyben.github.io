@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-22 13:37",
+  "generated_at": "2026-12-22 20:57",
   "mode": "morning",
   "signal_date": "2026-12-22",
   "trade_date": "2026-12-23",
   "direction": 0,
-  "total_score": 1,
+  "total_score": 5,
   "tw_score": -1,
-  "intl_score": -1,
+  "intl_score": 1,
   "news_score": 2,
-  "psy_score": 1,
+  "psy_score": 2,
   "inst_score": 0,
-  "foreign_fut_net": -2619,
+  "foreign_fut_net": 2373,
   "foreign_cash_b": 0,
-  "veto_msg": "RSI=40 過熱(需45~72)或過冷 → 觀望",
+  "veto_msg": "台灣技術(-1) vs 國際(+1) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38795.94140625,
-  "tw_chg_pct": -1.8338494955717932,
-  "tw_ma5": 38377.55234375,
-  "tw_ma10": 37934.579296875,
-  "tw_rsi": 39.74738366309995,
-  "tw_macd": -944.9541605710401,
-  "tw_macds": -1180.0079075593217,
+  "tw_last_close": 38667.48828125,
+  "tw_chg_pct": -2.158877020215977,
+  "tw_ma5": 38351.86171875,
+  "tw_ma10": 37921.733984375,
+  "tw_rsi": 39.3256440222845,
+  "tw_macd": -955.2011335055067,
+  "tw_macds": -1182.057302146215,
   "tw_prev_close_up": true,
   "tw_ma5_p2": 37838.77578125,
   "tw_ma10_p2": 37952.666015625,
   "tw_ma20_p2": 39105.4380859375,
-  "tw_ma20": 39039.117578125,
+  "tw_ma20": 39032.694921875,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3621.0,
-    "chg_pct": -0.409799574904285,
-    "signal": 0,
-    "level": "neutral",
-    "warning": "黃金小幅變動 -0.4%，影響中性",
-    "oil_usd": 81.3499984741211,
-    "oil_chg": -0.7200438732071762
+    "price_usd": 3596.5,
+    "chg_pct": -1.0836355070818176,
+    "signal": 1,
+    "level": "ok",
+    "warning": "黃金下跌 -1.1%，風險情緒改善 → 明日偏多 ✅",
+    "oil_usd": 83.12999725341797,
+    "oil_chg": 1.452275782957978
   },
   "intl_data": {
     "S&P500": {
@@ -456,90 +456,90 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 17.0,
-      "chg_pct": -2.242664769042996,
+      "price": 17.68000030517578,
+      "chg_pct": 4.000001795151655,
       "signal": 1,
-      "note": "VIX=17.0(低恐慌)",
+      "note": "VIX=17.7(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 61133.55078125,
-      "chg_pct": -0.49677260569992115,
+      "price": 61013.6015625,
+      "chg_pct": -0.6920063887294278,
       "signal": -1,
-      "note": "-0.50%",
+      "note": "-0.69%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5169.77001953125,
-      "chg_pct": -2.279056313578626,
+      "price": 5173.41015625,
+      "chg_pct": -2.2102490757402014,
       "signal": -1,
-      "note": "-2.28%",
+      "note": "-2.21%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22275.1796875,
-      "chg_pct": 0.27179584838303716,
+      "price": 22230.6796875,
+      "chg_pct": 0.07147894958122832,
       "signal": 0,
-      "note": "+0.27%",
+      "note": "+0.07%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3605.0810546875,
-      "chg_pct": -0.5292094502293807,
+      "price": 3603.057373046875,
+      "chg_pct": -0.5850465339344167,
       "signal": -1,
-      "note": "-0.53%",
+      "note": "-0.59%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38795.94140625,
-      "chg_pct": -1.8338494955717914,
+      "price": 38667.48828125,
+      "chg_pct": -2.158877020215973,
       "signal": -1,
-      "note": "-1.83%",
+      "note": "-2.16%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.26100158691406,
-      "chg_pct": 0.09513745414529942,
+      "price": 106.1760025024414,
+      "chg_pct": 0.015070497155362812,
       "signal": 0,
-      "note": "+0.10%(中性)",
+      "note": "+0.02%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3621.0,
-      "chg_pct": -0.409799574904285,
-      "signal": 0,
-      "note": "-0.41%()",
+      "price": 3596.5,
+      "chg_pct": -1.0836355070818176,
+      "signal": 1,
+      "note": "-1.08%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 81.3499984741211,
-      "chg_pct": -0.7200438732071762,
-      "signal": -1,
-      "note": "-0.72%",
+      "price": 83.12999725341797,
+      "chg_pct": 1.452275782957978,
+      "signal": 1,
+      "note": "+1.45%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.009999752044678,
-      "chg_pct": 0.6226081526798267,
+      "price": 5.010000228881836,
+      "chg_pct": 0.6226177296460736,
       "signal": 0,
       "note": "5.01%(+0.62%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 44843.1015625,
-      "chg_pct": -3.3685633525869485,
-      "signal": -1,
-      "note": "-3.37%",
+      "price": 45201.26953125,
+      "chg_pct": 0.4822774185380218,
+      "signal": 1,
+      "note": "+0.48%",
       "desc": "風險偏好指標"
     }
   },
@@ -606,7 +606,13 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027 -",
+      "title": "Trump Calls TSMC’s Taiwan Chips “Made in China” - Yahoo Finance",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant? ",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -618,19 +624,25 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Here's How Much $1,000 Invested In Taiwan Semiconductor 10 Years Ago Would Be Wo",
+      "title": "The Anti-China Law That Hurts Taiwan - https://dominotheory.com/",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
-      "label": "台股/半導體",
-      "title": "For Trump, a History of Animus Toward Taiwan - https://dominotheory.com/",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "label": "聯準會",
+      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027 - Bloomberg.c",
+      "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood - 24/7 Wa",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "聯準會",
+      "title": "The chief strategist at a $64 billion firm shares 4 trades to defend against loo",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -639,18 +651,6 @@
       "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communicat",
       "sentiment": "⚠️偏空",
       "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Mor",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "聯準會",
-      "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood - 24/7 Wa",
-      "sentiment": "✅偏多",
-      "sent_val": 1
     }
   ]
 }
