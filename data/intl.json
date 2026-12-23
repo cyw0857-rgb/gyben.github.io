@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-23 17:09",
+  "updated": "2026-12-24 00:32",
   "data": {
     "S&P500": {
       "category": "美股",
-      "price": 7315.88,
-      "chg_pct": -0.44,
-      "signal": -1,
-      "note": "-0.44%",
+      "price": 7329.59,
+      "chg_pct": 0.19,
+      "signal": 1,
+      "note": "+0.19%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 49769.93,
-      "chg_pct": -0.06,
-      "signal": -1,
-      "note": "-0.06%",
+      "price": 49849.47,
+      "chg_pct": 0.16,
+      "signal": 1,
+      "note": "+0.16%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 24742.16,
-      "chg_pct": -1.09,
-      "signal": -1,
-      "note": "-1.09%",
+      "price": 24833.13,
+      "chg_pct": 0.37,
+      "signal": 1,
+      "note": "+0.37%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9663.57,
-      "chg_pct": -4.59,
+      "price": 9640.21,
+      "chg_pct": -0.24,
       "signal": -1,
-      "note": "-4.59%",
+      "note": "-0.24%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 17.24,
-      "chg_pct": -0.69,
+      "price": 16.68,
+      "chg_pct": -3.92,
       "signal": 1,
-      "note": "VIX=17.2(低恐慌)",
+      "note": "VIX=16.7(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -48,14 +48,6 @@
       "signal": -1,
       "note": "-0.10%",
       "desc": "亞股風向球"
-    },
-    "韓KOSPI": {
-      "category": "亞股",
-      "price": 5227.32,
-      "chg_pct": 0.13,
-      "signal": 1,
-      "note": "+0.13%",
-      "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
@@ -83,43 +75,51 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.26,
-      "chg_pct": -0.05,
+      "price": 106.42,
+      "chg_pct": 0.1,
       "signal": 0,
-      "note": "-0.05%(中性)",
+      "note": "+0.10%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3623.6,
-      "chg_pct": 0.72,
-      "signal": 1,
-      "note": "+0.72%",
+      "price": 3595.1,
+      "chg_pct": -0.08,
+      "signal": 0,
+      "note": "-0.08%",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 82.34,
-      "chg_pct": -1.75,
+      "price": 81.44,
+      "chg_pct": -2.83,
       "signal": -1,
-      "note": "-1.75%",
+      "note": "-2.83%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.01,
-      "chg_pct": 0.02,
+      "price": 5.03,
+      "chg_pct": 0.46,
       "signal": 0,
-      "note": "5.01%(+0.02%)",
+      "note": "5.03%(+0.46%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 47354.7,
-      "chg_pct": 0.37,
-      "signal": 0,
-      "note": "+0.37%",
+      "price": 46804.3,
+      "chg_pct": -0.8,
+      "signal": -1,
+      "note": "-0.80%",
       "desc": "風險偏好指標"
+    },
+    "韓KOSPI": {
+      "category": "亞股",
+      "price": 5227.32,
+      "chg_pct": 0.13,
+      "signal": 1,
+      "note": "+0.13%",
+      "desc": "半導體競爭對手"
     }
   }
 }
