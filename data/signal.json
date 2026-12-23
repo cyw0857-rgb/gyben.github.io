@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23 09:51",
+  "generated_at": "2026-12-23 12:51",
   "mode": "morning",
   "signal_date": "2026-12-23",
   "trade_date": "2026-12-24",
   "direction": 0,
-  "total_score": -8,
+  "total_score": -3,
   "tw_score": -2,
-  "intl_score": -7,
-  "news_score": 0,
+  "intl_score": -2,
+  "news_score": -1,
   "psy_score": 1,
   "inst_score": 0,
   "foreign_fut_net": 2373,
@@ -15,18 +15,18 @@
   "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38087.33984375,
-  "tw_chg_pct": -3.6268382750847428,
-  "tw_ma5": 38235.83203125,
-  "tw_ma10": 37863.719140625,
-  "tw_rsi": 37.52728074410539,
-  "tw_macd": -1001.5003833105948,
-  "tw_macds": -1191.3420585556119,
+  "tw_last_close": 37512.55078125,
+  "tw_chg_pct": -5.081238595644666,
+  "tw_ma5": 38120.87421875,
+  "tw_ma10": 37806.240234375,
+  "tw_rsi": 35.90070630347425,
+  "tw_macd": -1047.3525022564645,
+  "tw_macds": -1200.512482344786,
   "tw_prev_close_up": true,
   "tw_ma5_p2": 37838.77578125,
   "tw_ma10_p2": 37952.666015625,
   "tw_ma20_p2": 39105.4380859375,
-  "tw_ma20": 39003.6875,
+  "tw_ma20": 38974.948046875,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,29 +413,29 @@
     }
   ],
   "gold": {
-    "price_usd": 3608.5,
-    "chg_pct": -0.7535934178520056,
-    "signal": 0,
-    "level": "neutral",
-    "warning": "黃金小幅變動 -0.8%，影響中性",
-    "oil_usd": 84.22000122070312,
-    "oil_chg": 2.782522225243109
+    "price_usd": 3601.5,
+    "chg_pct": -0.9461179699027291,
+    "signal": 1,
+    "level": "ok",
+    "warning": "黃金下跌 -0.9%，風險情緒改善 → 明日偏多 ✅",
+    "oil_usd": 83.81999969482422,
+    "oil_chg": 2.2943583077902874
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7318.06982421875,
-      "chg_pct": -0.423046053837997,
-      "signal": -1,
-      "note": "-0.42%",
+      "price": 7349.16015625,
+      "chg_pct": 0.655087191144807,
+      "signal": 1,
+      "note": "+0.66%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 49781.23046875,
-      "chg_pct": -0.03734482015343301,
-      "signal": 0,
-      "note": "-0.04%",
+      "price": 49799.828125,
+      "chg_pct": 0.45426304486488767,
+      "signal": 1,
+      "note": "+0.45%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
@@ -464,66 +464,66 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 60454.140625,
-      "chg_pct": -1.6026056941989304,
+      "price": 60374.53125,
+      "chg_pct": -1.7321808561535774,
       "signal": -1,
-      "note": "-1.60%",
+      "note": "-1.73%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5242.009765625,
-      "chg_pct": -0.9135533737420873,
+      "price": 5202.2001953125,
+      "chg_pct": -1.666048893657145,
       "signal": -1,
-      "note": "-0.91%",
+      "note": "-1.67%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22577.58984375,
-      "chg_pct": 1.6330961779599011,
+      "price": 22707.7890625,
+      "chg_pct": 2.2191883965310994,
       "signal": 1,
-      "note": "+1.63%",
+      "note": "+2.22%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3598.3701171875,
-      "chg_pct": -0.7143765098124463,
+      "price": 3591.560546875,
+      "chg_pct": -0.902265029380653,
       "signal": -1,
-      "note": "-0.71%",
+      "note": "-0.90%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38087.33984375,
-      "chg_pct": -3.6268382750847388,
+      "price": 37512.55078125,
+      "chg_pct": -5.081238595644667,
       "signal": -1,
-      "note": "-3.63%",
+      "note": "-5.08%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.16400146484375,
-      "chg_pct": 0.003765827615360092,
+      "price": 106.29299926757812,
+      "chg_pct": 0.12527844845602504,
       "signal": 0,
-      "note": "+0.00%(中性)",
+      "note": "+0.13%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3608.5,
-      "chg_pct": -0.7535934178520056,
+      "price": 3601.5,
+      "chg_pct": -0.9461179699027291,
       "signal": 1,
-      "note": "-0.75%()",
+      "note": "-0.95%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 84.22000122070312,
-      "chg_pct": 2.782522225243109,
+      "price": 83.81999969482422,
+      "chg_pct": 2.2943583077902874,
       "signal": 1,
-      "note": "+2.78%",
+      "note": "+2.29%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,23 +536,23 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 47092.859375,
-      "chg_pct": 4.687275583697305,
+      "price": 47289.87890625,
+      "chg_pct": 5.125249370744285,
       "signal": 1,
-      "note": "+4.69%",
+      "note": "+5.13%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
     {
       "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -582,13 +582,13 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "Taking stock of the trade war: Here’s where things stand as Trump’s 50% auto tar",
+      "title": "US government to extend Trump tariff refunds to small importers - Al Jazeera",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "關稅/貿易",
-      "title": "US government to extend Trump tariff refunds to small importers - Al Jazeera",
+      "title": "Taking stock of the trade war: Here’s where things stand as Trump’s 50% auto tar",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -624,7 +624,7 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant? ",
+      "title": "My 10 Top Stocks to Buy in 2027 - The Motley Fool",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -636,19 +636,19 @@
     },
     {
       "label": "聯準會",
-      "title": "Interest Rate Uncertainty Doesn’t Affect All Fixed Income Equally - Morningstar",
+      "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communicat",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "Where is the U.S. Stock Market Heading in 2027? - Barchart.com",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s J",
+      "title": "Federal Reserve to deliver more tightening in first half of 2027 - Financial Tim",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
