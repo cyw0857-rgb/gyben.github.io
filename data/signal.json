@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23 19:53",
+  "generated_at": "2026-12-23 21:56",
   "mode": "morning",
   "signal_date": "2026-12-23",
   "trade_date": "2026-12-24",
   "direction": 0,
-  "total_score": -7,
+  "total_score": -6,
   "tw_score": -2,
   "intl_score": -5,
-  "news_score": -2,
+  "news_score": -1,
   "psy_score": 1,
   "inst_score": 1,
   "foreign_fut_net": 6938,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3617.300048828125,
-    "chg_pct": 0.27721564229869433,
+    "price_usd": 3598.0,
+    "chg_pct": -0.2578119009297891,
     "signal": 0,
     "level": "neutral",
-    "warning": "黃金小幅變動 +0.3%，影響中性",
-    "oil_usd": 81.5999984741211,
-    "oil_chg": -3.2487526473113664
+    "warning": "黃金小幅變動 -0.3%，影響中性",
+    "oil_usd": 82.06999969482422,
+    "oil_chg": -2.691482975612351
   },
   "intl_data": {
     "S&P500": {
@@ -456,8 +456,8 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 17.25,
-      "chg_pct": 1.4705882352941175,
+      "price": 17.219999313354492,
+      "chg_pct": 1.2941136079676012,
       "signal": 1,
       "note": "VIX=17.2(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
@@ -504,58 +504,46 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.32599639892578,
-      "chg_pct": 0.1563608996705907,
+      "price": 106.35399627685547,
+      "chg_pct": 0.18273606636595624,
       "signal": 0,
-      "note": "+0.16%(中性)",
+      "note": "+0.18%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3617.300048828125,
-      "chg_pct": 0.27721564229869433,
+      "price": 3598.0,
+      "chg_pct": -0.2578119009297891,
       "signal": 0,
-      "note": "+0.28%()",
+      "note": "-0.26%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 81.5999984741211,
-      "chg_pct": -3.2487526473113664,
+      "price": 82.06999969482422,
+      "chg_pct": -2.691482975612351,
       "signal": -1,
-      "note": "-3.25%",
+      "note": "-2.69%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.010000228881836,
-      "chg_pct": 0.6226177296460736,
+      "price": 5.02400016784668,
+      "chg_pct": 0.2794398867316688,
       "signal": 0,
-      "note": "5.01%(+0.62%)",
+      "note": "5.02%(+0.28%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 47143.2890625,
-      "chg_pct": -1.7510813649315302,
+      "price": 46834.12109375,
+      "chg_pct": -2.395402523050517,
       "signal": -1,
-      "note": "-1.75%",
+      "note": "-2.40%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
-    {
-      "label": "川普動態",
-      "title": "What the Next Congress Can Do About Trump’s Tariffs - Council on Foreign Relatio",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "川普動態",
-      "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
     {
       "label": "川普動態",
       "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
@@ -564,21 +552,33 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump announces new trade tariffs: Which countries are affected? - Al Jazeera",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
+      "title": "Trump says US will extend trade truce with China - Reuters",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff propo",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Trump says he's working on a 'fair' trade deal with Canada - CBC",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says US to extend trade truce with China - Politico",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says US will extend trade truce with China - Al Jazeera",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "關稅/貿易",
@@ -606,33 +606,33 @@
     },
     {
       "label": "台股/半導體",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited Reports Monthly Operational a",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Taiwan Semiconductor is Down 25% Over 3 Months: Here's Why This Wall Street Team",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "台股/半導體",
       "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Fairly Valued Despite Its T",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Tech Shares May Drag Taiwan Stock Market Lower - Nasdaq",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "TSMC: A Strong Buy As The 2nm Ramp Defies Margin Pressure (TSM) - Seeking Alpha",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant? ",
+      "title": "Qnity to Acquire Taiwan Semiconductor Manufacturing and R&D Campus for $38 Milli",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Nasdaq futures fall after hot inflation number, chip stock decline puts year-end",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
@@ -642,15 +642,15 @@
     },
     {
       "label": "聯準會",
-      "title": "Stock futures rise as release of Fed’s preferred inflation gauge looms: Live upd",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "US stock futures steady before inflation data; AI worries in focus - Reuters",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Kevin Warsh May Kill the Fed’s Dot Plot. It Was Badly Wrong in 6 of 14 Years - Y",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Where is the U.S. Stock Market Heading in 2027? - Yahoo Finance",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
