@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-23 08:20",
+  "generated_at": "2026-12-23 09:51",
   "mode": "morning",
-  "signal_date": "2026-12-21",
+  "signal_date": "2026-12-23",
   "trade_date": "2026-12-24",
   "direction": 0,
-  "total_score": 1,
-  "tw_score": -1,
-  "intl_score": 0,
-  "news_score": 1,
+  "total_score": -8,
+  "tw_score": -2,
+  "intl_score": -7,
+  "news_score": 0,
   "psy_score": 1,
   "inst_score": 0,
   "foreign_fut_net": 2373,
   "foreign_cash_b": 0,
-  "veto_msg": "RSI=41 過熱(需45~72)或過冷 → 觀望",
+  "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 39520.69140625,
-  "tw_chg_pct": 2.8183828627915464,
-  "tw_ma5": 37838.77578125,
-  "tw_ma10": 37952.666015625,
-  "tw_rsi": 41.25145667181924,
-  "tw_macd": -1047.4611535591248,
-  "tw_macds": -1238.7713443063922,
-  "tw_prev_close_up": false,
-  "tw_ma5_p2": 37340.271875,
-  "tw_ma10_p2": 37889.225,
-  "tw_ma20_p2": 38969.998046875,
-  "tw_ma20": 39105.4380859375,
+  "tw_last_close": 38087.33984375,
+  "tw_chg_pct": -3.6268382750847428,
+  "tw_ma5": 38235.83203125,
+  "tw_ma10": 37863.719140625,
+  "tw_rsi": 37.52728074410539,
+  "tw_macd": -1001.5003833105948,
+  "tw_macds": -1191.3420585556119,
+  "tw_prev_close_up": true,
+  "tw_ma5_p2": 37838.77578125,
+  "tw_ma10_p2": 37952.666015625,
+  "tw_ma20_p2": 39105.4380859375,
+  "tw_ma20": 39003.6875,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,29 +413,29 @@
     }
   ],
   "gold": {
-    "price_usd": 3618.699951171875,
-    "chg_pct": -0.47305898495136456,
+    "price_usd": 3608.5,
+    "chg_pct": -0.7535934178520056,
     "signal": 0,
     "level": "neutral",
-    "warning": "黃金小幅變動 -0.5%，影響中性",
-    "oil_usd": 84.2699966430664,
-    "oil_chg": 2.8435368955795326
+    "warning": "黃金小幅變動 -0.8%，影響中性",
+    "oil_usd": 84.22000122070312,
+    "oil_chg": 2.782522225243109
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7349.16015625,
-      "chg_pct": 0.655087191144807,
-      "signal": 1,
-      "note": "+0.66%",
+      "price": 7318.06982421875,
+      "chg_pct": -0.423046053837997,
+      "signal": -1,
+      "note": "-0.42%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 49799.828125,
-      "chg_pct": 0.45426304486488767,
-      "signal": 1,
-      "note": "+0.45%",
+      "price": 49781.23046875,
+      "chg_pct": -0.03734482015343301,
+      "signal": 0,
+      "note": "-0.04%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
@@ -464,66 +464,66 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 60754.01953125,
-      "chg_pct": -1.1145116996897888,
+      "price": 60454.140625,
+      "chg_pct": -1.6026056941989304,
       "signal": -1,
-      "note": "-1.11%",
+      "note": "-1.60%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5290.33984375,
-      "chg_pct": 2.715472418330247,
-      "signal": 1,
-      "note": "+2.72%",
+      "price": 5242.009765625,
+      "chg_pct": -0.9135533737420873,
+      "signal": -1,
+      "note": "-0.91%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22214.80078125,
-      "chg_pct": 0.9458970126204802,
+      "price": 22577.58984375,
+      "chg_pct": 1.6330961779599011,
       "signal": 1,
-      "note": "+0.95%",
+      "note": "+1.63%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3624.260986328125,
-      "chg_pct": 0.12489836579276704,
-      "signal": 0,
-      "note": "+0.12%",
+      "price": 3598.3701171875,
+      "chg_pct": -0.7143765098124463,
+      "signal": -1,
+      "note": "-0.71%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 39520.69140625,
-      "chg_pct": 2.8183828627915393,
-      "signal": 1,
-      "note": "+2.82%",
+      "price": 38087.33984375,
+      "chg_pct": -3.6268382750847388,
+      "signal": -1,
+      "note": "-3.63%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.16000366210938,
-      "chg_pct": -0.1223043111282711,
+      "price": 106.16400146484375,
+      "chg_pct": 0.003765827615360092,
       "signal": 0,
-      "note": "-0.12%(中性)",
+      "note": "+0.00%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3618.699951171875,
-      "chg_pct": -0.47305898495136456,
-      "signal": 0,
-      "note": "-0.47%()",
+      "price": 3608.5,
+      "chg_pct": -0.7535934178520056,
+      "signal": 1,
+      "note": "-0.75%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 84.2699966430664,
-      "chg_pct": 2.8435368955795326,
+      "price": 84.22000122070312,
+      "chg_pct": 2.782522225243109,
       "signal": 1,
-      "note": "+2.84%",
+      "note": "+2.78%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 47703.3515625,
-      "chg_pct": 6.044397761511693,
+      "price": 47092.859375,
+      "chg_pct": 4.687275583697305,
       "signal": 1,
-      "note": "+6.04%",
+      "note": "+4.69%",
       "desc": "風險偏好指標"
     }
   },
@@ -606,31 +606,25 @@
     },
     {
       "label": "台股/半導體",
-      "title": "The Zacks Analyst Blog Highlights Taiwan Semiconductor, Berkshire Hathaway, Astr",
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Fairly Valued Despite Its T",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Tech Shares May Drag Taiwan Stock Market Lower - Nasdaq",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Toray and AEMC form polyimide JV in Taiwan for semiconductor manufacturing - Che",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
       "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant? ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Taiwan Semiconductor (TSM) Down 3.1%, Now Undervalued? - GuruFocus",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Manufacturing Tokenized Stock (Backpack Securities) - Crypt",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -642,15 +636,21 @@
     },
     {
       "label": "聯準會",
-      "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s J",
+      "title": "Interest Rate Uncertainty Doesn’t Affect All Fixed Income Equally - Morningstar",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood - 24/7 Wa",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s J",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
