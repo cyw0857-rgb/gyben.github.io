@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-24 20:08",
+  "generated_at": "2026-12-24 21:55",
   "mode": "morning",
   "signal_date": "2026-12-24",
   "trade_date": "2026-12-25",
   "direction": 0,
-  "total_score": 5,
+  "total_score": 4,
   "tw_score": -2,
-  "intl_score": 11,
+  "intl_score": 10,
   "news_score": -2,
   "psy_score": 1,
   "inst_score": -2,
   "foreign_fut_net": -1467,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-2) vs 國際(+11) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-2) vs 國際(+10) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
   "tw_last_close": 38040.01953125,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3658.699951171875,
-    "chg_pct": 1.1081593001005412,
+    "price_usd": 3660.0,
+    "chg_pct": 1.144086144544254,
     "signal": -1,
     "level": "warn",
     "warning": "黃金上漲 +1.1%，避險需求增加 → 明日偏空 ⚠️",
-    "oil_usd": 81.16000366210938,
-    "oil_chg": -0.15991788898250306
+    "oil_usd": 80.51000213623047,
+    "oil_chg": -0.9595261047018713
   },
   "intl_data": {
     "S&P500": {
@@ -456,10 +456,10 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 15.529999732971191,
-      "chg_pct": -0.956636283706426,
+      "price": 15.4399995803833,
+      "chg_pct": -1.5306168375089833,
       "signal": 1,
-      "note": "VIX=15.5(低恐慌)",
+      "note": "VIX=15.4(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -504,42 +504,42 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.23200225830078,
-      "chg_pct": -0.12973628346144264,
+      "price": 106.18800354003906,
+      "chg_pct": -0.17110012394807134,
       "signal": 0,
-      "note": "-0.13%(中性)",
+      "note": "-0.17%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3658.699951171875,
-      "chg_pct": 1.1081593001005412,
+      "price": 3660.0,
+      "chg_pct": 1.144086144544254,
       "signal": -1,
-      "note": "+1.11%(避險↑)",
+      "note": "+1.14%(避險↑)",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 81.16000366210938,
-      "chg_pct": -0.15991788898250306,
-      "signal": 0,
-      "note": "-0.16%",
+      "price": 80.51000213623047,
+      "chg_pct": -0.9595261047018713,
+      "signal": -1,
+      "note": "-0.96%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
       "price": 5.0279998779296875,
-      "chg_pct": 0.3392480741669695,
+      "chg_pct": 0.0,
       "signal": 0,
-      "note": "5.03%(+0.34%)",
+      "note": "5.03%(+0.00%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 48283.75,
-      "chg_pct": 2.734038421372095,
+      "price": 48599.0703125,
+      "chg_pct": 3.4049500448357666,
       "signal": 1,
-      "note": "+2.73%",
+      "note": "+3.40%",
       "desc": "風險偏好指標"
     }
   },
@@ -582,6 +582,12 @@
     },
     {
       "label": "關稅/貿易",
+      "title": "Canada’s economy appears to be withstanding U.S. trade war, but at a cost: exper",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "關稅/貿易",
       "title": "Taking stock of the trade war: Here’s where things stand as Trump’s 50% auto tar",
       "sentiment": "⚠️偏空",
       "sent_val": -1
@@ -595,12 +601,6 @@
     {
       "label": "關稅/貿易",
       "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
-      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -630,9 +630,15 @@
     },
     {
       "label": "聯準會",
-      "title": "Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Inte",
+      "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war - CNN",
       "sentiment": "⚠️偏空",
       "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "If the Fed Goes Against President Trump in January, History Says This Could Happ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "聯準會",
@@ -642,13 +648,7 @@
     },
     {
       "label": "聯準會",
-      "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war - CNN",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "Markets News, Dec. 23, 2026: Stocks Finish Day With Gains as November Inflation ",
+      "title": "Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Inte",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     }
