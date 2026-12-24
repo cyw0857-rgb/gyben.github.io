@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-24 12:55",
+  "generated_at": "2026-12-24 20:08",
   "mode": "morning",
   "signal_date": "2026-12-24",
   "trade_date": "2026-12-25",
   "direction": 0,
-  "total_score": 9,
+  "total_score": 5,
   "tw_score": -2,
-  "intl_score": 10,
-  "news_score": 0,
+  "intl_score": 11,
+  "news_score": -2,
   "psy_score": 1,
-  "inst_score": 1,
-  "foreign_fut_net": 6938,
+  "inst_score": -2,
+  "foreign_fut_net": -1467,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-2) vs 國際(+10) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-2) vs 國際(+11) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38040.30078125,
-  "tw_chg_pct": 2.063720358282506,
-  "tw_ma5": 38387.39765625,
-  "tw_ma10": 37701.5359375,
-  "tw_rsi": 38.21406263141134,
-  "tw_macd": -932.9847955431178,
-  "tw_macds": -1100.4826098413382,
+  "tw_last_close": 38040.01953125,
+  "tw_chg_pct": 2.0629657527520218,
+  "tw_ma5": 38387.34140625,
+  "tw_ma10": 37701.5078125,
+  "tw_rsi": 38.21266132362628,
+  "tw_macd": -933.0072314405479,
+  "tw_macds": -1100.4870970208242,
   "tw_prev_close_up": false,
   "tw_ma5_p2": 38432.78359375,
   "tw_ma10_p2": 37785.51796875,
   "tw_ma20_p2": 38986.4798828125,
-  "tw_ma20": 38930.9044921875,
+  "tw_ma20": 38930.8904296875,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3653.5,
-    "chg_pct": 1.2807349138279642,
+    "price_usd": 3658.699951171875,
+    "chg_pct": 1.1081593001005412,
     "signal": -1,
     "level": "warn",
-    "warning": "黃金上漲 +1.3%，避險需求增加 → 明日偏空 ⚠️",
-    "oil_usd": 80.83999633789062,
-    "oil_chg": -4.149869755718247
+    "warning": "黃金上漲 +1.1%，避險需求增加 → 明日偏空 ⚠️",
+    "oil_usd": 81.16000366210938,
+    "oil_chg": -0.15991788898250306
   },
   "intl_data": {
     "S&P500": {
@@ -432,50 +432,50 @@
     },
     "道瓊": {
       "category": "美股",
-      "price": 50106.5,
-      "chg_pct": 0.6533979336934768,
+      "price": 50106.4609375,
+      "chg_pct": 0.6533194653638832,
       "signal": 1,
       "note": "+0.65%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 25028.962890625,
-      "chg_pct": 1.1435490391353016,
+      "price": 25028.9609375,
+      "chg_pct": 1.1435411464393443,
       "signal": 1,
       "note": "+1.14%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9831.2646484375,
-      "chg_pct": 1.7451235494150663,
+      "price": 9831.26953125,
+      "chg_pct": 1.745174082319921,
       "signal": 1,
       "note": "+1.75%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 15.680000305175781,
-      "chg_pct": -9.625360458651926,
+      "price": 15.529999732971191,
+      "chg_pct": -0.956636283706426,
       "signal": 1,
-      "note": "VIX=15.7(低恐慌)",
+      "note": "VIX=15.5(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 60566.94140625,
-      "chg_pct": 0.6151714917071573,
+      "price": 60615.390625,
+      "chg_pct": 0.6956564285388438,
       "signal": 1,
-      "note": "+0.62%",
+      "note": "+0.70%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5245.58984375,
-      "chg_pct": 0.4240481864866015,
+      "price": 5246.43017578125,
+      "chg_pct": 0.4401358995775223,
       "signal": 1,
-      "note": "+0.42%",
+      "note": "+0.44%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
@@ -488,42 +488,42 @@
     },
     "上證指數": {
       "category": "A股",
-      "price": 3574.9296875,
-      "chg_pct": -0.10331520086974699,
+      "price": 3583.72412109375,
+      "chg_pct": 0.14243362148432234,
       "signal": 0,
-      "note": "-0.10%",
+      "note": "+0.14%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38040.30078125,
-      "chg_pct": 2.0637203582825134,
+      "price": 38040.01953125,
+      "chg_pct": 2.0629657527520306,
       "signal": 1,
       "note": "+2.06%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.24800109863281,
-      "chg_pct": 0.13005417725705617,
+      "price": 106.23200225830078,
+      "chg_pct": -0.12973628346144264,
       "signal": 0,
-      "note": "+0.13%(中性)",
+      "note": "-0.13%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3653.5,
-      "chg_pct": 1.2807349138279642,
+      "price": 3658.699951171875,
+      "chg_pct": 1.1081593001005412,
       "signal": -1,
-      "note": "+1.28%(避險↑)",
+      "note": "+1.11%(避險↑)",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 80.83999633789062,
-      "chg_pct": -4.149869755718247,
-      "signal": -1,
-      "note": "-4.15%",
+      "price": 81.16000366210938,
+      "chg_pct": -0.15991788898250306,
+      "signal": 0,
+      "note": "-0.16%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 47218.921875,
-      "chg_pct": -1.5934588869664805,
-      "signal": -1,
-      "note": "-1.59%",
+      "price": 48283.75,
+      "chg_pct": 2.734038421372095,
+      "signal": 1,
+      "note": "+2.73%",
       "desc": "風險偏好指標"
     }
   },
@@ -606,7 +606,7 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Manufacturing Company Limited Reports Monthly Operational a",
+      "title": "Taiwan Stock Market May Stop The Bleeding On Thursday - Nasdaq",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -618,15 +618,21 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Cathie Wood's ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nea",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Fairly Valued Despite Its T",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Trump walks back remarks, says chips 'all come out of Taiwan' - Focus Taiwan",
+      "title": "Qnity to Invest $38 Million in Taiwan Semiconductor Manufacturing Campus - EE Ti",
       "sentiment": "⚪中性",
       "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Inte",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
@@ -636,21 +642,15 @@
     },
     {
       "label": "聯準會",
-      "title": "If the Fed Goes Against President Trump in January, History Says This Could Happ",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "聯準會",
       "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war - CNN",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Jim Cramer on 4 Stocks to Buy and 1 to Avoid After the Fed Hike - Yahoo Finance",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Markets News, Dec. 23, 2026: Stocks Finish Day With Gains as November Inflation ",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     }
   ]
 }
