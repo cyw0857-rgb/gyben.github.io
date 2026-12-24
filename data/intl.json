@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 05:28",
+  "updated": "2026-12-24 09:43",
   "data": {
     "S&P500": {
       "category": "美股",
@@ -35,26 +35,26 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 15.7,
-      "chg_pct": -9.56,
+      "price": 15.68,
+      "chg_pct": -9.68,
       "signal": 1,
       "note": "VIX=15.7(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 60252.17,
-      "chg_pct": -0.1,
-      "signal": -1,
-      "note": "-0.10%",
+      "price": 60536.61,
+      "chg_pct": 0.38,
+      "signal": 1,
+      "note": "+0.38%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5227.32,
-      "chg_pct": 0.13,
+      "price": 5261.53,
+      "chg_pct": 0.79,
       "signal": 1,
-      "note": "+0.13%",
+      "note": "+0.79%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
@@ -75,26 +75,34 @@
     },
     "台股加權": {
       "category": "台股",
-      "price": 37349.67,
-      "chg_pct": -0.33,
-      "signal": -1,
-      "note": "-0.33%",
+      "price": 37769.11,
+      "chg_pct": 0.79,
+      "signal": 1,
+      "note": "+0.79%",
       "desc": "台股現貨參考"
+    },
+    "美元指數": {
+      "category": "外匯",
+      "price": 106.33,
+      "chg_pct": 0.02,
+      "signal": 0,
+      "note": "+0.02%(中性)",
+      "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3636.3,
-      "chg_pct": 1.07,
+      "price": 3626.3,
+      "chg_pct": 0.79,
       "signal": 1,
-      "note": "+1.07%",
+      "note": "+0.79%",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 81.27,
-      "chg_pct": -3.03,
+      "price": 81.38,
+      "chg_pct": -2.9,
       "signal": -1,
-      "note": "-3.03%",
+      "note": "-2.90%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -107,19 +115,11 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 46854.14,
-      "chg_pct": -0.69,
-      "signal": -1,
-      "note": "-0.69%",
-      "desc": "風險偏好指標"
-    },
-    "美元指數": {
-      "category": "外匯",
-      "price": 106.42,
-      "chg_pct": 0.1,
+      "price": 47067.72,
+      "chg_pct": -0.24,
       "signal": 0,
-      "note": "+0.10%(中性)",
-      "desc": "強美元→外資匯出"
+      "note": "-0.24%",
+      "desc": "風險偏好指標"
     }
   }
 }
