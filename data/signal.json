@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-25 09:58",
+  "generated_at": "2026-12-25 12:42",
   "mode": "morning",
-  "signal_date": "2026-12-23",
+  "signal_date": "2026-12-24",
   "trade_date": "2026-12-28",
   "direction": 0,
-  "total_score": 1,
+  "total_score": -2,
   "tw_score": -2,
-  "intl_score": 3,
-  "news_score": 0,
+  "intl_score": 2,
+  "news_score": -2,
   "psy_score": 1,
   "inst_score": -1,
   "foreign_fut_net": 0,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-2) vs 國際(+3) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-2) vs 國際(+2) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 37271.12890625,
-  "tw_chg_pct": -3.611197512606734,
-  "tw_ma5": 38432.78359375,
-  "tw_ma10": 37785.51796875,
-  "tw_rsi": 31.229760434842206,
-  "tw_macd": -983.4408008057435,
-  "tw_macds": -1142.3570634158932,
+  "tw_last_close": 38040.01953125,
+  "tw_chg_pct": 2.0629657527520218,
+  "tw_ma5": 38387.34140625,
+  "tw_ma10": 37701.5078125,
+  "tw_rsi": 38.21266132362628,
+  "tw_macd": -933.0072314405479,
+  "tw_macds": -1100.4870970208242,
   "tw_prev_close_up": false,
-  "tw_ma5_p2": 38351.86171875,
-  "tw_ma10_p2": 37921.733984375,
-  "tw_ma20_p2": 39032.694921875,
-  "tw_ma20": 38986.4798828125,
+  "tw_ma5_p2": 38432.78359375,
+  "tw_ma10_p2": 37785.51796875,
+  "tw_ma20_p2": 38986.4798828125,
+  "tw_ma20": 38930.8904296875,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -265,17 +265,17 @@
     "streak": -1
   },
   "stats_real_v50": {
-    "total": 84,
+    "total": 85,
     "wins": 43,
-    "losses": 41,
-    "win_rate": 51.19047619047619,
-    "total_pnl": 49280.0,
-    "avg_pnl": 586.6666666666666,
+    "losses": 42,
+    "win_rate": 50.588235294117645,
+    "total_pnl": 43415.0,
+    "avg_pnl": 510.7647058823529,
     "avg_win": 6961.6511627906975,
-    "avg_lose": -6099.292682926829,
+    "avg_lose": -6093.714285714285,
     "max_win": 25558.0,
     "max_lose": -16729.0,
-    "streak": 2
+    "streak": -1
   },
   "stats_real_cons": {
     "total": 15,
@@ -432,8 +432,8 @@
     },
     "道瓊": {
       "category": "美股",
-      "price": 50539.1484375,
-      "chg_pct": 0.8635363422288199,
+      "price": 50539.1015625,
+      "chg_pct": 0.8634427914189583,
       "signal": 1,
       "note": "+0.86%",
       "desc": "藍籌股風向球"
@@ -464,42 +464,42 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 60468.55859375,
-      "chg_pct": 0.45173574075635076,
-      "signal": 1,
-      "note": "+0.45%",
+      "price": 60271.12890625,
+      "chg_pct": -0.5679444035588116,
+      "signal": -1,
+      "note": "-0.57%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": NaN,
-      "chg_pct": NaN,
-      "signal": 0,
-      "note": "+nan%",
+      "price": 5246.43017578125,
+      "chg_pct": 0.4401358995775223,
+      "signal": 1,
+      "note": "+0.44%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22593.490234375,
-      "chg_pct": 1.6320263346648969,
+      "price": 22697.41015625,
+      "chg_pct": 0.4599551498992857,
       "signal": 1,
-      "note": "+1.63%",
+      "note": "+0.46%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3597.021484375,
-      "chg_pct": 0.514010862013353,
-      "signal": 1,
-      "note": "+0.51%",
+      "price": 3568.507080078125,
+      "chg_pct": -0.42461530244634926,
+      "signal": -1,
+      "note": "-0.42%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 37271.12890625,
-      "chg_pct": -3.611197512606733,
-      "signal": -1,
-      "note": "-3.61%",
+      "price": 38040.01953125,
+      "chg_pct": 2.0629657527520306,
+      "signal": 1,
+      "note": "+2.06%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
@@ -536,25 +536,31 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 49480.078125,
-      "chg_pct": 5.279483204727117,
+      "price": 49316.23046875,
+      "chg_pct": 4.9308621590867245,
       "signal": 1,
-      "note": "+5.28%",
+      "note": "+4.93%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Trump says US will extend trade truce with China - Reuters",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Trump says he'll sign chips export bill after announcing extension of trade truc",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "川普動態",
       "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
       "sentiment": "✅偏多",
       "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says US will extend trade truce with China - Reuters",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "川普動態",
@@ -573,12 +579,6 @@
       "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
       "sentiment": "✅偏多",
       "sent_val": 1
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump says US to extend trade truce with China - Politico",
-      "sentiment": "⚪中性",
-      "sent_val": 0
     },
     {
       "label": "關稅/貿易",
@@ -642,13 +642,13 @@
     },
     {
       "label": "聯準會",
-      "title": "Markets News, Dec. 24, 2026: Stocks End Day Higher, Finish Week With Gains - Inv",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for",
+      "title": "Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
