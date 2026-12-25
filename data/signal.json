@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25 12:42",
+  "generated_at": "2026-12-25 19:49",
   "mode": "morning",
   "signal_date": "2026-12-24",
   "trade_date": "2026-12-28",
   "direction": 0,
-  "total_score": -2,
+  "total_score": -1,
   "tw_score": -2,
   "intl_score": 2,
-  "news_score": -2,
+  "news_score": -1,
   "psy_score": 1,
   "inst_score": -1,
   "foreign_fut_net": 0,
@@ -432,8 +432,8 @@
     },
     "道瓊": {
       "category": "美股",
-      "price": 50539.1015625,
-      "chg_pct": 0.8634427914189583,
+      "price": 50539.1484375,
+      "chg_pct": 0.8635363422288199,
       "signal": 1,
       "note": "+0.86%",
       "desc": "藍籌股風向球"
@@ -448,8 +448,8 @@
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9743.2529296875,
-      "chg_pct": -0.8952719817387522,
+      "price": 9743.25,
+      "chg_pct": -0.8953017814252595,
       "signal": -1,
       "note": "-0.90%",
       "desc": "對台股影響最大"
@@ -464,10 +464,10 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 60271.12890625,
-      "chg_pct": -0.5679444035588116,
+      "price": 60245.0390625,
+      "chg_pct": -0.6109860196912655,
       "signal": -1,
-      "note": "-0.57%",
+      "note": "-0.61%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
@@ -488,10 +488,10 @@
     },
     "上證指數": {
       "category": "A股",
-      "price": 3568.507080078125,
-      "chg_pct": -0.42461530244634926,
+      "price": 3557.736572265625,
+      "chg_pct": -0.7251548375379302,
       "signal": -1,
-      "note": "-0.42%",
+      "note": "-0.73%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
@@ -504,8 +504,8 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.06400299072266,
-      "chg_pct": -0.2876748594135085,
+      "price": 106.05999755859375,
+      "chg_pct": -0.2914404249164529,
       "signal": 0,
       "note": "-0.29%(中性)",
       "desc": "強美元→外資匯出"
@@ -536,20 +536,14 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 49316.23046875,
-      "chg_pct": 4.9308621590867245,
+      "price": 50239.359375,
+      "chg_pct": 2.1384769805016663,
       "signal": 1,
-      "note": "+4.93%",
+      "note": "+2.14%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
-    {
-      "label": "川普動態",
-      "title": "Trump says he'll sign chips export bill after announcing extension of trade truc",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
     {
       "label": "川普動態",
       "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
@@ -564,9 +558,9 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump proposes a new wave of tariffs on China, E.U. and other trade partners - N",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "川普動態",
@@ -576,9 +570,15 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Trump says US to extend trade truce with China - Politico",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says US will extend trade truce with China - Al Jazeera",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "關稅/貿易",
@@ -618,13 +618,13 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Trump says chips ‘all come out of Taiwan’ - Taipei Times",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited Reports Monthly Operational a",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Manufacturing Company Limited Reports Monthly Operational a",
+      "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips -",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -636,21 +636,21 @@
     },
     {
       "label": "聯準會",
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks yea",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
       "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war - CNN",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Markets News, Dec. 23, 2026: Stocks Finish Day With Gains as November Inflation ",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     }
   ]
 }
