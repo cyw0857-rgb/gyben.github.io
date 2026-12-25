@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25 03:42",
+  "generated_at": "2026-12-25 07:46",
   "mode": "morning",
   "signal_date": "2026-12-23",
   "trade_date": "2026-12-28",
   "direction": 0,
-  "total_score": -3,
+  "total_score": -2,
   "tw_score": -2,
   "intl_score": 1,
   "news_score": -1,
   "psy_score": 1,
-  "inst_score": -2,
-  "foreign_fut_net": -1467,
+  "inst_score": -1,
+  "foreign_fut_net": 0,
   "foreign_cash_b": 0,
   "veto_msg": "台灣技術(-2) vs 國際(+1) 方向相反 → 觀望",
   "threshold": 6,
@@ -528,28 +528,22 @@
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.029999732971191,
-      "chg_pct": 0.039774365355143164,
+      "price": 5.0279998779296875,
+      "chg_pct": 0.0,
       "signal": 0,
-      "note": "5.03%(+0.04%)",
+      "note": "5.03%(+0.00%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 48324.41015625,
-      "chg_pct": 2.8205516282875998,
+      "price": 49273.828125,
+      "chg_pct": 4.840642074441917,
       "signal": 1,
-      "note": "+2.82%",
+      "note": "+4.84%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
-    {
-      "label": "川普動態",
-      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
     {
       "label": "川普動態",
       "title": "Trump says US will extend trade truce with China - Reuters",
@@ -558,9 +552,15 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
       "sentiment": "✅偏多",
       "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump proposes a new wave of tariffs on China, E.U. and other trade partners - N",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "川普動態",
@@ -570,13 +570,13 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump says US to extend trade truce with China - Politico",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "川普動態",
-      "title": "Trump says US will extend trade truce with China - Al Jazeera",
+      "title": "Trump says US to extend trade truce with China - Politico",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -636,21 +636,21 @@
     },
     {
       "label": "聯準會",
-      "title": "Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Inte",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
       "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war - CNN",
       "sentiment": "⚠️偏空",
       "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "If the Fed Goes Against President Trump in January, History Says This Could Happ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     }
   ]
 }
