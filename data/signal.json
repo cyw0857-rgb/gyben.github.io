@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25 07:46",
+  "generated_at": "2026-12-25 09:58",
   "mode": "morning",
   "signal_date": "2026-12-23",
   "trade_date": "2026-12-28",
   "direction": 0,
-  "total_score": -2,
+  "total_score": 1,
   "tw_score": -2,
-  "intl_score": 1,
-  "news_score": -1,
+  "intl_score": 3,
+  "news_score": 0,
   "psy_score": 1,
   "inst_score": -1,
   "foreign_fut_net": 0,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-2) vs 國際(+1) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-2) vs 國際(+3) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
   "tw_last_close": 37271.12890625,
@@ -464,10 +464,10 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 60196.62890625,
-      "chg_pct": -1.3390008708355372,
-      "signal": -1,
-      "note": "-1.34%",
+      "price": 60468.55859375,
+      "chg_pct": 0.45173574075635076,
+      "signal": 1,
+      "note": "+0.45%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
@@ -488,10 +488,10 @@
     },
     "上證指數": {
       "category": "A股",
-      "price": NaN,
-      "chg_pct": NaN,
-      "signal": 0,
-      "note": "+nan%",
+      "price": 3597.021484375,
+      "chg_pct": 0.514010862013353,
+      "signal": 1,
+      "note": "+0.51%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 49273.828125,
-      "chg_pct": 4.840642074441917,
+      "price": 49480.078125,
+      "chg_pct": 5.279483204727117,
       "signal": 1,
-      "note": "+4.84%",
+      "note": "+5.28%",
       "desc": "風險偏好指標"
     }
   },
@@ -642,15 +642,15 @@
     },
     {
       "label": "聯準會",
-      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Markets News, Dec. 24, 2026: Stocks End Day Higher, Finish Week With Gains - Inv",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "聯準會",
-      "title": "If the Fed Goes Against President Trump in January, History Says This Could Happ",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
