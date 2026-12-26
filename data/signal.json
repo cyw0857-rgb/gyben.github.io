@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25 21:50",
+  "generated_at": "2026-12-26 09:54",
   "mode": "morning",
   "signal_date": "2026-12-24",
   "trade_date": "2026-12-28",
   "direction": 0,
   "total_score": 1,
   "tw_score": -2,
-  "intl_score": 2,
-  "news_score": 1,
+  "intl_score": 4,
+  "news_score": -1,
   "psy_score": 1,
   "inst_score": -1,
   "foreign_fut_net": 0,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-2) vs 國際(+2) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(-2) vs 國際(+4) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
   "tw_last_close": 38040.01953125,
@@ -464,10 +464,10 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 60245.0390625,
-      "chg_pct": -0.6109860196912655,
-      "signal": -1,
-      "note": "-0.61%",
+      "price": 60615.390625,
+      "chg_pct": 0.6956564285388438,
+      "signal": 1,
+      "note": "+0.70%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
@@ -488,10 +488,10 @@
     },
     "上證指數": {
       "category": "A股",
-      "price": 3557.736572265625,
-      "chg_pct": -0.7251548375379302,
-      "signal": -1,
-      "note": "-0.73%",
+      "price": NaN,
+      "chg_pct": NaN,
+      "signal": 0,
+      "note": "+nan%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
@@ -536,20 +536,14 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 49728.94140625,
-      "chg_pct": 1.1007783593375444,
+      "price": 49974.25,
+      "chg_pct": 1.5994998093630723,
       "signal": 1,
-      "note": "+1.10%",
+      "note": "+1.60%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
-    {
-      "label": "川普動態",
-      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
     {
       "label": "川普動態",
       "title": "Trump says US will extend trade truce with China - Reuters",
@@ -559,6 +553,12 @@
     {
       "label": "川普動態",
       "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -606,13 +606,13 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of S",
+      "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback - Barch",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback - Barch",
+      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of S",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -630,13 +630,19 @@
     },
     {
       "label": "聯準會",
-      "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades - Bloomberg.com",
+      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China - Yahoo Finance",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks yea",
+      "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades - Bloomberg.com",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -645,12 +651,6 @@
       "title": "Markets News, Dec. 23, 2026: Stocks Finish Day With Gains as November Inflation ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "If the Fed Goes Against President Trump in January, History Says This Could Happ",
-      "sentiment": "✅偏多",
-      "sent_val": 1
     }
   ]
 }
