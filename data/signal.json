@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-28 06:37",
+  "generated_at": "2026-12-28 09:48",
   "mode": "morning",
-  "signal_date": "2026-12-24",
+  "signal_date": "2026-12-28",
   "trade_date": "2026-12-29",
   "direction": 0,
-  "total_score": -3,
+  "total_score": -7,
   "tw_score": -2,
-  "intl_score": 2,
-  "news_score": -1,
+  "intl_score": -2,
+  "news_score": -2,
   "psy_score": 1,
   "inst_score": -2,
   "foreign_fut_net": -1467,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(-2) vs 國際(+2) 方向相反 → 觀望",
+  "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38040.01953125,
-  "tw_chg_pct": 2.0629657527520218,
-  "tw_ma5": 38387.34140625,
-  "tw_ma10": 37701.5078125,
-  "tw_rsi": 38.21266132362628,
-  "tw_macd": -933.0072314405479,
-  "tw_macds": -1100.4870970208242,
-  "tw_prev_close_up": false,
-  "tw_ma5_p2": 38432.78359375,
-  "tw_ma10_p2": 37785.51796875,
-  "tw_ma20_p2": 38986.4798828125,
-  "tw_ma20": 38930.8904296875,
+  "tw_last_close": 37255.30859375,
+  "tw_chg_pct": -2.062856294948423,
+  "tw_ma5": 38150.92734375,
+  "tw_ma10": 37745.599609375,
+  "tw_rsi": 42.658766230911915,
+  "tw_macd": -945.4585705386708,
+  "tw_macds": -1069.4805746247366,
+  "tw_prev_close_up": true,
+  "tw_ma5_p2": 38387.34140625,
+  "tw_ma10_p2": 37701.5078125,
+  "tw_ma20_p2": 38930.8904296875,
+  "tw_ma20": 38828.251953125,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3651.5,
-    "chg_pct": 0.9091886767222249,
-    "signal": -1,
-    "level": "warn",
-    "warning": "黃金上漲 +0.9%，避險需求增加 → 明日偏空 ⚠️",
-    "oil_usd": 80.62999725341797,
-    "oil_chg": -0.8119124796113841
+    "price_usd": 3636.199951171875,
+    "chg_pct": -0.2879315584114838,
+    "signal": 0,
+    "level": "neutral",
+    "warning": "黃金小幅變動 -0.3%，影響中性",
+    "oil_usd": 80.44000244140625,
+    "oil_chg": -0.605458868061062
   },
   "intl_data": {
     "S&P500": {
@@ -464,66 +464,66 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 60245.0390625,
-      "chg_pct": -0.6109860196912655,
+      "price": 59920.921875,
+      "chg_pct": -0.5379981365166867,
       "signal": -1,
-      "note": "-0.61%",
+      "note": "-0.54%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5246.43017578125,
-      "chg_pct": 0.4401358995775223,
-      "signal": 1,
-      "note": "+0.44%",
+      "price": 5164.9501953125,
+      "chg_pct": -1.5530556538211575,
+      "signal": -1,
+      "note": "-1.55%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22697.41015625,
-      "chg_pct": 0.4599551498992857,
-      "signal": 1,
-      "note": "+0.46%",
+      "price": 22601.48046875,
+      "chg_pct": -0.4226459619825156,
+      "signal": -1,
+      "note": "-0.42%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3557.737060546875,
-      "chg_pct": -0.7251412125703406,
-      "signal": -1,
-      "note": "-0.73%",
+      "price": 3552.10693359375,
+      "chg_pct": -0.15825022640261024,
+      "signal": 0,
+      "note": "-0.16%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38040.01953125,
-      "chg_pct": 2.0629657527520306,
-      "signal": 1,
-      "note": "+2.06%",
+      "price": 37255.30859375,
+      "chg_pct": -2.062856294948422,
+      "signal": -1,
+      "note": "-2.06%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.05999755859375,
-      "chg_pct": -0.2914404249164529,
+      "price": 106.13999938964844,
+      "chg_pct": 0.07543073062064687,
       "signal": 0,
-      "note": "-0.29%(中性)",
+      "note": "+0.08%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3651.5,
-      "chg_pct": 0.9091886767222249,
+      "price": 3636.199951171875,
+      "chg_pct": -0.2879315584114838,
       "signal": 0,
-      "note": "+0.91%()",
+      "note": "-0.29%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 80.62999725341797,
-      "chg_pct": -0.8119124796113841,
+      "price": 80.44000244140625,
+      "chg_pct": -0.605458868061062,
       "signal": -1,
-      "note": "-0.81%",
+      "note": "-0.61%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 49493.33984375,
-      "chg_pct": 0.39696686192774966,
-      "signal": 1,
-      "note": "+0.40%",
+      "price": 48871.28125,
+      "chg_pct": -0.864875564145314,
+      "signal": -1,
+      "note": "-0.86%",
       "desc": "風險偏好指標"
     }
   },
@@ -582,12 +582,6 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "The First US-China Trade War - E-International Relations",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
       "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
@@ -605,8 +599,14 @@
       "sent_val": 1
     },
     {
+      "label": "關稅/貿易",
+      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. He",
+      "title": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. His",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -618,25 +618,19 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of S",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
       "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback - Yahoo",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
-      "label": "聯準會",
-      "title": "Stock Futures Prepare Markets to Close Out 2026 - Barron's",
+      "label": "台股/半導體",
+      "title": "Are almost all chips made in Taiwan? Most advanced chips are, but not all chips ",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History",
+      "title": "Stock Futures Are Falling Heading Into Close of 2026 - Barron's",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -645,6 +639,12 @@
       "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump",
       "sentiment": "⚪中性",
       "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
