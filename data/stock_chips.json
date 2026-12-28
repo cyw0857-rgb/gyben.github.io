@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-28 12:52",
+  "updated": "2026-12-28 21:46",
   "inst": {
     "rows": [
+      {
+        "date": "12/28",
+        "foreign": -259975,
+        "trust": -2000,
+        "dealer": -64998,
+        "total": -326973
+      },
       {
         "date": "12/24",
         "foreign": -52658,
@@ -78,27 +85,27 @@
         "trust": 0,
         "dealer": 5214,
         "total": 106871
-      },
-      {
-        "date": "12/09",
-        "foreign": -75075,
-        "trust": -1000,
-        "dealer": 355,
-        "total": -75720
       }
     ],
-    "total_foreign": 518028,
-    "total_trust": 882979,
-    "total_dealer": 354173,
-    "net5": 1755180,
+    "total_foreign": 159336,
+    "total_trust": 937000,
+    "total_dealer": 254753,
+    "net5": 1351089,
     "mood": "偏多",
-    "trust_streak": 3,
-    "streak_label": "📈 投信連買 3 日",
-    "streak_color": "#10b981",
-    "foreign_streak": -1
+    "trust_streak": -1,
+    "streak_label": "📉 投信連賣 1 日",
+    "streak_color": "#ef4444",
+    "foreign_streak": -2
   },
   "margin": {
     "rows": [
+      {
+        "date": "12/28",
+        "fin_bal": 2970,
+        "fin_chg": 19,
+        "sho_bal": 9,
+        "sho_chg": -6
+      },
       {
         "date": "12/24",
         "fin_bal": 2951,
@@ -147,20 +154,13 @@
         "fin_chg": -54,
         "sho_bal": 7,
         "sho_chg": -2
-      },
-      {
-        "date": "12/15",
-        "fin_bal": 2426,
-        "fin_chg": 120,
-        "sho_bal": 9,
-        "sho_chg": 2
       }
     ],
-    "fin_bal": 2951,
-    "sho_bal": 15,
-    "fin_5chg": 416,
-    "sho_5chg": 8,
-    "note": "融資5日增加（散戶追價，留意追高）",
-    "note_color": "#f59e0b"
+    "fin_bal": 2970,
+    "sho_bal": 9,
+    "fin_5chg": -122,
+    "sho_5chg": 1,
+    "note": "融資5日減少（散戶退場，籌碼沉澱）",
+    "note_color": "#10b981"
   }
 }

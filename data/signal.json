@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-28 12:51",
+  "generated_at": "2026-12-28 21:45",
   "mode": "morning",
   "signal_date": "2026-12-28",
   "trade_date": "2026-12-29",
   "direction": 0,
-  "total_score": -4,
+  "total_score": -2,
   "tw_score": -1,
-  "intl_score": 0,
+  "intl_score": -2,
   "news_score": -2,
-  "psy_score": 1,
-  "inst_score": -2,
-  "foreign_fut_net": -1467,
+  "psy_score": 0,
+  "inst_score": 2,
+  "foreign_fut_net": 716,
   "foreign_cash_b": 0,
   "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 37982.87109375,
-  "tw_chg_pct": -0.15023240840623675,
-  "tw_ma5": 38296.43984375,
-  "tw_ma10": 37818.355859375,
-  "tw_rsi": 45.64862280613622,
-  "tw_macd": -887.4193967495012,
-  "tw_macds": -1057.8727398669027,
+  "tw_last_close": 37870.33984375,
+  "tw_chg_pct": -0.44605573180793723,
+  "tw_ma5": 38273.93359375,
+  "tw_ma10": 37807.102734375,
+  "tw_rsi": 45.15908076493972,
+  "tw_macd": -896.3962486013552,
+  "tw_macds": -1059.6681102372736,
   "tw_prev_close_up": true,
   "tw_ma5_p2": 38387.34140625,
   "tw_ma10_p2": 37701.5078125,
   "tw_ma20_p2": 38930.8904296875,
-  "tw_ma20": 38864.630078125,
+  "tw_ma20": 38859.003515625,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3623.199951171875,
-    "chg_pct": -0.6444182497780829,
-    "signal": 0,
-    "level": "neutral",
-    "warning": "黃金小幅變動 -0.6%，影響中性",
-    "oil_usd": 80.98999786376953,
-    "oil_chg": 0.07413512710676826
+    "price_usd": 3598.699951171875,
+    "chg_pct": -1.3162585527382118,
+    "signal": 1,
+    "level": "ok",
+    "warning": "黃金下跌 -1.3%，風險情緒改善 → 明日偏多 ✅",
+    "oil_usd": 81.01000213623047,
+    "oil_chg": 0.09885312091067801
   },
   "intl_data": {
     "S&P500": {
@@ -456,127 +456,127 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 14.819999694824219,
-      "chg_pct": -5.484697663352,
+      "price": 17.06999969482422,
+      "chg_pct": 15.182186547451797,
       "signal": 1,
-      "note": "VIX=14.8(低恐慌)",
+      "note": "VIX=17.1(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 60066.6484375,
-      "chg_pct": -0.296108406228988,
-      "signal": 0,
-      "note": "-0.30%",
+      "price": 59947.26953125,
+      "chg_pct": -0.4942639856886556,
+      "signal": -1,
+      "note": "-0.49%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5170.35009765625,
-      "chg_pct": -1.4501303853466583,
+      "price": 5139.08984375,
+      "chg_pct": -2.045968943354247,
       "signal": -1,
-      "note": "-1.45%",
+      "note": "-2.05%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22462.310546875,
-      "chg_pct": -1.0357992729415544,
+      "price": 22383.55078125,
+      "chg_pct": -1.3827981819924733,
       "signal": -1,
-      "note": "-1.04%",
+      "note": "-1.38%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3554.363037109375,
-      "chg_pct": -0.09483622257855572,
+      "price": 3553.669677734375,
+      "chg_pct": -0.11432499769600131,
       "signal": 0,
-      "note": "-0.09%",
+      "note": "-0.11%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 37982.87109375,
-      "chg_pct": -0.15023240840623747,
-      "signal": 0,
-      "note": "-0.15%",
+      "price": 37870.33984375,
+      "chg_pct": -0.4460557318079387,
+      "signal": -1,
+      "note": "-0.45%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.28600311279297,
-      "chg_pct": 0.21309217367684744,
-      "signal": 0,
-      "note": "+0.21%(中性)",
+      "price": 106.39199829101562,
+      "chg_pct": 0.31303105795232394,
+      "signal": -1,
+      "note": "+0.31%(偏空)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3623.199951171875,
-      "chg_pct": -0.6444182497780829,
+      "price": 3598.699951171875,
+      "chg_pct": -1.3162585527382118,
       "signal": 1,
-      "note": "-0.64%()",
+      "note": "-1.32%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 80.98999786376953,
-      "chg_pct": 0.07413512710676826,
+      "price": 81.01000213623047,
+      "chg_pct": 0.09885312091067801,
       "signal": 0,
-      "note": "+0.07%",
+      "note": "+0.10%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.0279998779296875,
-      "chg_pct": 0.0,
+      "price": 5.020999908447266,
+      "chg_pct": -0.13921976237804046,
       "signal": 0,
-      "note": "5.03%(+0.00%)",
+      "note": "5.02%(-0.14%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 48299.08984375,
-      "chg_pct": -2.025562675447935,
+      "price": 48801.28125,
+      "chg_pct": -0.8849181204202982,
       "signal": -1,
-      "note": "-2.03%",
+      "note": "-0.88%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Exclusive: Trump warns chip bill could lead to World War III - Axios",
+      "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports - BBC",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 - ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "川普動態",
-      "title": "Trump Says He Will Not Sign A.I. Chip Bill - The New York Times",
+      "title": "Trump says Cuba is ‘ready to talk’ following U.S. military strikes - Politico",
       "sentiment": "⚪中性",
       "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Oil Prices Rise After Trump Says U.S. Launched Strike on Cuba - WSJ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "川普動態",
       "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump says he won’t sign AI chips export control bill but it will become law wit",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calli",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "What are the Trump administration's goals with Cuba? - NPR",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -612,19 +612,25 @@
     },
     {
       "label": "台股/半導體",
-      "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm -",
+      "title": "Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Te",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "TAIEX could hit 50,000 next year - Taipei Times",
+      "title": "Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Te",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "台股/半導體",
-      "title": "Trump says chip bill would lead to 'inevitable' Chinese attack on Taiwan: report",
+      "title": "Taiwan Rejects Trump’s ‘Inevitable’ War Claim - https://dominotheory.com/",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks yea",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -636,19 +642,13 @@
     },
     {
       "label": "聯準會",
-      "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump",
+      "title": "AM Markets Need to Know: Trump targets Fed, Cuba strike, and more (SPX) - Seekin",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
       "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "Fed minutes dominate holiday-shortened week, providing insight into inflation fi",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     }
