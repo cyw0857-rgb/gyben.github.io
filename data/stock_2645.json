@@ -1,7 +1,7 @@
 {
   "symbol": "2645.TW",
   "name": "長榮航太",
-  "updated": "2026-12-29 07:34",
+  "updated": "2026-12-29 12:03",
   "direction": 1,
   "signal_text": "🟢 明日看漲",
   "signal_color": "#10b981",
@@ -12,7 +12,7 @@
   "tech_score": 8,
   "reasons": [
     "均線多頭排列 MA5>MA10>MA20",
-    "RSI=55 多頭健康區",
+    "RSI=58 多頭健康區",
     "MACD金叉零軸上",
     "站上MA20支撐"
   ],
@@ -24,7 +24,7 @@
     },
     {
       "icon": "📈",
-      "text": "RSI=55 多頭健康區",
+      "text": "RSI=58 多頭健康區",
       "score": 2
     },
     {
@@ -38,82 +38,87 @@
       "score": 1
     }
   ],
-  "rsi": 55.5,
-  "macd": 2.9,
-  "macds": 1.35,
-  "k": 64.9,
-  "d": 67.6,
-  "ma5": 173.4,
-  "ma10": 165.85,
-  "ma20": 162.82,
-  "ma60": 163.66,
-  "last_close": 165.0,
-  "chg_pct": -4.62,
+  "rsi": 57.9,
+  "macd": 2.91,
+  "macds": 1.66,
+  "k": 63.0,
+  "d": 66.1,
+  "ma5": 172.6,
+  "ma10": 167.35,
+  "ma20": 163.25,
+  "ma60": 163.58,
+  "last_close": 169.5,
+  "chg_pct": 2.73,
   "ma_bull": true,
   "ma_bear": false,
   "retail": {
-    "mood": "偏熱（增溫）",
-    "vol_ratio": 1.3,
+    "mood": "冷清（量縮）",
+    "vol_ratio": 0.42,
     "score": 0,
-    "signals": []
+    "signals": [
+      {
+        "icon": "💤",
+        "text": "量縮 0.4倍，觀望氣氛濃"
+      }
+    ]
   },
   "forecast": [
     {
       "month": "2027-01",
-      "price": 164.9,
-      "price_high": 199.91,
-      "price_low": 129.9,
-      "chg_pct": -0.1,
+      "price": 169.55,
+      "price_high": 205.77,
+      "price_low": 133.34,
+      "chg_pct": 0.0,
       "trend": "neutral",
       "model_note": "⚪ 觀望（分+1.0）",
       "score": 1.0
     },
     {
       "month": "2027-02",
-      "price": 164.81,
-      "price_high": 214.28,
-      "price_low": 115.33,
-      "chg_pct": -0.1,
+      "price": 169.61,
+      "price_high": 220.85,
+      "price_low": 118.37,
+      "chg_pct": 0.1,
       "trend": "neutral",
       "model_note": "⚪ 觀望（分+1.0）",
       "score": 1.0
     },
     {
       "month": "2027-03",
-      "price": 164.71,
-      "price_high": 225.27,
-      "price_low": 104.15,
-      "chg_pct": -0.2,
+      "price": 169.66,
+      "price_high": 232.44,
+      "price_low": 106.89,
+      "chg_pct": 0.1,
       "trend": "neutral",
       "model_note": "⚪ 觀望（分+1.0）",
       "score": 1.0
     },
     {
       "month": "2027-04",
-      "price": 164.62,
-      "price_high": 234.51,
-      "price_low": 94.73,
-      "chg_pct": -0.2,
+      "price": 169.72,
+      "price_high": 242.22,
+      "price_low": 97.21,
+      "chg_pct": 0.1,
       "trend": "neutral",
       "model_note": "⚪ 觀望（分+1.0）",
       "score": 1.0
     },
     {
       "month": "2027-05",
-      "price": 164.52,
-      "price_high": 242.61,
-      "price_low": 86.43,
-      "chg_pct": -0.3,
+      "price": 169.77,
+      "price_high": 250.86,
+      "price_low": 88.68,
+      "chg_pct": 0.2,
       "trend": "neutral",
       "model_note": "⚪ 觀望（分+1.0）",
       "score": 1.0
     },
     {
       "month": "2027-06",
-      "price": 164.42,
-      "price_high": 249.92,
-      "price_low": 78.93,
-      "chg_pct": -0.3,
+      "price": 169.83,
+      "price_high": 258.69,
+      "price_low": 80.97,
+      "chg_pct": 0.2,
       "trend": "neutral",
       "model_note": "⚪ 觀望（分+1.0）",
       "score": 1.0
@@ -123,19 +128,19 @@
   "support": 156.15,
   "resistance": 172.35,
   "weekly": {
-    "proj_center": 165.0,
-    "proj_high": 176.39,
-    "proj_low": 153.61,
+    "proj_center": 169.5,
+    "proj_high": 181.28,
+    "proj_low": 157.72,
     "support": 156.15,
     "resistance": 172.35,
     "trend_bias": "偏多",
     "op_hint": "逢回偏多操作"
   },
-  "daily_vol_pct": 3.09,
+  "daily_vol_pct": 3.11,
   "slope_per_day": 0.099,
   "model_accuracy": 72.7,
   "model_samples": 22,
-  "total_return": 96.8,
+  "total_return": 102.2,
   "ipo_date": "2022-02-18",
   "model_score": 1.0,
   "model_threshold": 3.5,
