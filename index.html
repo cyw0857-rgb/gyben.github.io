@@ -262,13 +262,13 @@ tr:hover td{background:rgba(255,255,255,.014)}
   </div>
   <div style="text-align:right">
     <div style="font-size:.6rem;color:var(--muted);margin-bottom:5px">
-      資料：2026-12-29 13:58 &nbsp;·&nbsp; 現在：<span id="live-clock" style="color:#60a5fa">──:──:──</span>
+      資料：2026-12-29 21:58 &nbsp;·&nbsp; 現在：<span id="live-clock" style="color:#60a5fa">──:──:──</span>
     </div>
     <div style="display:flex;gap:5px;justify-content:flex-end;flex-wrap:wrap">
       <span class="chip chip-b">台指 38,774</span>
       <span class="chip chip-g">RSI 49</span>
       <span class="chip chip-r">
-        多 +9
+        多 +8
       </span>
     </div>
   </div>
@@ -293,17 +293,17 @@ tr:hover td{background:rgba(255,255,255,.014)}
           <div style="display:flex;align-items:flex-start;gap:16px;margin:8px 0">
             <div style="flex:1">
               <div style="font-size:.62rem;opacity:.75;letter-spacing:.05em">🥇 黃金</div>
-              <div style="font-size:1.25rem;font-weight:800;margin-top:4px"><span id="gold-price">3,623</span><span style="font-size:.72rem;opacity:.8"> / oz</span></div>
-              <div id="gold-chg" style="font-size:.78rem;opacity:.9">▲ +0.55%</div>
+              <div style="font-size:1.25rem;font-weight:800;margin-top:4px"><span id="gold-price">3,606</span><span style="font-size:.72rem;opacity:.8"> / oz</span></div>
+              <div id="gold-chg" style="font-size:.78rem;opacity:.9">▲ +0.09%</div>
             </div>
             
             <div style="flex:1;border-left:1px solid rgba(255,255,255,.2);padding-left:16px">
               <div style="font-size:.62rem;opacity:.75;letter-spacing:.05em">🛢 WTI 原油</div>
-              <div style="font-size:1.25rem;font-weight:800;margin-top:4px"><span id="oil-price">80.9</span></div>
-              <div id="oil-chg" style="font-size:.78rem;opacity:.9">▲ +1.33%</div>
+              <div style="font-size:1.25rem;font-weight:800;margin-top:4px"><span id="oil-price">79.8</span></div>
+              <div id="oil-chg" style="font-size:.78rem;opacity:.9">▼ -0.06%</div>
             </div>
           </div>
-          <div style="font-size:.88rem;opacity:.9">黃金小幅變動 +0.6%，影響中性</div>
+          <div style="font-size:.88rem;opacity:.9">黃金小幅變動 +0.1%，影響中性</div>
         </div>
 
 
@@ -319,9 +319,9 @@ tr:hover td{background:rgba(255,255,255,.014)}
               padding:9px 14px;margin-top:11px;font-size:.8rem;line-height:1.5;opacity:.92">
     看多需: 均線連續2日多頭排列 + MACD金叉向上 → 條件不足
   </div>
-  <div id="hero-score-detail" style="font-size:.67rem;opacity:.55;margin-top:8px;line-height:1.4">台灣技術 +3 ＋ 國際市場 +5 ＋ 新聞 -2 ＝ 總分 +9（門檻 ±6）</div>
+  <div id="hero-score-detail" style="font-size:.67rem;opacity:.55;margin-top:8px;line-height:1.4">台灣技術 +3 ＋ 國際市場 +4 ＋ 新聞 +1 ＝ 總分 +8（門檻 ±6）</div>
   <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center">
-    <span style="font-size:.58rem;opacity:.45" id="hero-live-ts">2026-12-29 13:58 更新</span>
+    <span style="font-size:.58rem;opacity:.45" id="hero-live-ts">2026-12-29 21:58 更新</span>
     <button onclick="window.location.reload()" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.75);border-radius:5px;padding:2px 8px;font-size:.58rem;cursor:pointer;line-height:1.6">🔄 刷新</button>
   </div>
 </div>
@@ -425,13 +425,13 @@ tr:hover td{background:rgba(255,255,255,.014)}
 <script>
 (function(){
   var TW_S    = 3;
-  var INST_S  = 2;
+  var INST_S  = -1;
   var THRESH  = 6;
   var MAX_TOT = 16;
   /* ── 凍結的台灣技術濾網輸入（隔夜不變，與後端 signal_engine 的 veto 完全同步）── */
   var V_RSI=49.10511194823931, V_MA5=38124.68359375, V_MA10=37981.7296875, V_MA20=38741.748046875;
   var V_MA5P=38273.93359375, V_MA10P=37807.102734375, V_MA20P=38859.003515625;
-  var V_MACD=-785.3911862236855, V_MACDS=-1004.8325665647516, V_FUT=716;
+  var V_MACD=-785.3911862236855, V_MACDS=-1004.8325665647516, V_FUT=-3482;
   var TRADE_DATE_H='2026-12-30';
   function sgn(v){return (v>=0?'+':'')+v;}
   function pad2(n){return n<10?'0'+n:''+n;}
@@ -611,7 +611,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
 <div class="card" style="padding:12px">
 
   <div style="display:flex;justify-content:flex-end;align-items:center;gap:6px;margin-bottom:8px">
-    <span style="font-size:.6rem;color:#64748b">2026-12-29 13:58</span>
+    <span style="font-size:.6rem;color:#64748b">2026-12-29 21:58</span>
     <button onclick="window.location.reload()" style="background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);color:#60a5fa;border-radius:5px;padding:2px 8px;font-size:.6rem;cursor:pointer;line-height:1.6">🔄 刷新</button>
   </div>
 
@@ -1736,7 +1736,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px">
     <h2 style="margin:0">💰 定期定額追蹤</h2>
     <span style="font-size:.62rem;color:#94a3b8;background:#0b1628;border:1px solid #1e3050;
-                 border-radius:999px;padding:2px 9px">📅 資料時間 2026-12-29 14:00</span>
+                 border-radius:999px;padding:2px 9px">📅 資料時間 2026-12-29 21:59</span>
   </div>
   <div style="font-size:.7rem;color:#94a3b8;margin-top:2px">
     每月 25 號投入 NT$45,000（009816 + 00992A 各 NT$22,500）
@@ -1760,7 +1760,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
               padding:12px 16px;display:flex;justify-content:space-between;align-items:center">
     <div style="font-size:.78rem;font-weight:700;color:#f1f5f9">✈️ 長榮航太 (2645.TW)</div>
     <div style="display:flex;align-items:center;gap:6px">
-      <span id="ev-updated" style="font-size:.6rem;color:#64748b">2026-12-29 13:58 更新</span>
+      <span id="ev-updated" style="font-size:.6rem;color:#64748b">2026-12-29 21:58 更新</span>
       <button onclick="window.location.reload()" style="background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);color:#60a5fa;border-radius:5px;padding:2px 8px;font-size:.6rem;cursor:pointer;line-height:1.6">🔄</button>
     </div>
   </div>
@@ -1835,14 +1835,14 @@ tr:hover td{background:rgba(255,255,255,.014)}
             <th style="color:#f59e0b;padding:2px 2px;text-align:right">自營</th>
             <th style="color:#94a3b8;padding:2px 2px;text-align:right">合計</th>
           </tr>
-          <tr><td style="color:#94a3b8;padding:4px 3px">12/28</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-260k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-2k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-65k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-327k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/24</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-53k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+271k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-5k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+214k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/23</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+461k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+385k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+37k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+884k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/22</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+742k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+398k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+212k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+1353k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/21</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-733k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-115k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+73k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-774k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/18</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+98k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-57k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+34k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+77k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/17</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+6k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-2k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+10k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+15k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/16</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-52k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+21k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-30k</span></td></tr>
+          <tr><td style="color:#94a3b8;padding:4px 3px">12/29</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+180k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#6b7280">─</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+0k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+181k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/28</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-260k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-2k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-65k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-327k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/24</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-53k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+271k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-5k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+214k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/23</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+461k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+385k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+37k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+884k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/22</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+742k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+398k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+212k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+1353k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/21</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-733k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-115k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+73k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-774k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/18</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+98k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-57k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+34k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+77k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/17</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+6k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-2k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+10k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+15k</span></td></tr>
         </table>
         <div style="margin-top:8px;padding-top:7px;border-top:1px solid #1e3050">
           <div style="font-size:.58rem;color:#6b7280;margin-bottom:4px">5日累計</div>
           <div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:6px">
-            <span style="font-size:.62rem">外資 <span style="color:#10b981">+159k</span></span>
-            <span style="font-size:.62rem">投信 <span style="color:#10b981">+937k</span></span>
-            <span style="font-size:.62rem">自營 <span style="color:#10b981">+254k</span></span>
+            <span style="font-size:.62rem">外資 <span style="color:#10b981">+1071k</span></span>
+            <span style="font-size:.62rem">投信 <span style="color:#10b981">+1052k</span></span>
+            <span style="font-size:.62rem">自營 <span style="color:#10b981">+182k</span></span>
           </div>
           <div style="display:flex;gap:5px;flex-wrap:wrap">
             <div style="background:#10b98122;border:1px solid #10b981;
@@ -1851,7 +1851,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
             <div style="background:#9ca3af22;border:1px solid #9ca3af;
                         border-radius:5px;padding:2px 7px;font-size:.65rem;
                         font-weight:700;color:#9ca3af">散戶 冷清（量縮）</div>
-            <div style="background:#ef444422;border:1px solid #ef4444;border-radius:5px;padding:2px 7px;font-size:.65rem;font-weight:700;color:#ef4444">📉 投信連賣 1 日</div>
+            <div style="background:#9ca3af22;border:1px solid #9ca3af;border-radius:5px;padding:2px 7px;font-size:.65rem;font-weight:700;color:#9ca3af">投信今日無動作</div>
           </div>
           
         </div>
@@ -1859,7 +1859,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
     </div>
   </div>
 
-  <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px"><div style="font-size:.6rem;color:#6b7280;margin-bottom:6px">💳 融資融券（散戶槓桿）</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:7px"><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融資餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">2,970</div><div style="font-size:.6rem">5日 <span style="color:#10b981">-122</span></div></div><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融券餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">9</div><div style="font-size:.6rem">5日 <span style="color:#10b981">+1</span></div></div></div><div style="font-size:.66rem;color:#10b981;font-weight:600">融資5日減少（散戶退場，籌碼沉澱）</div></div>
+  <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px"><div style="font-size:.6rem;color:#6b7280;margin-bottom:6px">💳 融資融券（散戶槓桿）</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:7px"><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融資餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">2,949</div><div style="font-size:.6rem">5日 <span style="color:#10b981">-575</span></div></div><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融券餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">10</div><div style="font-size:.6rem">5日 <span style="color:#f59e0b">-10</span></div></div></div><div style="font-size:.66rem;color:#10b981;font-weight:600">融資5日減少（散戶退場，籌碼沉澱）</div></div>
 
   <!-- 散戶情緒 -->
   <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px">
@@ -1946,7 +1946,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
               padding:12px 16px;display:flex;justify-content:space-between;align-items:center">
     <div style="font-size:.78rem;font-weight:700;color:#f1f5f9">💾 南亞科 (2408.TW)</div>
     <div style="display:flex;align-items:center;gap:6px">
-      <span id="n2_ev-updated" style="font-size:.6rem;color:#64748b">2026-12-29 13:59 更新</span>
+      <span id="n2_ev-updated" style="font-size:.6rem;color:#64748b">2026-12-29 21:59 更新</span>
       <button onclick="window.location.reload()" style="background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);color:#60a5fa;border-radius:5px;padding:2px 8px;font-size:.6rem;cursor:pointer;line-height:1.6">🔄</button>
     </div>
   </div>
@@ -2021,14 +2021,14 @@ tr:hover td{background:rgba(255,255,255,.014)}
             <th style="color:#f59e0b;padding:2px 2px;text-align:right">自營</th>
             <th style="color:#94a3b8;padding:2px 2px;text-align:right">合計</th>
           </tr>
-          <tr><td style="color:#94a3b8;padding:4px 3px">12/28</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+1106k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-64k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+81k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+1125k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/24</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-9941k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+4439k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+445k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-5056k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/23</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-10914k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+7673k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-584k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-3824k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/22</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-11611k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+9305k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+138k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-2166k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/21</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-5522k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+7812k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+1715k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+4006k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/18</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-19015k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+11645k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-450k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-7820k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/17</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-503k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+190k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+404k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+92k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/16</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-3057k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+86k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+2382k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-589k</span></td></tr>
+          <tr><td style="color:#94a3b8;padding:4px 3px">12/29</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+6345k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+97k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+1101k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+7544k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/28</td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+1106k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-64k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+81k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+1125k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/24</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-9941k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+4439k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+445k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-5056k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/23</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-10914k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+7673k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-584k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-3824k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/22</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-11611k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+9305k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+138k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-2166k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/21</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-5522k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+7812k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+1715k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+4006k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/18</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-19015k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+11645k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-450k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#ef4444">-7820k</span></td></tr><tr><td style="color:#94a3b8;padding:4px 3px">12/17</td><td style="text-align:right;padding:4px 3px"><span style="color:#ef4444">-503k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+190k</span></td><td style="text-align:right;padding:4px 3px"><span style="color:#10b981">+404k</span></td><td style="text-align:right;padding:4px 3px;font-weight:700"><span style="color:#10b981">+92k</span></td></tr>
         </table>
         <div style="margin-top:8px;padding-top:7px;border-top:1px solid #1e3050">
           <div style="font-size:.58rem;color:#6b7280;margin-bottom:4px">5日累計</div>
           <div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:6px">
-            <span style="font-size:.62rem">外資 <span style="color:#ef4444">-36879k</span></span>
-            <span style="font-size:.62rem">投信 <span style="color:#10b981">+29167k</span></span>
-            <span style="font-size:.62rem">自營 <span style="color:#10b981">+1798k</span></span>
+            <span style="font-size:.62rem">外資 <span style="color:#ef4444">-25013k</span></span>
+            <span style="font-size:.62rem">投信 <span style="color:#10b981">+21452k</span></span>
+            <span style="font-size:.62rem">自營 <span style="color:#10b981">+1184k</span></span>
           </div>
           <div style="display:flex;gap:5px;flex-wrap:wrap">
             <div style="background:#ef444422;border:1px solid #ef4444;
@@ -2037,7 +2037,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
             <div style="background:#9ca3af22;border:1px solid #9ca3af;
                         border-radius:5px;padding:2px 7px;font-size:.65rem;
                         font-weight:700;color:#9ca3af">散戶 冷清（量縮）</div>
-            <div style="background:#ef444422;border:1px solid #ef4444;border-radius:5px;padding:2px 7px;font-size:.65rem;font-weight:700;color:#ef4444">📉 投信連賣 1 日</div>
+            <div style="background:#10b98122;border:1px solid #10b981;border-radius:5px;padding:2px 7px;font-size:.65rem;font-weight:700;color:#10b981">📈 投信連買 1 日</div>
           </div>
           
         </div>
@@ -2045,7 +2045,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
     </div>
   </div>
 
-  <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px"><div style="font-size:.6rem;color:#6b7280;margin-bottom:6px">💳 融資融券（散戶槓桿）</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:7px"><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融資餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">41,409</div><div style="font-size:.6rem">5日 <span style="color:#f59e0b">+292</span></div></div><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融券餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">875</div><div style="font-size:.6rem">5日 <span style="color:#f59e0b">-33</span></div></div></div><div style="font-size:.66rem;color:#f59e0b;font-weight:600">融資5日增加（散戶追價，留意追高）</div></div>
+  <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px"><div style="font-size:.6rem;color:#6b7280;margin-bottom:6px">💳 融資融券（散戶槓桿）</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:7px"><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融資餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">40,597</div><div style="font-size:.6rem">5日 <span style="color:#f59e0b">+282</span></div></div><div style="background:#162032;border-radius:8px;padding:8px"><div style="font-size:.56rem;color:#6b7280">融券餘額（張）</div><div style="font-size:.95rem;font-weight:800;color:#e2e8f0">1,011</div><div style="font-size:.6rem">5日 <span style="color:#f59e0b">-251</span></div></div></div><div style="font-size:.66rem;color:#f59e0b;font-weight:600">融資5日增加（散戶追價，留意追高）</div></div>
 
   <!-- 散戶情緒 -->
   <div style="background:#080f1e;border-radius:10px;padding:10px;margin-bottom:10px">
@@ -2128,7 +2128,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
 <div class="card">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
     <div class="stitle" style="margin-bottom:0">💰 月月配三劍客 ETF（0056 ＋ 00878 ＋ 00919）</div>
-    <span style="font-size:.6rem;color:#475569">2026-12-29 14:00</span>
+    <span style="font-size:.6rem;color:#475569">2026-12-29 21:59</span>
   </div>
   <div style="font-size:.64rem;color:#64748b;margin-bottom:9px">
     三檔季配、除息月份錯開，一年 12 個月月月有息｜自 <b>2026-07-07</b> 起依<b>除息日</b>累計
@@ -2141,7 +2141,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
           <span style="font-size:.72rem;color:#94a3b8;font-weight:600">元大高股息</span></div>
         <div style="text-align:right">
           <span style="font-size:1.05rem;font-weight:800;color:#10b981">45.62</span>
-          <span style="font-size:.74rem;color:#10b981;margin-left:4px">+2.38%</span>
+          <span style="font-size:.74rem;color:#10b981;margin-left:4px">+2.15%</span>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;align-items:center;margin:5px 0 6px">
@@ -2150,7 +2150,7 @@ tr:hover td{background:rgba(255,255,255,.014)}
       </div>
       <div style="font-size:.68rem;color:#94a3b8;line-height:1.7">
         ⚪ 中性 — 續抱、空手等訊號<br>
-        RSI 46.0　MACD -1.24　KD 73.2/63.4　MA5/20/60 44.9/45.9/50.74<br>
+        RSI 45.9　MACD -1.23　KD 73.6/63.7　MA5/20/60 44.92/45.91/50.74<br>
         除息月 <b style="color:#cbd5e1">1、4、7、10</b>　殖利率 <b style="color:#10b981">10.82%</b>
         <span style="color:#64748b">（近12個月）</span><br>
         近幾次配息 01-22<b>0.866</b>　04-23<b>1.0</b>　07-21<b>1.35</b>　10-22<b>1.72</b><br>
@@ -2270,7 +2270,7 @@ function toggleAcc(btnEl) {
   tick(); setInterval(tick,1000);
 
   /* 新資料輪詢（每5分鐘） */
-  var SIG_AT='2026-12-29 13:58',STK_AT='2026-12-29 13:58',notified=false;
+  var SIG_AT='2026-12-29 21:58',STK_AT='2026-12-29 21:58',notified=false;
   function showBanner(){
     if(notified) return; notified=true;
     var b=document.getElementById('update-banner');
