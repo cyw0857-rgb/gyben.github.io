@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-29 00:14",
+  "generated_at": "2026-12-29 07:33",
   "mode": "morning",
   "signal_date": "2026-12-24",
   "trade_date": "2026-12-30",
   "direction": 0,
-  "total_score": -8,
+  "total_score": 1,
   "tw_score": -2,
-  "intl_score": -9,
-  "news_score": -1,
-  "psy_score": 1,
+  "intl_score": 0,
+  "news_score": -2,
+  "psy_score": 2,
   "inst_score": 2,
   "foreign_fut_net": 716,
   "foreign_cash_b": 0,
-  "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
+  "veto_msg": "RSI=38 過熱(需45~72)或過冷 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
   "tw_last_close": 38040.01953125,
@@ -413,53 +413,53 @@
     }
   ],
   "gold": {
-    "price_usd": 3609.199951171875,
-    "chg_pct": -1.028326994326728,
+    "price_usd": 3610.199951171875,
+    "chg_pct": -1.000904941144682,
     "signal": 1,
     "level": "ok",
     "warning": "黃金下跌 -1.0%，風險情緒改善 → 明日偏多 ✅",
-    "oil_usd": 79.62000274658203,
-    "oil_chg": -1.6186797895143101
+    "oil_usd": 80.12999725341797,
+    "oil_chg": -0.9885123548018191
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7393.81005859375,
-      "chg_pct": -0.4995352709473869,
-      "signal": -1,
-      "note": "-0.50%",
+      "price": 7418.97021484375,
+      "chg_pct": -0.16094836924292039,
+      "signal": 0,
+      "note": "-0.16%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 50442.328125,
-      "chg_pct": -0.191574879065749,
+      "price": 50481.921875,
+      "chg_pct": -0.11323214630489883,
       "signal": 0,
-      "note": "-0.19%",
+      "note": "-0.11%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 24960.76953125,
-      "chg_pct": -0.8987950437587494,
+      "price": 25090.630859375,
+      "chg_pct": -0.38320941334405934,
       "signal": -1,
-      "note": "-0.90%",
+      "note": "-0.38%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9644.6611328125,
-      "chg_pct": -1.0118683928617247,
-      "signal": -1,
-      "note": "-1.01%",
+      "price": 9825.07421875,
+      "chg_pct": 0.8398041592897648,
+      "signal": 1,
+      "note": "+0.84%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 16.350000381469727,
-      "chg_pct": 10.323891485502863,
+      "price": 15.430000305175781,
+      "chg_pct": 4.116063582407501,
       "signal": 1,
-      "note": "VIX=16.4(低恐慌)",
+      "note": "VIX=15.4(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -472,10 +472,10 @@
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": NaN,
-      "chg_pct": NaN,
-      "signal": 0,
-      "note": "+nan%",
+      "price": 5246.43017578125,
+      "chg_pct": 0.4401358995775223,
+      "signal": 1,
+      "note": "+0.44%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
@@ -504,46 +504,58 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.38899993896484,
-      "chg_pct": 0.31020402408488984,
+      "price": 106.4219970703125,
+      "chg_pct": 0.3413157835674664,
       "signal": -1,
-      "note": "+0.31%(偏空)",
+      "note": "+0.34%(偏空)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3609.199951171875,
-      "chg_pct": -1.028326994326728,
+      "price": 3610.199951171875,
+      "chg_pct": -1.000904941144682,
       "signal": 1,
-      "note": "-1.03%()",
+      "note": "-1.00%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 79.62000274658203,
-      "chg_pct": -1.6186797895143101,
+      "price": 80.12999725341797,
+      "chg_pct": -0.9885123548018191,
       "signal": -1,
-      "note": "-1.62%",
+      "note": "-0.99%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.01800012588501,
-      "chg_pct": -0.19888131041075519,
+      "price": 5.0360002517700195,
+      "chg_pct": 0.1591164286906514,
       "signal": 0,
-      "note": "5.02%(-0.20%)",
+      "note": "5.04%(+0.16%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 48468.7109375,
-      "chg_pct": -1.560366242064746,
+      "price": 48949.859375,
+      "chg_pct": -0.5831569238351281,
       "signal": -1,
-      "note": "-1.56%",
+      "note": "-0.58%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
+    {
+      "label": "川普動態",
+      "title": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be ‘foolish’ to r",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Opinion | Trump’s tariffs report card is even worse than you think - The Washing",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
     {
       "label": "川普動態",
       "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 - ",
@@ -552,33 +564,27 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack ",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump says ‘there could be more’ U.S. strikes against Cuba - NBC News",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports - BBC",
+      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history ",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "WATCH LIVE: Trump holds news conference after U.S. military strike on Cuba - PBS",
+      "title": "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Trump says Cuba is ‘ready to talk’ following U.S. military strikes - Politico",
+      "title": "Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited - Time Magazin",
       "sentiment": "⚪中性",
       "sent_val": 0
+    },
+    {
+      "label": "關稅/貿易",
+      "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "關稅/貿易",
@@ -588,7 +594,7 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
+      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -599,14 +605,20 @@
       "sent_val": 1
     },
     {
-      "label": "關稅/貿易",
-      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
+      "label": "台股/半導體",
+      "title": "Cathie Wood's Flagship ARK Fund Boosted Its Taiwan Semiconductor Stake 29% in Tw",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom - Yahoo ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. His",
+      "title": "Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Te",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -617,16 +629,10 @@
       "sent_val": 0
     },
     {
-      "label": "台股/半導體",
-      "title": "Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Te",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. His",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "label": "聯準會",
+      "title": "Stock Market Investors Just Got a $130 Billion Warning About President Trump's E",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
@@ -636,19 +642,13 @@
     },
     {
       "label": "聯準會",
+      "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most D",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
       "title": "The Single Biggest Force Driving Markets in 2027 - Barron's",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "AM Markets Need to Know: Trump targets Fed, Cuba strike, and more (SPX) - Seekin",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "History Says the Market Could Face Turmoil in 2027. 2 Strategies Can Turn Advers",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
