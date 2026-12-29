@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-29 21:58",
+  "generated_at": "2026-12-30 04:59",
   "mode": "morning",
-  "signal_date": "2026-12-29",
-  "trade_date": "2026-12-30",
+  "signal_date": "2026-12-28",
+  "trade_date": "2026-12-31",
   "direction": 0,
-  "total_score": 8,
-  "tw_score": 3,
-  "intl_score": 4,
-  "news_score": 1,
-  "psy_score": 1,
+  "total_score": -12,
+  "tw_score": -1,
+  "intl_score": -12,
+  "news_score": -1,
+  "psy_score": 2,
   "inst_score": -1,
   "foreign_fut_net": -3482,
   "foreign_cash_b": 0,
-  "veto_msg": "看多需: 均線連續2日多頭排列 + MACD金叉向上 → 條件不足",
+  "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38774.44140625,
-  "tw_chg_pct": 2.3873605735524217,
-  "tw_ma5": 38124.68359375,
-  "tw_ma10": 37981.7296875,
-  "tw_rsi": 49.10511194823931,
-  "tw_macd": -785.3911862236855,
-  "tw_macds": -1004.8325665647516,
-  "tw_prev_close_up": false,
-  "tw_ma5_p2": 38273.93359375,
-  "tw_ma10_p2": 37807.102734375,
-  "tw_ma20_p2": 38859.003515625,
-  "tw_ma20": 38741.748046875,
+  "tw_last_close": 37870.33984375,
+  "tw_chg_pct": -0.44605573180793723,
+  "tw_ma5": 38273.93359375,
+  "tw_ma10": 37807.102734375,
+  "tw_rsi": 45.15908076493972,
+  "tw_macd": -896.4131136204596,
+  "tw_macds": -1059.692911650018,
+  "tw_prev_close_up": true,
+  "tw_ma5_p2": 38387.34140625,
+  "tw_ma10_p2": 37701.5078125,
+  "tw_ma20_p2": 38930.8904296875,
+  "tw_ma20": 38859.003515625,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,117 +413,117 @@
     }
   ],
   "gold": {
-    "price_usd": 3606.300048828125,
-    "chg_pct": 0.08881105395757695,
-    "signal": 0,
-    "level": "neutral",
-    "warning": "黃金小幅變動 +0.1%，影響中性",
-    "oil_usd": 79.83999633789062,
-    "oil_chg": -0.06258987625463862
+    "price_usd": 3556.800048828125,
+    "chg_pct": -1.2850058997317984,
+    "signal": 1,
+    "level": "ok",
+    "warning": "黃金下跌 -1.3%，風險情緒改善 → 明日偏多 ✅",
+    "oil_usd": 78.75,
+    "oil_chg": -1.4269613197620707
   },
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7418.97021484375,
-      "chg_pct": -0.16094836924292039,
-      "signal": 0,
-      "note": "-0.16%",
+      "price": 7394.1298828125,
+      "chg_pct": -0.334821832571182,
+      "signal": -1,
+      "note": "-0.33%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 50481.921875,
-      "chg_pct": -0.11323214630489883,
+      "price": 50457.671875,
+      "chg_pct": -0.048036998393298586,
       "signal": 0,
-      "note": "-0.11%",
+      "note": "-0.05%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 25090.630859375,
-      "chg_pct": -0.38320941334405934,
+      "price": 24939.177734375,
+      "chg_pct": -0.6036242207254435,
       "signal": -1,
-      "note": "-0.38%",
+      "note": "-0.60%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9825.0703125,
-      "chg_pct": 0.8397640674312985,
-      "signal": 1,
-      "note": "+0.84%",
+      "price": 9635.5380859375,
+      "chg_pct": -1.9290673810381447,
+      "signal": -1,
+      "note": "-1.93%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 15.800000190734863,
-      "chg_pct": 2.397925328847665,
+      "price": 15.550000190734863,
+      "chg_pct": 0.777705010924917,
       "signal": 1,
-      "note": "VIX=15.8(低恐慌)",
+      "note": "VIX=15.6(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 60755.80859375,
-      "chg_pct": 1.3487504415501619,
-      "signal": 1,
-      "note": "+1.35%",
+      "price": 59947.26953125,
+      "chg_pct": -0.4942639856886556,
+      "signal": -1,
+      "note": "-0.49%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5238.43994140625,
-      "chg_pct": 1.9332235994487714,
-      "signal": 1,
-      "note": "+1.93%",
+      "price": 5139.08984375,
+      "chg_pct": -2.045968943354247,
+      "signal": -1,
+      "note": "-2.05%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22496.08984375,
-      "chg_pct": 0.5027757374145948,
-      "signal": 1,
-      "note": "+0.50%",
+      "price": 22383.55078125,
+      "chg_pct": -1.3827981819924733,
+      "signal": -1,
+      "note": "-1.38%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3562.501708984375,
-      "chg_pct": 0.24852581425781778,
+      "price": NaN,
+      "chg_pct": NaN,
       "signal": 0,
-      "note": "+0.25%",
+      "note": "+nan%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38774.44140625,
-      "chg_pct": 2.387360573552418,
-      "signal": 1,
-      "note": "+2.39%",
+      "price": 37870.33984375,
+      "chg_pct": -0.4460557318079387,
+      "signal": -1,
+      "note": "-0.45%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.4010009765625,
-      "chg_pct": 0.0009393333357712977,
-      "signal": 0,
-      "note": "+0.00%(中性)",
+      "price": 106.80000305175781,
+      "chg_pct": 0.37594127832941504,
+      "signal": -1,
+      "note": "+0.38%(偏空)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3606.300048828125,
-      "chg_pct": 0.08881105395757695,
-      "signal": 0,
-      "note": "+0.09%()",
+      "price": 3556.800048828125,
+      "chg_pct": -1.2850058997317984,
+      "signal": 1,
+      "note": "-1.29%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 79.83999633789062,
-      "chg_pct": -0.06258987625463862,
-      "signal": 0,
-      "note": "-0.06%",
+      "price": 78.75,
+      "chg_pct": -1.4269613197620707,
+      "signal": -1,
+      "note": "-1.43%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,10 +536,10 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 48261.828125,
-      "chg_pct": -1.4361333119745534,
+      "price": 47899.1484375,
+      "chg_pct": -2.1768245323033466,
       "signal": -1,
-      "note": "-1.44%",
+      "note": "-2.18%",
       "desc": "風險偏好指標"
     }
   },
@@ -552,7 +552,7 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -564,7 +564,7 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -594,15 +594,33 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
+      "title": "Canada’s economy appears to be withstanding U.S. trade war, but at a cost: exper",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "關稅/貿易",
-      "title": "Bargaining With a Giant: Lessons from Canada’s Trade Fight with the United State",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14? - The Motley Fool",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Is Taiwan Semiconductor Manufacturing (NYSE:TSM) Cheap As Fair Value Sits Above ",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14? - The Globe and Mail",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "台股/半導體",
@@ -611,28 +629,10 @@
       "sent_val": 1
     },
     {
-      "label": "台股/半導體",
-      "title": "Cathie Wood's Flagship ARK Fund Boosted Its Taiwan Semiconductor Stake 29% in Tw",
+      "label": "聯準會",
+      "title": "Stock Market Today: Treasury Yields Rise, Stocks Slip - WSJ",
       "sentiment": "✅偏多",
       "sent_val": 1
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. His",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom - Yahoo ",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap - Bloomberg.com",
-      "sentiment": "⚪中性",
-      "sent_val": 0
     },
     {
       "label": "聯準會",
@@ -642,13 +642,13 @@
     },
     {
       "label": "聯準會",
-      "title": "Why Goldman isn’t sweating one of the stock market’s biggest hurdles heading int",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "The Fed could become the biggest risk to the stock market in 2027 - Yahoo Financ",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "The Single Biggest Force Driving Markets in 2027 - Barron's",
+      "title": "Investors Are Getting Ready for Two Rate Hikes in First Quarter - WSJ",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
