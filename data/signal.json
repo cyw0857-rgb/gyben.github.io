@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-30 22:14",
+  "generated_at": "2026-12-31 06:08",
   "mode": "morning",
-  "signal_date": "2026-12-30",
-  "trade_date": "2026-12-31",
+  "signal_date": "2026-12-29",
+  "trade_date": "2027-01-01",
   "direction": 0,
-  "total_score": -7,
-  "tw_score": 1,
-  "intl_score": -7,
+  "total_score": -5,
+  "tw_score": 3,
+  "intl_score": -6,
   "news_score": -2,
-  "psy_score": 1,
+  "psy_score": 0,
   "inst_score": 0,
   "foreign_fut_net": -2391,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(+1) vs 國際(-7) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(+3) vs 國際(-6) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 39075.91015625,
-  "tw_chg_pct": 0.7774934700965241,
-  "tw_ma5": 38206.36796875,
-  "tw_ma10": 38279.11484375,
-  "tw_rsi": 51.96462152024403,
-  "tw_macd": -665.4176942297854,
-  "tw_macds": -936.9605389867013,
-  "tw_prev_close_up": true,
-  "tw_ma5_p2": 38124.68359375,
-  "tw_ma10_p2": 37981.7296875,
-  "tw_ma20_p2": 38741.748046875,
-  "tw_ma20": 38618.5416015625,
+  "tw_last_close": 38774.44140625,
+  "tw_chg_pct": 2.3873605735524217,
+  "tw_ma5": 38124.68359375,
+  "tw_ma10": 37981.7296875,
+  "tw_rsi": 49.10511194823931,
+  "tw_macd": -785.4004911115189,
+  "tw_macds": -1004.8462501759302,
+  "tw_prev_close_up": false,
+  "tw_ma5_p2": 38273.93359375,
+  "tw_ma10_p2": 37807.102734375,
+  "tw_ma20_p2": 38859.003515625,
+  "tw_ma20": 38741.748046875,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -412,149 +412,131 @@
       "win": false
     }
   ],
-  "gold": {
-    "price_usd": 3556.300048828125,
-    "chg_pct": -0.22164587991626528,
-    "signal": 0,
-    "level": "neutral",
-    "warning": "黃金小幅變動 -0.2%，影響中性",
-    "oil_usd": 77.11000061035156,
-    "oil_chg": -2.3058402227129773
-  },
+  "gold": {},
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7393.39990234375,
-      "chg_pct": -0.344661209837982,
+      "price": 7331.43994140625,
+      "chg_pct": -0.8380442253347928,
       "signal": -1,
-      "note": "-0.34%",
+      "note": "-0.84%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 50455.94140625,
-      "chg_pct": -0.05146489631343893,
-      "signal": 0,
-      "note": "-0.05%",
+      "price": 49962.51171875,
+      "chg_pct": -0.977941692787202,
+      "signal": -1,
+      "note": "-0.98%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 24936.330078125,
-      "chg_pct": -0.6149737011986935,
+      "price": 24729.818359375,
+      "chg_pct": -0.8281560201641666,
       "signal": -1,
-      "note": "-0.61%",
+      "note": "-0.83%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9634.7998046875,
-      "chg_pct": -1.936581640239534,
+      "price": 9491.3505859375,
+      "chg_pct": -1.4888655878476005,
       "signal": -1,
-      "note": "-1.94%",
+      "note": "-1.49%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 15.600000381469727,
-      "chg_pct": 0.32154463100685254,
+      "price": 16.81999969482422,
+      "chg_pct": 8.167199283033177,
       "signal": 1,
-      "note": "VIX=15.6(低恐慌)",
+      "note": "VIX=16.8(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
       "category": "亞股",
-      "price": 61060.4609375,
-      "chg_pct": 0.5014373947141242,
+      "price": 60755.80859375,
+      "chg_pct": 1.3487504415501619,
       "signal": 1,
-      "note": "+0.50%",
+      "note": "+1.35%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5177.7998046875,
-      "chg_pct": -1.1575991592350157,
-      "signal": -1,
-      "note": "-1.16%",
+      "price": NaN,
+      "chg_pct": NaN,
+      "signal": 0,
+      "note": "+nan%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22723.810546875,
-      "chg_pct": 1.0122679305900208,
+      "price": 22496.08984375,
+      "chg_pct": 0.5027757374145948,
       "signal": 1,
-      "note": "+1.01%",
+      "note": "+0.50%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3583.568603515625,
-      "chg_pct": 0.5913442481665306,
-      "signal": 1,
-      "note": "+0.59%",
+      "price": NaN,
+      "chg_pct": NaN,
+      "signal": 0,
+      "note": "+nan%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 39075.91015625,
-      "chg_pct": 0.7774934700965329,
+      "price": 38774.44140625,
+      "chg_pct": 2.387360573552418,
       "signal": 1,
-      "note": "+0.78%",
+      "note": "+2.39%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.86199951171875,
-      "chg_pct": 0.04868640980585437,
+      "price": 106.97899627685547,
+      "chg_pct": 0.15822368890984156,
       "signal": 0,
-      "note": "+0.05%(中性)",
+      "note": "+0.16%(中性)",
       "desc": "強美元→外資匯出"
-    },
-    "黃金": {
-      "category": "商品",
-      "price": 3556.300048828125,
-      "chg_pct": -0.22164587991626528,
-      "signal": 0,
-      "note": "-0.22%()",
-      "desc": "避險情緒指標"
-    },
-    "原油": {
-      "category": "商品",
-      "price": 77.11000061035156,
-      "chg_pct": -2.3058402227129773,
-      "signal": -1,
-      "note": "-2.31%",
-      "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.072000026702881,
-      "chg_pct": 0.15797584514770183,
+      "price": 5.056000232696533,
+      "chg_pct": -0.15797584514770183,
       "signal": 0,
-      "note": "5.07%(+0.16%)",
+      "note": "5.06%(-0.16%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 48777.73046875,
-      "chg_pct": 1.550290701362375,
+      "price": 49038.328125,
+      "chg_pct": 2.0928286073692055,
       "signal": 1,
-      "note": "+1.55%",
+      "note": "+2.09%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's E",
+      "title": "Looking back: The lasting effects of Trump's tariff war with China - NPR",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "川普動態",
+      "title": "Judge says paid access to Trump's social media posts likely unconstitutional - R",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Exclusive: Trump warns chip bill could lead to World War III - Axios",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "川普動態",
@@ -564,25 +546,25 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief conde",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes - BBC",
+      "title": "Trump formally informs Congress of Cuba strikes - The Hill",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Cuban Drones Photos Posted by Trump Don’t Indicate Immediate Security Risk, Weap",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "title": "As Democrats vow to investigate Trump, here’s what Congress can and can’t do - P",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "關稅/貿易",
-      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
+      "title": "Trade Wars Accelerate the Eclipse of Modern Economic Growth - China-US Focus",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "關稅/貿易",
+      "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War - The New Yo",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -594,27 +576,27 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "Trump’s trade war with Canada grows increasingly costly as Section 338 tariffs h",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "關稅/貿易",
-      "title": "Taxes, tariffs and trade wars in the global economy - Nature",
+      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "台股/半導體",
-      "title": "TSMC: Beware The Cracks In Taiwan’s Silicon Shield (NYSE:TSM) - Seeking Alpha",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "台股/半導體",
-      "title": "Taiwan shares end up as TSMC recoups losses but turnover thin - Focus Taiwan",
+      "title": "What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Cape",
       "sentiment": "⚪中性",
       "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Taiwan Semiconductor capex could reach $80B in 2027, Wedbush says (TSM) - Seekin",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "'Almost All Chips Are Made in China (Taiwan!),' Says Donald Trump. TSMC Is Up 14",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "台股/半導體",
@@ -623,32 +605,26 @@
       "sent_val": 0
     },
     {
-      "label": "台股/半導體",
-      "title": "Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland ",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "label": "聯準會",
+      "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day ",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Stock Market Today: Dow Wavers Ahead Of Fed Minutes; Amazon, Meta, SpaceX Near B",
+      "title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 202",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Tra",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - T",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks yea",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "World stocks, dollar steady ahead of Fed minutes - Reuters",
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes",
       "sentiment": "⚪中性",
       "sent_val": 0
     }
