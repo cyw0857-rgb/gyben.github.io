@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30 20:42",
+  "generated_at": "2026-12-30 22:14",
   "mode": "morning",
   "signal_date": "2026-12-30",
   "trade_date": "2026-12-31",
   "direction": 0,
-  "total_score": -5,
+  "total_score": -7,
   "tw_score": 1,
   "intl_score": -7,
-  "news_score": 0,
+  "news_score": -2,
   "psy_score": 1,
   "inst_score": 0,
   "foreign_fut_net": -2391,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3540.800048828125,
-    "chg_pct": -0.6565260833937315,
+    "price_usd": 3556.300048828125,
+    "chg_pct": -0.22164587991626528,
     "signal": 0,
     "level": "neutral",
-    "warning": "黃金小幅變動 -0.7%，影響中性",
-    "oil_usd": 76.77999877929688,
-    "oil_chg": -2.7239345211784083
+    "warning": "黃金小幅變動 -0.2%，影響中性",
+    "oil_usd": 77.11000061035156,
+    "oil_chg": -2.3058402227129773
   },
   "intl_data": {
     "S&P500": {
@@ -456,8 +456,8 @@
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 15.579999923706055,
-      "chg_pct": 0.1929243254226203,
+      "price": 15.600000381469727,
+      "chg_pct": 0.32154463100685254,
       "signal": 1,
       "note": "VIX=15.6(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
@@ -504,44 +504,153 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.91600036621094,
-      "chg_pct": 0.09924427491821311,
+      "price": 106.86199951171875,
+      "chg_pct": 0.04868640980585437,
       "signal": 0,
-      "note": "+0.10%(中性)",
+      "note": "+0.05%(中性)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3540.39990234375,
-      "chg_pct": -0.6677529082031375,
-      "signal": 1,
-      "note": "-0.67%()",
+      "price": 3556.300048828125,
+      "chg_pct": -0.22164587991626528,
+      "signal": 0,
+      "note": "-0.22%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 76.83999633789062,
-      "chg_pct": -2.6479208909215037,
+      "price": 77.11000061035156,
+      "chg_pct": -2.3058402227129773,
       "signal": -1,
-      "note": "-2.65%",
+      "note": "-2.31%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.064000129699707,
-      "chg_pct": 0.5560038923397093,
+      "price": 5.072000026702881,
+      "chg_pct": 0.15797584514770183,
       "signal": 0,
-      "note": "5.06%(+0.56%)",
+      "note": "5.07%(+0.16%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 48670.98828125,
-      "chg_pct": 1.3280642864276149,
+      "price": 48777.73046875,
+      "chg_pct": 1.550290701362375,
       "signal": 1,
-      "note": "+1.33%",
+      "note": "+1.55%",
       "desc": "風險偏好指標"
     }
   },
-  "news": []
+  "news": [
+    {
+      "label": "川普動態",
+      "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's E",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Exclusive: Trump warns chip bill could lead to World War III - Axios",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says Rubio having ‘extremely good talks’ with Cuba in wake of US strikes -",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief conde",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes - BBC",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Cuban Drones Photos Posted by Trump Don’t Indicate Immediate Security Risk, Weap",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "關稅/貿易",
+      "title": "Tracking the Impact of the Trump Tariffs & Trade War - Tax Foundation",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "關稅/貿易",
+      "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "關稅/貿易",
+      "title": "Trump’s trade war with Canada grows increasingly costly as Section 338 tariffs h",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "關稅/貿易",
+      "title": "Taxes, tariffs and trade wars in the global economy - Nature",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "台股/半導體",
+      "title": "TSMC: Beware The Cracks In Taiwan’s Silicon Shield (NYSE:TSM) - Seeking Alpha",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Taiwan shares end up as TSMC recoups losses but turnover thin - Focus Taiwan",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14? - The Motley Fool",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "聯準會",
+      "title": "Stock Market Today: Dow Wavers Ahead Of Fed Minutes; Amazon, Meta, SpaceX Near B",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Tra",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "聯準會",
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks yea",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "World stocks, dollar steady ahead of Fed minutes - Reuters",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    }
+  ]
 }
