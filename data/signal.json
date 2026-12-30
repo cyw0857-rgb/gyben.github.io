@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-30 10:19",
+  "generated_at": "2026-12-30 12:59",
   "mode": "morning",
   "signal_date": "2026-12-30",
   "trade_date": "2026-12-31",
   "direction": 0,
-  "total_score": -5,
-  "tw_score": 0,
-  "intl_score": -6,
+  "total_score": -6,
+  "tw_score": 1,
+  "intl_score": -8,
   "news_score": -1,
   "psy_score": 2,
   "inst_score": -1,
   "foreign_fut_net": -3482,
   "foreign_cash_b": 0,
-  "veto_msg": "看空需: 均線連續2日空頭排列 + MACD死叉向下 → 條件不足",
+  "veto_msg": "台灣技術(+1) vs 國際(-8) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38596.5390625,
-  "tw_chg_pct": 1.9175936148084327,
-  "tw_ma5": 38089.103125,
-  "tw_ma10": 37963.939453125,
-  "tw_rsi": 48.29152873858945,
-  "tw_macd": -799.5921310687845,
-  "tw_macds": -1007.6845781673833,
-  "tw_prev_close_up": false,
-  "tw_ma5_p2": 38273.93359375,
-  "tw_ma10_p2": 37807.102734375,
-  "tw_ma20_p2": 38859.003515625,
-  "tw_ma20": 38732.8529296875,
+  "tw_last_close": 38786.26171875,
+  "tw_chg_pct": 0.030484804090802342,
+  "tw_ma5": 38148.43828125,
+  "tw_ma10": 38250.15,
+  "tw_rsi": 50.69690497384537,
+  "tw_macd": -688.5235524918899,
+  "tw_macds": -941.5817106391222,
+  "tw_prev_close_up": true,
+  "tw_ma5_p2": 38124.68359375,
+  "tw_ma10_p2": 37981.7296875,
+  "tw_ma20_p2": 38741.748046875,
+  "tw_ma20": 38604.0591796875,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -413,13 +413,13 @@
     }
   ],
   "gold": {
-    "price_usd": 3557.10009765625,
-    "chg_pct": -1.276678381206288,
+    "price_usd": 3561.699951171875,
+    "chg_pct": -1.1490146085951103,
     "signal": 1,
     "level": "ok",
-    "warning": "黃金下跌 -1.3%，風險情緒改善 → 明日偏多 ✅",
-    "oil_usd": 78.2300033569336,
-    "oil_chg": -2.0778521033884676
+    "warning": "黃金下跌 -1.1%，風險情緒改善 → 明日偏多 ✅",
+    "oil_usd": 77.9800033569336,
+    "oil_chg": -2.3907823849130323
   },
   "intl_data": {
     "S&P500": {
@@ -432,8 +432,8 @@
     },
     "道瓊": {
       "category": "美股",
-      "price": 50455.94140625,
-      "chg_pct": -0.05146489631343893,
+      "price": 50455.8984375,
+      "chg_pct": -0.05155001341755077,
       "signal": 0,
       "note": "-0.05%",
       "desc": "藍籌股風向球"
@@ -464,66 +464,66 @@
     },
     "日經225": {
       "category": "亞股",
-      "price": 61057.16015625,
-      "chg_pct": 1.8514448342328977,
+      "price": 60961.62109375,
+      "chg_pct": 0.33875361840081264,
       "signal": 1,
-      "note": "+1.85%",
+      "note": "+0.34%",
       "desc": "亞股風向球"
     },
     "韓KOSPI": {
       "category": "亞股",
-      "price": 5165.2099609375,
-      "chg_pct": 0.5082634859802357,
-      "signal": 1,
-      "note": "+0.51%",
+      "price": 5144.259765625,
+      "chg_pct": -1.7978668617887696,
+      "signal": -1,
+      "note": "-1.80%",
       "desc": "半導體競爭對手"
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22569.2890625,
-      "chg_pct": 0.8297981096260525,
+      "price": 22709.029296875,
+      "chg_pct": 0.9465620674704059,
       "signal": 1,
-      "note": "+0.83%",
+      "note": "+0.95%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3557.806396484375,
-      "chg_pct": 0.1164000793633782,
+      "price": 3557.791259765625,
+      "chg_pct": -0.13222991654061594,
       "signal": 0,
-      "note": "+0.12%",
+      "note": "-0.13%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38596.12109375,
-      "chg_pct": 1.9164899311559271,
-      "signal": 1,
-      "note": "+1.92%",
+      "price": 38788.71875,
+      "chg_pct": 0.03682153303103073,
+      "signal": 0,
+      "note": "+0.04%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 106.78600311279297,
-      "chg_pct": 0.36278344114513766,
+      "price": 106.74700164794922,
+      "chg_pct": 0.32612792959961956,
       "signal": -1,
-      "note": "+0.36%(偏空)",
+      "note": "+0.33%(偏空)",
       "desc": "強美元→外資匯出"
     },
     "黃金": {
       "category": "商品",
-      "price": 3557.10009765625,
-      "chg_pct": -1.276678381206288,
+      "price": 3561.699951171875,
+      "chg_pct": -1.1490146085951103,
       "signal": 1,
-      "note": "-1.28%()",
+      "note": "-1.15%()",
       "desc": "避險情緒指標"
     },
     "原油": {
       "category": "商品",
-      "price": 78.2300033569336,
-      "chg_pct": -2.0778521033884676,
+      "price": 77.9800033569336,
+      "chg_pct": -2.3907823849130323,
       "signal": -1,
-      "note": "-2.08%",
+      "note": "-2.39%",
       "desc": "油漲→通膨預期"
     },
     "美債10Y": {
@@ -536,47 +536,47 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 48196.01953125,
-      "chg_pct": -1.5705324782162782,
+      "price": 47872.6484375,
+      "chg_pct": -2.2309447877662696,
       "signal": -1,
-      "note": "-1.57%",
+      "note": "-2.23%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Trump says he'll sign chips export bill after announcing extension of trade truc",
+      "title": "Opinion | Mark Kelly: Time to Stop This Reckless President - The New York Times",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns Am",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "川普動態",
-      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
+      "title": "Taiwan pushes back against Trump’s suggestions the island is part of China - PBS",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
     {
       "label": "川普動態",
-      "title": "Trump says US will extend trade truce with China - Al Jazeera",
+      "title": "Judge says Trump likely violating Constitution by charging for early access to p",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump says US to extend trade truce with China - Politico",
+      "title": "Judge says paid access to Trump's social media posts likely unconstitutional - R",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Trump says US will extend trade truce with China - Reuters",
+      "title": "Trump hails 'extremely good' Cuba talks as world warns against more strikes - AF",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -606,12 +606,6 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14? - Nasdaq",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
       "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14? - The Motley Fool",
       "sentiment": "⚪中性",
       "sent_val": 0
@@ -624,15 +618,27 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14? - The Globe and Mail",
+      "title": "Taiwan Stock Market May See Renewed Selling Pressure On Wednesday - Nasdaq",
       "sentiment": "⚪中性",
       "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Taiwan pushes back against Trump’s suggestions the island is part of China - PBS",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "聯準會",
       "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live up",
       "sentiment": "✅偏多",
       "sent_val": 1
+    },
+    {
+      "label": "聯準會",
+      "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rat",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
@@ -645,12 +651,6 @@
       "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks yea",
       "sentiment": "⚪中性",
       "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "The Fed could become the biggest risk to the stock market in 2027 - Yahoo Financ",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
     }
   ]
 }
