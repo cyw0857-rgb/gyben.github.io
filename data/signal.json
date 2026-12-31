@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-31 22:49",
+  "generated_at": "2027-01-01 04:43",
   "mode": "morning",
-  "signal_date": "2026-12-31",
-  "trade_date": "2027-01-01",
+  "signal_date": "2026-12-30",
+  "trade_date": "2027-01-04",
   "direction": 0,
-  "total_score": -5,
-  "tw_score": 3,
+  "total_score": -7,
+  "tw_score": 1,
   "intl_score": -8,
   "news_score": -2,
   "psy_score": 1,
   "inst_score": 1,
   "foreign_fut_net": 1547,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(+3) vs 國際(-8) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(+1) vs 國際(-8) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38835.26953125,
-  "tw_chg_pct": -0.6158285860464074,
-  "tw_ma5": 38519.19609375,
-  "tw_ma10": 38475.98984375,
-  "tw_rsi": 49.80081201803344,
-  "tw_macd": -583.0273739466065,
-  "tw_macds": -866.1739059786823,
+  "tw_last_close": 39075.91015625,
+  "tw_chg_pct": 0.7774934700965241,
+  "tw_ma5": 38206.36796875,
+  "tw_ma10": 38279.11484375,
+  "tw_rsi": 51.96462152024403,
+  "tw_macd": -665.4176942297854,
+  "tw_macds": -936.9605389867013,
   "tw_prev_close_up": true,
-  "tw_ma5_p2": 38206.36796875,
-  "tw_ma10_p2": 38279.11484375,
-  "tw_ma20_p2": 38618.5416015625,
-  "tw_ma20": 38497.7044921875,
+  "tw_ma5_p2": 38124.68359375,
+  "tw_ma10_p2": 37981.7296875,
+  "tw_ma20_p2": 38741.748046875,
+  "tw_ma20": 38618.5416015625,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -416,42 +416,42 @@
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7290.2001953125,
-      "chg_pct": -0.562505407168892,
+      "price": 7259.64013671875,
+      "chg_pct": -0.9793411016298664,
       "signal": -1,
-      "note": "-0.56%",
+      "note": "-0.98%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 49657.9296875,
-      "chg_pct": -0.6096211354716501,
+      "price": 49494.46875,
+      "chg_pct": -0.9367883091721192,
       "signal": -1,
-      "note": "-0.61%",
+      "note": "-0.94%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 24559.48828125,
-      "chg_pct": -0.6887718111073518,
+      "price": 24464.5234375,
+      "chg_pct": -1.0727812480946428,
       "signal": -1,
-      "note": "-0.69%",
+      "note": "-1.07%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9395.38671875,
-      "chg_pct": -1.0110563257538576,
+      "price": 9312.4228515625,
+      "chg_pct": -1.8851561176902243,
       "signal": -1,
-      "note": "-1.01%",
+      "note": "-1.89%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 17.709999084472656,
-      "chg_pct": 5.291316324591281,
+      "price": 17.8700008392334,
+      "chg_pct": 6.242575288109439,
       "signal": 1,
-      "note": "VIX=17.7(低恐慌)",
+      "note": "VIX=17.9(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -472,59 +472,71 @@
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22773.48046875,
-      "chg_pct": 0.21858095398454486,
-      "signal": 0,
-      "note": "+0.22%",
+      "price": 22723.810546875,
+      "chg_pct": 1.0122679305900208,
+      "signal": 1,
+      "note": "+1.01%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": 3610.9716796875,
-      "chg_pct": 0.7646730728131373,
-      "signal": 1,
-      "note": "+0.76%",
+      "price": NaN,
+      "chg_pct": NaN,
+      "signal": 0,
+      "note": "+nan%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38835.26953125,
-      "chg_pct": -0.6158285860464103,
-      "signal": -1,
-      "note": "-0.62%",
+      "price": 39075.91015625,
+      "chg_pct": 0.7774934700965329,
+      "signal": 1,
+      "note": "+0.78%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
       "category": "外匯",
-      "price": 107.16999816894531,
-      "chg_pct": 0.1588767934068341,
-      "signal": 0,
-      "note": "+0.16%(中性)",
+      "price": 107.46800231933594,
+      "chg_pct": 0.43738534517377337,
+      "signal": -1,
+      "note": "+0.44%(偏空)",
       "desc": "強美元→外資匯出"
     },
     "美債10Y": {
       "category": "債券",
-      "price": 5.175000190734863,
-      "chg_pct": 2.353638302244766,
+      "price": 5.199999809265137,
+      "chg_pct": 2.8480927599127845,
       "signal": 0,
-      "note": "5.18%(+2.35%)",
+      "note": "5.20%(+2.85%)",
       "desc": "殖利率高→股市壓力"
     },
     "比特幣": {
       "category": "加密",
-      "price": 50761.78125,
-      "chg_pct": 1.6491945513908597,
-      "signal": 1,
-      "note": "+1.65%",
+      "price": 49184.69921875,
+      "chg_pct": -1.508872684833912,
+      "signal": -1,
+      "note": "-1.51%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
+      "title": "Trump meets with national security team to weigh fresh strikes on Iran - Axios",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "川普動態",
       "title": "Trump Weighs New Round of Major Strikes Against Iran - The New York Times",
       "sentiment": "✅偏多",
       "sent_val": 1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026 -",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "川普動態",
@@ -534,27 +546,15 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump hits refined copper imports with 15% tariff - Reuters",
+      "title": "Trump's 50% tariffs on Canadian auto and steel goods set to take effect Jan. 1 -",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "川普動態",
-      "title": "What Trump Wants From Cuba - The Atlantic",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump shocks markets with new copper tariffs, causing prices to surge - NBC News",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing ",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "關稅/貿易",
@@ -588,6 +588,12 @@
     },
     {
       "label": "台股/半導體",
+      "title": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Followin",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "台股/半導體",
       "title": "TSMC’s Arizona insurance policy comes with a high premium - East Asia Forum",
       "sentiment": "⚪中性",
       "sent_val": 0
@@ -599,34 +605,28 @@
       "sent_val": 1
     },
     {
-      "label": "台股/半導體",
-      "title": "What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Cape",
+      "label": "聯準會",
+      "title": "Dow tumbles nearly 500 points in final session of the year, S&P 500's 2026 gain ",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "聯準會",
+      "title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 202",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "聯準會",
-      "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Ar",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "More rate hikes could be in the Fed's future for 2027 - Yahoo Finance",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Wall Street's last test of 2026 - CNBC",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg",
+      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 202",
       "sentiment": "⚠️偏空",
       "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks - Reute",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
