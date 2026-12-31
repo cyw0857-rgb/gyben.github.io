@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-31 09:12",
+  "generated_at": "2026-12-31 10:00",
   "mode": "morning",
-  "signal_date": "2026-12-29",
+  "signal_date": "2026-12-31",
   "trade_date": "2027-01-01",
   "direction": 0,
-  "total_score": -5,
-  "tw_score": 3,
+  "total_score": -7,
+  "tw_score": 1,
   "intl_score": -6,
   "news_score": -2,
   "psy_score": 0,
   "inst_score": 0,
   "foreign_fut_net": -2391,
   "foreign_cash_b": 0,
-  "veto_msg": "台灣技術(+3) vs 國際(-6) 方向相反 → 觀望",
+  "veto_msg": "台灣技術(+1) vs 國際(-6) 方向相反 → 觀望",
   "threshold": 6,
   "threshold_reason": "近5筆勝率40% → 正常門檻 ±6",
-  "tw_last_close": 38774.44140625,
-  "tw_chg_pct": 2.3873605735524217,
-  "tw_ma5": 38124.68359375,
-  "tw_ma10": 37981.7296875,
-  "tw_rsi": 49.10511194823931,
-  "tw_macd": -785.4004911115189,
-  "tw_macds": -1004.8462501759302,
-  "tw_prev_close_up": false,
-  "tw_ma5_p2": 38273.93359375,
-  "tw_ma10_p2": 37807.102734375,
-  "tw_ma20_p2": 38859.003515625,
-  "tw_ma20": 38741.748046875,
+  "tw_last_close": 38708.94140625,
+  "tw_chg_pct": -0.16892570885480573,
+  "tw_ma5": 38132.97421875,
+  "tw_ma10": 38242.41796875,
+  "tw_rsi": 50.342975562260676,
+  "tw_macd": -694.69155462864,
+  "tw_macds": -942.8153110664723,
+  "tw_prev_close_up": true,
+  "tw_ma5_p2": 38124.68359375,
+  "tw_ma10_p2": 37981.7296875,
+  "tw_ma20_p2": 38741.748046875,
+  "tw_ma20": 38600.1931640625,
   "stats_real": {
     "total": 22,
     "wins": 12,
@@ -472,26 +472,26 @@
     },
     "恒生指數": {
       "category": "亞股",
-      "price": 22496.08984375,
-      "chg_pct": 0.5027757374145948,
+      "price": 22640.390625,
+      "chg_pct": 0.6414482794666226,
       "signal": 1,
-      "note": "+0.50%",
+      "note": "+0.64%",
       "desc": "港股/中概股連動"
     },
     "上證指數": {
       "category": "A股",
-      "price": NaN,
-      "chg_pct": NaN,
-      "signal": 0,
-      "note": "+nan%",
+      "price": 3584.43359375,
+      "chg_pct": 0.615624662486479,
+      "signal": 1,
+      "note": "+0.62%",
       "desc": "中國市場情緒"
     },
     "台股加權": {
       "category": "台股",
-      "price": 38774.44140625,
-      "chg_pct": 2.387360573552418,
-      "signal": 1,
-      "note": "+2.39%",
+      "price": 38708.1015625,
+      "chg_pct": -0.1710916813860451,
+      "signal": 0,
+      "note": "-0.17%",
       "desc": "台股現貨參考"
     },
     "美元指數": {
@@ -512,23 +512,23 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 51476.01171875,
-      "chg_pct": 7.167838764757489,
+      "price": 50755.4609375,
+      "chg_pct": 5.667725073573973,
       "signal": 1,
-      "note": "+7.17%",
+      "note": "+5.67%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Trump says the US made billions in Venezuela. Is Cuba next? - Al Jazeera",
+      "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decis",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to ",
+      "title": "Trump says the US made billions in Venezuela. Is Cuba next? - Al Jazeera",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -546,13 +546,13 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say - Reuters",
+      "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba' - Reute",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's E",
+      "title": "In Repudiating Trump’s Attack on Cuba, Mexico Is Done Making Nice With the US - ",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -581,6 +581,30 @@
       "sent_val": -1
     },
     {
+      "label": "台股/半導體",
+      "title": "Taiwan Semiconductor Manufacturing Co (ADR) (NYSE:TSM) Share Price | RNS News, Q",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Cape",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Taiwan Semiconductor capex could reach $80B in 2027, Wedbush says (TSM) - Seekin",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
+      "label": "台股/半導體",
+      "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14? - The Motley Fool",
+      "sentiment": "⚪中性",
+      "sent_val": 0
+    },
+    {
       "label": "聯準會",
       "title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 202",
       "sentiment": "⚪中性",
@@ -588,21 +612,21 @@
     },
     {
       "label": "聯準會",
-      "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes - WSJ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Stock Market Today: Dow closes down by nearly 500 points, S&P 500 and Nasdaq als",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of ",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "聯準會",
-      "title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 202",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     }
   ]
 }
