@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01 13:26",
+  "generated_at": "2027-01-01 21:53",
   "mode": "morning",
   "signal_date": "2026-12-31",
   "trade_date": "2027-01-04",
   "direction": 0,
-  "total_score": -5,
+  "total_score": -6,
   "tw_score": 3,
   "intl_score": -9,
-  "news_score": 0,
+  "news_score": -1,
   "psy_score": 1,
   "inst_score": 0,
   "foreign_fut_net": 0,
@@ -512,17 +512,29 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 49080.4609375,
-      "chg_pct": -1.7176072301860583,
-      "signal": -1,
-      "note": "-1.72%",
+      "price": 49484.1796875,
+      "chg_pct": 0.32640264277323927,
+      "signal": 1,
+      "note": "+0.33%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump says he'll sign chips export bill after announcing extension of trade truc",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "川普動態",
+      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
@@ -534,25 +546,13 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump Says US, India Nearing Trade Agreement Ahead of G20 - Bloomberg.com",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - ",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
     {
       "label": "川普動態",
-      "title": "US raises tariffs on Canadian autos from 25 to 35 percent - Al Jazeera",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
-    },
-    {
-      "label": "川普動態",
       "title": "Trump says US to extend trade truce with China - Politico",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "川普動態",
-      "title": "Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -564,7 +564,13 @@
     },
     {
       "label": "關稅/貿易",
-      "title": "U.S. raises tariff on Canadian autos, intensifying trade war - The Japan Times",
+      "title": "US raises tariff on Canadian autos, intensifying trade war By Reuters - Investin",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "關稅/貿易",
+      "title": "U.S intensifies trade war with Canada, raises tariff on automobiles - Peoples Ga",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -575,10 +581,10 @@
       "sent_val": 0
     },
     {
-      "label": "關稅/貿易",
-      "title": "The Abject Failure of the US–Canada Trade War - Intereconomics | Review of Europ",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "label": "台股/半導體",
+      "title": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai - Focus Taiwan",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "台股/半導體",
@@ -588,31 +594,13 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a ",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "台股/半導體",
       "title": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone - Seeking Alp",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
     {
       "label": "台股/半導體",
-      "title": "TSMC’s Arizona insurance policy comes with a high premium - East Asia Forum",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a tu",
-      "sentiment": "⚪中性",
-      "sent_val": 0
-    },
-    {
-      "label": "聯準會",
-      "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Ar",
+      "title": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a ",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
@@ -624,7 +612,19 @@
     },
     {
       "label": "聯準會",
-      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
+      "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "聯準會",
+      "title": "Fed Rate Cuts Could be the Big Surprise of 2027 - Barron's",
+      "sentiment": "✅偏多",
+      "sent_val": 1
+    },
+    {
+      "label": "聯準會",
+      "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘s",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     }
