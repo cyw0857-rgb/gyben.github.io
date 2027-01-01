@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01 04:43",
+  "generated_at": "2027-01-01 09:40",
   "mode": "morning",
   "signal_date": "2026-12-30",
   "trade_date": "2027-01-04",
   "direction": 0,
-  "total_score": -7,
+  "total_score": -8,
   "tw_score": 1,
   "intl_score": -8,
   "news_score": -2,
   "psy_score": 1,
-  "inst_score": 1,
-  "foreign_fut_net": 1547,
+  "inst_score": 0,
+  "foreign_fut_net": 0,
   "foreign_cash_b": 0,
   "veto_msg": "台灣技術(+1) vs 國際(-8) 方向相反 → 觀望",
   "threshold": 6,
@@ -416,42 +416,42 @@
   "intl_data": {
     "S&P500": {
       "category": "美股",
-      "price": 7259.64013671875,
-      "chg_pct": -0.9793411016298664,
+      "price": 7265.60986328125,
+      "chg_pct": -0.8979147159510533,
       "signal": -1,
-      "note": "-0.98%",
+      "note": "-0.90%",
       "desc": "美股漲→台股漲"
     },
     "道瓊": {
       "category": "美股",
-      "price": 49494.46875,
-      "chg_pct": -0.9367883091721192,
+      "price": 49520.78125,
+      "chg_pct": -0.8841238231508421,
       "signal": -1,
-      "note": "-0.94%",
+      "note": "-0.88%",
       "desc": "藍籌股風向球"
     },
     "NASDAQ": {
       "category": "美股",
-      "price": 24464.5234375,
-      "chg_pct": -1.0727812480946428,
+      "price": 24493.16796875,
+      "chg_pct": -0.9569513274238434,
       "signal": -1,
-      "note": "-1.07%",
+      "note": "-0.96%",
       "desc": "科技股連動"
     },
     "費城半導體": {
       "category": "半導體",
-      "price": 9312.4228515625,
-      "chg_pct": -1.8851561176902243,
+      "price": 9339.9208984375,
+      "chg_pct": -1.5954391858869845,
       "signal": -1,
-      "note": "-1.89%",
+      "note": "-1.60%",
       "desc": "對台股影響最大"
     },
     "VIX恐慌": {
       "category": "情緒",
-      "price": 17.8700008392334,
-      "chg_pct": 6.242575288109439,
+      "price": 17.690000534057617,
+      "chg_pct": 5.172418876446897,
       "signal": 1,
-      "note": "VIX=17.9(低恐慌)",
+      "note": "VIX=17.7(低恐慌)",
       "desc": "<20樂觀 >25恐慌"
     },
     "日經225": {
@@ -496,10 +496,10 @@
     },
     "美元指數": {
       "category": "外匯",
-      "price": 107.46800231933594,
-      "chg_pct": 0.43738534517377337,
+      "price": 107.4469985961914,
+      "chg_pct": 0.41775569737514606,
       "signal": -1,
-      "note": "+0.44%(偏空)",
+      "note": "+0.42%(偏空)",
       "desc": "強美元→外資匯出"
     },
     "美債10Y": {
@@ -512,19 +512,19 @@
     },
     "比特幣": {
       "category": "加密",
-      "price": 49184.69921875,
-      "chg_pct": -1.508872684833912,
+      "price": 49125.1796875,
+      "chg_pct": -1.6280590542373463,
       "signal": -1,
-      "note": "-1.51%",
+      "note": "-1.63%",
       "desc": "風險偏好指標"
     }
   },
   "news": [
     {
       "label": "川普動態",
-      "title": "Trump meets with national security team to weigh fresh strikes on Iran - Axios",
-      "sentiment": "⚪中性",
-      "sent_val": 0
+      "title": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago - NBC Ne",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "川普動態",
@@ -534,25 +534,31 @@
     },
     {
       "label": "川普動態",
-      "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026 -",
+      "title": "Trump hikes Canada auto tariffs to 35% - CNBC",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "川普動態",
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product - CNBC",
+      "title": "Trump increases tariffs on Canadian autos and auto parts - Politico",
       "sentiment": "⚪中性",
       "sent_val": 0
     },
     {
       "label": "川普動態",
-      "title": "Trump's 50% tariffs on Canadian auto and steel goods set to take effect Jan. 1 -",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
     {
       "label": "川普動態",
-      "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing ",
+      "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35% - CBS News",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
+    },
+    {
+      "label": "關稅/貿易",
+      "title": "Trump plans higher auto tariffs on Canada, escalating trade war - Axios",
       "sentiment": "⚠️偏空",
       "sent_val": -1
     },
@@ -575,10 +581,10 @@
       "sent_val": -1
     },
     {
-      "label": "關稅/貿易",
-      "title": "Trump’s trade war with Canada grows increasingly costly as Section 338 tariffs h",
-      "sentiment": "⚠️偏空",
-      "sent_val": -1
+      "label": "台股/半導體",
+      "title": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Followin",
+      "sentiment": "✅偏多",
+      "sent_val": 1
     },
     {
       "label": "台股/半導體",
@@ -588,9 +594,9 @@
     },
     {
       "label": "台股/半導體",
-      "title": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Followin",
-      "sentiment": "✅偏多",
-      "sent_val": 1
+      "title": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a ",
+      "sentiment": "⚪中性",
+      "sent_val": 0
     },
     {
       "label": "台股/半導體",
@@ -599,34 +605,28 @@
       "sent_val": 0
     },
     {
-      "label": "台股/半導體",
-      "title": "Taiwan stocks end 2026 with record gains - Focus Taiwan",
+      "label": "聯準會",
+      "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6",
       "sentiment": "✅偏多",
       "sent_val": 1
     },
     {
       "label": "聯準會",
-      "title": "Dow tumbles nearly 500 points in final session of the year, S&P 500's 2026 gain ",
-      "sentiment": "✅偏多",
-      "sent_val": 1
-    },
-    {
-      "label": "聯準會",
-      "title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 202",
+      "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Ar",
       "sentiment": "⚪中性",
       "sent_val": 0
+    },
+    {
+      "label": "聯準會",
+      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
+      "sentiment": "⚠️偏空",
+      "sent_val": -1
     },
     {
       "label": "聯準會",
       "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 202",
       "sentiment": "⚠️偏空",
       "sent_val": -1
-    },
-    {
-      "label": "聯準會",
-      "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks - Reute",
-      "sentiment": "⚪中性",
-      "sent_val": 0
     }
   ]
 }
